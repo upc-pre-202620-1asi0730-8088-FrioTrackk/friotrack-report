@@ -355,7 +355,7 @@ A pesar de este impacto económico, el sector de transporte de carga refrigerada
 
 Esta brecha de trazabilidad origina un problema operativo severo y persistente. Cuando la temperatura de conservación se altera (sea por desperfectos mecánicos en la unidad de refrigeración, aperturas de puerta innecesarias o prolongadas, errores en el empaquetado o picos de calor ambiental en carretera), no existe evidencia técnica e inmediata que permita precisar la hora exacta del incidente, calcular el nivel de afectación de la carga o deslindar la responsabilidad contractual entre los involucrados (transportista, agroexportador y comprador). FríoTrack resuelve esta problemática unificando en un panel interactivo la lectura continua de temperatura y humedad, el posicionamiento geográfico por GPS y la emisión automática de alertas, dotando a los encargados de logística y control de calidad de la información necesaria para coordinar acciones correctivas antes de que la mercadería quede inservible.
 
-A nivel internacional, la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO, 2026) advierte que el Perú pierde más de 12 millones de toneladas de alimentos a lo largo de su cadena productiva, y destaca que la automatización y el monitoreo remoto en las etapas de postcosecha y transporte son estrategias clave para reducir las mermas en alimentos con rangos térmicos estrictos. La visión de desarrollo de FríoTrack responde directamente a esta recomendación.
+A nivel internacional, la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO, 2024) advierte que el Perú pierde más de 12 millones de toneladas de alimentos a lo largo de su cadena productiva, y destaca que la automatización y el monitoreo remoto en las etapas de postcosecha y transporte son estrategias clave para reducir las mermas en alimentos con rangos térmicos estrictos. La visión de desarrollo de FríoTrack responde directamente a esta recomendación.
 
 En su etapa inicial, FríoTrack enfoca sus operaciones en el mercado peruano. El Ministerio de Transportes y Comunicaciones (MTC, 2023), a través del *Plan Nacional de Servicios e Infraestructura Logística de Transporte al 2032*, identifica 41 corredores logísticos a nivel nacional, de los cuales los que conectan La Libertad, Ica, Piura y Lambayeque con Lima Metropolitana y el Callao concentran una parte importante de las cadenas logísticas del país. FríoTrack prioriza justamente estos corredores como zona de operación inicial, cubriendo el traslado entre las zonas agrícolas y productivas más importantes del país y los terminales portuarios, plantas procesadoras y principales centros de abasto de Lima Metropolitana. A mediano plazo, la infraestructura del sistema contempla la expansión hacia rutas internacionales de transporte terrestre en la región. Toda la plataforma se encuentra optimizada para funcionar fluidamente desde navegadores web en computadoras y dispositivos móviles, presentando una interfaz limpia y accesible pensada para usuarios con diversos niveles de experiencia tecnológica.
 
@@ -383,7 +383,7 @@ FríoTrack es una plataforma web distribuida enfocada en la gestión inteligente
 
 El transporte refrigerado de alimentos en el Perú representa un eslabón determinante dentro de la cadena de valor agroalimentaria y agroexportadora. Un fallo en este proceso genera pérdidas financieras e incrementa riesgos en la inocuidad alimentaria. Como se señaló, el Perú ocupa el puesto 61 de 139 países en el Índice de Desempeño Logístico del Banco Mundial (2023), lo que evidencia que la coordinación de la cadena de suministro y la trazabilidad de la carga refrigerada en el país presentan brechas estructurales frente a otros mercados de la región.
 
-La FAO (2026) señala que el Perú pierde más de 12 millones de toneladas de alimentos a lo largo de la cadena productiva, y que buena parte de esas pérdidas ocurre en etapas donde la ausencia de monitoreo remoto impide corregir a tiempo fallas en la conservación térmica de los productos. Esto es particularmente relevante para alimentos con rangos térmicos estrictos, como los que produce y exporta el Perú (arándanos, palta, uva, productos hidrobiológicos), cuya calidad comercial se deteriora con variaciones de temperatura de pocas horas.
+La [FAO (2024)](https://www.fao.org/peru/noticias/detail/M%C3%81S-DE-12-MILLONES-DE-TONELADAS-DE-ALIMENTOS-SE-PIERDEN-A-LO-LARGO-DE-LA-CADENA-PRODUCTIVA-EN-EL-PER%C3%9A-/es) recoge una estimación superior a 12 millones de toneladas de pérdidas y desperdicios en el conjunto de la cadena alimentaria peruana. La cifra no cuantifica pérdidas atribuibles exclusivamente al transporte refrigerado ni demuestra el efecto de FríoTrack. Esto es particularmente relevante para alimentos con rangos térmicos estrictos, como los que produce y exporta el Perú (arándanos, palta, uva, productos hidrobiológicos), cuya calidad comercial se deteriora con variaciones de temperatura de pocas horas.
 
 Para estructurar formalmente la problemática, el equipo desarrolló el análisis **5W's + 2H's**:
 
@@ -420,7 +420,7 @@ Para estructurar formalmente la problemática, el equipo desarrolló el análisi
   * Al iniciar el viaje se ajusta manualmente el equipo refrigerador. Durante el traslado no existen revisiones telemáticas continuas. El conductor nota un fallo solo si la unidad emite sonidos anómalos o cuando se descarga el producto en destino, momento en que el daño a la carga es irreversible y no existen registros para determinar el punto de falla.
 
 * **How Much (¿Cuánto impacta el problema?)**
-  * Más de 12 millones de toneladas de alimentos se pierden a lo largo de la cadena productiva peruana (FAO, 2026).
+  * Más de 12 millones de toneladas de alimentos se pierden a lo largo de la cadena productiva peruana (FAO, 2024).
   * Desecho total o desvalorización comercial de lotes enteros por excursiones térmicas no detectadas.
   * Conflictos comerciales entre generadores de carga y transportistas ante la falta de evidencias objetivas.
   * Descalificación comercial de transportistas que no ofrecen trazabilidad frente a clientes exportadores.
@@ -449,20 +449,20 @@ El ciclo de vida de desarrollo de FríoTrack está sujeto a un conjunto de restr
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-**The current state of** cold chain monitoring for perishable food transportation in Peru **has focused mainly on** manual, non-continuous temperature checks performed by drivers or logistics staff, without digital sensors or centralized records, leaving producers, carriers, and buyers unable to detect cold chain breaks in real time.
+**El estado actual del** seguimiento de alimentos refrigerados **se ha centrado en** controles manuales e información distribuida entre ERP, Excel y comunicaciones con los conductores. Los registros de descubrimiento de Jari y Farit describen dificultades para advertir fallas durante el transporte y reunir sus antecedentes.
 
-**What existing products/services fail to address is** an affordable, sector-specific digital platform that consolidates continuous temperature and humidity monitoring, automated alerts, and route visibility for small and medium-sized refrigerated transport operators in Peru.
+**La necesidad que abordamos es** consultar la condición registrada de un envío, reconocer una desviación y conocer la atención del responsable desde una misma plataforma. La operación de almacenes y los vencimientos aparecieron en la investigación, pero constituyen un problema distinto del seguimiento térmico del viaje.
 
-**Our product/service will address this gap by** developing FríoTrack, a responsive web platform for near real-time monitoring of refrigerated food shipments, enabling users to track temperature and humidity readings, receive automated alerts on cold chain deviations, visualize shipment routes, and access historical thermal records for quality audits and commercial claims.
+**FríoTrack responde mediante** programación de envíos, reserva de recursos, consulta de lecturas y ubicaciones, alertas relacionadas con cada envío, historial e informes. La versión académica utiliza registros de demostración y conserva su procedencia.
 
-**Our initial focus will be** logistics and quality coordinators of small and medium-sized refrigerated transport companies operating on export corridors between Peru's producing regions and Lima Metropolitana, as well as producers and buyers who require verifiable cold chain compliance.
+**El enfoque inicial comprende** coordinadores de empresas de transporte refrigerado y clientes que producen, despachan o reciben alimentos perecibles. El primer perfil opera el traslado; el segundo consulta únicamente sus envíos asignados.
 
-**We'll know we are successful when we see** at least 150 active users within the first 8 months, a monthly user retention rate above 75% starting from month 3, a 30% reduction in cold chain deviation incidents during transit, and a Net Promoter Score (NPS) exceeding 40 points after 3 months of platform usage.
+**El resultado esperado para el usuario es** identificar la información de su envío y comprender la diferencia entre una alerta, su atención y su recuperación. Se comprobará con tareas autónomas y métricas de comprensión. Las metas comerciales de usuarios, retención, mermas y recomendación se consideran hipótesis a medir después de un uso sostenido, no logros acreditados por las entrevistas académicas.
 
 #### 1.2.2.2. Lean UX Assumptions
 
 **Business Assumptions**
-1. Creemos que existe un mercado de empresas de transporte refrigerado, productores agrícolas y agroexportadores en el Perú dispuestos a adoptar una plataforma digital de monitoreo térmico, dado el impacto de las pérdidas de alimentos reportadas por la FAO (2026) y las brechas de desempeño logístico señaladas por el Banco Mundial (2023).
+1. Creemos que existe un mercado de empresas de transporte refrigerado, productores agrícolas y agroexportadores en el Perú dispuestos a adoptar una plataforma digital de monitoreo térmico, dado el impacto de las pérdidas de alimentos reportadas por la FAO (2024) y las brechas de desempeño logístico señaladas por el Banco Mundial (2023).
 2. Creemos que un modelo de negocio basado en suscripción mensual por volumen de flota es viable y comercialmente aceptable para las PYMEs del sector logístico.
 3. Creemos que FríoTrack puede diferenciarse de las soluciones de rastreo GPS genéricas mediante su enfoque especializado en trazabilidad térmica, su estructura de costos accesible y una interfaz simplificada.
 4. Creemos que la integración con sensores IoT de temperatura/humedad y con servicios externos de geolocalización es técnicamente factible dentro del alcance del proyecto.
@@ -545,20 +545,23 @@ El ciclo de vida de desarrollo de FríoTrack está sujeto a un conjunto de restr
 
 #### 1.2.2.4. Lean UX Canvas
 
-El Lean UX Canvas es una herramienta ágil que sintetiza los elementos clave del proceso Lean UX en un único artefacto visual colaborativo. A continuación, se presenta el canvas desarrollado por el equipo para el diseño y concepción de FrioTrack:
+![Lean UX Canvas del transporte refrigerado](assets/research/tb2/lean-ux-canvas.svg)
 
-*Lean UX Canvas*
+Las hipótesis H1–H7 vinculan un beneficio esperado con una función del producto. La [trazabilidad de investigación](docs/tb2/research-traceability.md) relaciona sus fuentes, supuestos y criterios de aprendizaje. Los umbrales de la tabla siguiente son criterios de diseño para una nueva evaluación; no describen resultados ya obtenidos.
 
-<p align="center">
-  <img src="assets/images/chapter-01/lean-ux-canvas.png" alt="Lean UX Canvas de FrioTrack" width="800"><br>
-  <i>Nota. Elaboración propia.</i>
-</p>
+| Hipótesis | Outcome verificable | Experimento y criterio propuesto | Registro |
+| --- | --- | --- | --- |
+| H1 / H7 | Localizar un envío y reconocer la vigencia del dato. | Al menos 4 de 5 participantes del perfil encuentran el envío propuesto e identifican la hora de lectura, sin indicaciones del facilitador. | Resultado, tiempo, ayudas y sesión. |
+| H2 / H6 | Distinguir desviación, atención y recuperación. | Al menos 4 de 5 explican la diferencia utilizando el caso mostrado, sin confundirlo con vencimiento. | Respuesta auténtica y referencia temporal. |
+| H3 | Comprender y compartir antecedentes del traslado. | Al menos 4 de 5 identifican ruta, estado, rango e incidencia y obtienen el informe disponible. | Tarea ejecutada y dificultades. |
+| H4 | Interpretar la ubicación como un registro con fecha. | El participante relaciona el punto del mapa con su envío y su fecha; no lo interpreta como posicionamiento físico continuo de la demostración. | Observación cualitativa. |
+| H5 | Evitar una asignación incompatible. | El coordinador programa un caso válido e interpreta el rechazo de una reserva solapada, conservando sus datos. | Resultado y evidencia de la respuesta. |
 
-<p align="center"> Enlace público del Lean UX Canvas: https://miro.com/app/board/uXjVHIgbY-o=/?share_link_id=988098140826 </p>
+Las métricas de adopción y retención requieren seguimiento posterior al lanzamiento; no se extrapolan a partir de cinco opiniones ni de datos de demostración.
 
 ## 1.3. Segmentos objetivo
 
-La delimitación de los segmentos objetivo de FríoTrack responde al diagnóstico sobre las falencias en el transporte terrestre de productos perecibles descritas por la FAO (2026) y el Banco Mundial (2023), la factibilidad de contacto directo para las fases de validación operativa, y el mapa de corredores logísticos identificado por el MTC (2023). A partir de este análisis, se han estructurado dos grupos clave de usuarios cuyos roles interactúan de forma directa y complementaria a lo largo de la cadena de suministro agroalimentaria:
+La delimitación de los segmentos objetivo de FríoTrack responde al diagnóstico sobre las falencias en el transporte terrestre de productos perecibles descritas por la FAO (2024) y el Banco Mundial (2023), la factibilidad de contacto directo para las fases de validación operativa, y el mapa de corredores logísticos identificado por el MTC (2023). A partir de este análisis, se han estructurado dos grupos clave de usuarios cuyos roles interactúan de forma directa y complementaria a lo largo de la cadena de suministro agroalimentaria:
 
 ---
 
@@ -590,7 +593,7 @@ Este segmento reúne a los actores de la cadena comercial que despachan o recepc
 El perfil de los profesionales que conforman este segmento abarca un rango etario que va de los 28 a los 60 años. Geográficamente, la actividad se concentra en Lima Metropolitana y en los valles agrícolas de alta productividad dedicados a la exportación —La Libertad, Ica, Piura y Lambayeque—, en línea con el crecimiento de las exportaciones agropecuarias no tradicionales reportado por el INEI (2023). La composición académica y la tipología de negocio son heterogéneas, abarcando desde supervisores de campo con formación técnica hasta gerentes de calidad y logística con estudios universitarios de grado y posgrado. Se trata de organizaciones que mueven volúmenes constantes de carga refrigerada y cuyo nivel de operación está condicionado por la observancia de normas y certificaciones internacionales de inocuidad alimentaria.
 
 **Características psicográficas y conductuales**
-Existe una marcada sensibilidad hacia la variable del tiempo y el control de la temperatura, dado que cualquier alteración en la refrigeración compromete de forma directa la vida útil, el valor comercial y la inocuidad del producto. Esta situación genera una constante frustración operativa ante la falta de comunicación proactiva por parte de las empresas de transporte respecto a las condiciones de la carga en tránsito. En comparación con el sector transportista, este segmento exhibe una mayor familiaridad con herramientas digitales de gestión de datos e implementación de sistemas de calidad. Asimismo, demuestran un claro interés por adoptar tecnologías que reduzcan la incertidumbre dentro de sus cadenas de suministro, en un contexto donde la FAO (2026) señala la trazabilidad térmica como un factor crítico para reducir pérdidas de alimentos.
+Existe una marcada sensibilidad hacia la variable del tiempo y el control de la temperatura, dado que cualquier alteración en la refrigeración compromete de forma directa la vida útil, el valor comercial y la inocuidad del producto. Esta situación genera una constante frustración operativa ante la falta de comunicación proactiva por parte de las empresas de transporte respecto a las condiciones de la carga en tránsito. En comparación con el sector transportista, este segmento exhibe una mayor familiaridad con herramientas digitales de gestión de datos e implementación de sistemas de calidad. Asimismo, demuestran un claro interés por adoptar tecnologías que reduzcan la incertidumbre dentro de sus cadenas de suministro, en un contexto donde la FAO (2024) señala la trazabilidad térmica como un factor crítico para reducir pérdidas de alimentos.
 
 **Puntos de dolor (Pain Points)**
 * Incertidumbre sobre el mantenimiento del rango térmico adecuado en los productos recibidos al concluir el traslado.
@@ -1034,70 +1037,61 @@ De esta manera, se identificó una oportunidad para desarrollar **FrioTrack**, u
 
 ### 2.3.1. User Personas
 
-**Segmento objetivo: Jefes de almacén y supervisores logísticos de distribuidoras medianas**
+Las personas Javier Mendoza y Rosa Huamán son perfiles compuestos de diseño con nombres ficticios. Sintetizan necesidades de los registros de descubrimiento y validación, sin atribuir a un entrevistado un cargo, edad o conducta que no haya declarado.
 
-<div align="center">
-  <img src="assets/images/chapter-02/user-persona.jpg" alt="User Persona - Segmento 1 - Parte 1" width="600">
-</div>
+**Javier Mendoza — Coordinador Logístico.** Representa la operación de transporte refrigerado: programa envíos, comprueba disponibilidad de recursos, revisa lecturas y registra atención. Los antecedentes de Farit y Jari sustentan la necesidad de reunir información y advertir desviaciones durante el traslado.
 
-<div align="center">
-  <img src="assets/images/chapter-02/user-persona2.jpg" alt="User Persona - Segmento 1 - Parte 2" width="600">
-</div>
+![Persona de Coordinador Logístico](assets/research/tb2/persona-coordinator.svg)
 
-**Segmento Objetivo: Propietarios y administradores de bodegas y puestos en mercados de abastos:**
+**Rosa Huamán — Cliente de Carga.** Representa a la persona que despacha o recibe alimentos y necesita consultar la entrega asignada. La experiencia de Irma aporta necesidades de claridad y revisión de productos; su validación AV2 refuerza la necesidad de un informe legible. Este perfil no convierte a una propietaria de restaurante en directora de una agroexportadora.
 
-<div align="center">
-  <img src="assets/images/chapter-02/user-persona-segmento2.jpg" alt="User Persona - Segmento 2 - Parte 1" width="600">
-</div>
+![Persona de Cliente de Carga](assets/research/tb2/persona-cargo-client.svg)
 
-<div align="center">
-  <img src="assets/images/chapter-02/user-persona-segmento2-2.jpg" alt="User Persona - Segmento 2 - Parte 2" width="600">
-</div>
+Los [registros y límites de inferencia](docs/tb2/research-traceability.md) distinguen observaciones, síntesis y supuestos. La investigación no demuestra adopción comercial ni representa a todas las empresas de cada corredor.
 
 ### 2.3.2. User Task Matrix
 
-| **Task** | **Javier Mendoza (Jefe de Almacén y Logística)** |  | **Rosa Huamán (Propietaria de Bodega)** |  |
-|---|---|---|---|---|
-|  | **Frequency** | **Importance** | **Frequency** | **Importance** |
-| Monitorear temperatura de cámaras/vitrinas | High | High | High | High |
-| Registrar fecha de vencimiento y lote de productos | High | High | Medium | High |
-| Verificar rotación de inventario bajo criterio FEFO | High | High | Medium | High |
-| Detectar desviaciones térmicas fuera de horario laboral | High | High | Low | High |
-| Revisar manualmente el estado físico de los equipos de frío | Medium | High | High | High |
-| Lanzar promociones o remates por caducidad cercana | Low | Medium | High | High |
-| Preparar pedidos o despachos para clientes/rutas | High | High | High | High |
-| Generar reportes de mermas y pérdidas económicas | Medium | High | Low | Medium |
-| Justificar trazabilidad térmica ante clientes o auditorías | Medium | High | Low | Low |
-| Coordinar mantenimiento de equipos de refrigeración | Low | High | Low | High |
-| Separar y desechar mercadería deteriorada/vencida | Medium | High | Medium | High |
+La recurrencia corresponde al momento de la operación para el que se diseña la tarea; no es una frecuencia medida. La prioridad se justifica por el riesgo operativo y los permisos del perfil.
+
+| Tarea | Coordinador Logístico | Cliente de Carga | Recurrencia prevista | Prioridad y fundamento | Historias |
+| --- | --- | --- | --- | --- | --- |
+| Programar traslado y comprobar reservas. | Ejecuta. | Consulta el envío asignado. | Por envío. | Alta: evita recursos incompatibles. | US33 / US14–US18 |
+| Buscar un envío por código, ruta o estado. | Consulta su empresa. | Consulta solo los asignados. | Durante la supervisión. | Alta: localiza el objeto de trabajo. | US03 / US36 / TS01 |
+| Revisar lectura, rango y fecha. | Supervisa. | Interpreta la condición registrada. | Durante el traslado. | Alta: evita confundir dato antiguo y actual. | US01 / US04 / US05 |
+| Interpretar una alerta térmica o de señal. | Revisa y prioriza. | Revisa los envíos asignados. | Al registrarse la condición. | Alta: reconoce el tipo de incidencia. | US06 / US07 / US09 |
+| Registrar la atención de una alerta. | Ejecuta. | Consulta la respuesta. | Ante una incidencia. | Alta: conserva contexto y responsable. | US35 / US13 |
+| Consultar historial y obtener informe. | Consulta y exporta. | Consulta y exporta sus envíos. | Revisión o recepción. | Alta: facilita aclarar antecedentes. | US10 / US11 / US28 |
+| Comparar operaciones por periodo. | Consulta su empresa. | Consulta su conjunto asignado. | Revisión mensual o trimestral. | Media: apoya revisión agregada. | US12 / US29 |
+| Administrar recursos y acceso. | Ejecuta en su empresa. | Actualiza su perfil. | Cambio de operación o personal. | Alta: protege asignaciones y permisos. | TS03 / US22 |
+
+El inventario de almacén, FEFO, promociones por caducidad y mantenimiento físico se conservan en los antecedentes de investigación; no forman parte del backlog de transporte implementado.
 
 ### 2.3.3. User Journey Mapping
 
-**Segmento objetivo: Jefes de almacén y supervisores logísticos de distribuidoras medianas**
+Los recorridos conectan el contexto descrito en los registros con las tareas del producto y su evaluación. Las comprobaciones son propuestas de estudio; no representan tiempos, emociones ni tasas de éxito medidas.
 
-<div align="center">
-  <img src="assets/images/chapter-02/user-journey-mapping.jpg" alt="User Journey Mapping - Segmento 1" width="600">
-</div>
+![Recorrido del Coordinador Logístico](assets/research/tb2/journey-coordinator.svg)
 
-**Segmento objetivo: Propietarios y administradores de bodegas y puestos en mercados de abastos**
+![Recorrido del Cliente de Carga](assets/research/tb2/journey-cargo-client.svg)
 
-<div align="center">
-  <img src="assets/images/chapter-02/user-journey-mapping-seg2.jpg" alt="User Journey Mapping - Segmento 2" width="600">
-</div>
+| Etapa crítica | Problema que origina el diseño | Respuesta del producto | Evidencia de revisión |
+| --- | --- | --- | --- |
+| Supervisión del traslado. | Farit y Jari describen información dispersa y detección tardía. | Lectura con hora, rango, mapa e incidencias por envío. | Registros de descubrimiento y pruebas de consulta. |
+| Interpretación de la incidencia. | AV2-L02 y AV2-L03 asocian la propuesta con inventario. | Comunicación centrada en temperatura durante el transporte. | H-02 y nueva tarea de comprensión. |
+| Consulta por cliente. | La captura AV2-L01 contiene instrucciones del coordinador. | Ayuda y acciones diferenciadas según permisos. | H-03 y comprobación de ambos perfiles en ES/EN. |
+| Revisión y comunicación. | Irma solicita un resumen más fácil de leer. | Informe con ruta, rangos, lecturas, alertas y atención. | H-01, pruebas de contenido y lectura posterior con participante. |
 
 ### 2.3.4. Empathy Mapping
 
-**Segmento objetivo: Jefes de almacén y supervisores logísticos de distribuidoras medianas**
+| Dimensión | Coordinador Logístico | Cliente de Carga |
+| --- | --- | --- |
+| Expresa en los registros. | Falta de información actualizada, comunicación dispersa y detección tardía de fallas. | Necesidad de conocer condiciones, incidencias y disponer de información comprensible. |
+| Realiza según el contexto descrito. | Combina ERP, Excel y coordinación con conductores. | Revisa los productos y contrasta información con el proveedor. |
+| Necesidad sintetizada. | Reunir información por envío y conservar quién atendió cada situación. | Comprender qué ocurrió y comunicar una consulta con antecedentes claros. |
+| Riesgo de interpretación. | Confundir una atención registrada con recuperación térmica acreditada. | Confundir alerta de transporte con control de vencimiento de inventario. |
+| Supuesto por comprobar. | El flujo integrado reduce esfuerzo de coordinación. | El informe visual permite consultar sin asistencia. |
 
-<div align="center">
-  <img src="assets/images/chapter-02/empathy-mapping-seg1.jpg" alt="Empathy Mapping - Segmento 1" width="600">
-</div>
-
-**Segmento objetivo: Propietarios y administradores de bodegas y puestos en mercados de abastos**
-
-<div align="center">
-  <img src="assets/images/chapter-02/empathy-mapping-seg2.jpg" alt="Empathy Mapping - Segmento 2" width="600">
-</div>
+Las necesidades y los riesgos sintetizados orientan el diseño; no se presentan como citas literales ni como estados emocionales observados.
 
 ## 2.4. Big Picture EventStorming
 
