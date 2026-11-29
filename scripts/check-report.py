@@ -119,6 +119,7 @@ for doc in av2_docs:
         assert resolved.is_relative_to(repo.resolve()) and resolved.is_file(), 'Missing AV2 document link: '+raw
         if anchor and resolved.suffix.lower()=='.md':
             headings={slug(h) for h in re.findall(r'^#{1,6} (.+)$',resolved.read_text(encoding='utf-8-sig'),re.M)}
+            headings.update(re.findall(r'(?:id|name)=[\"\']([^\"\']+)',resolved.read_text(encoding='utf-8-sig')))
             assert unquote(anchor) in headings, 'Missing AV2 document anchor: '+raw
 proposal=list(csv.DictReader((repo/'docs/av2/sprint3-backlog-proposal.csv').open(encoding='utf-8-sig',newline='')))
 assert len({row['Task Id'] for row in proposal})==len(proposal), 'Duplicate Sprint 3 proposal task'

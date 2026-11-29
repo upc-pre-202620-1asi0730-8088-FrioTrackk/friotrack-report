@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-28",
+  "repository": "friotrack-report",
+  "sourceRevision": "5fb6725e633ca835cccb4be8b289cfea044c389b",
+  "method": "All non-merge commits reachable from the stated revision; historical contributions included",
+  "activeTeam": {
+    "Alexander Atauje": 37,
+    "Rodrigo Saavedra": 33,
+    "Joaquín Daga": 24,
+    "Nayely Vera": 39
+  },
+  "rawAuthors": {
+    "Alexander1Alexander2 <superalexandersebastian@gmail.com>": 37,
+    "rodrigoxd67 <rodrigosaavedraflores6@gmail.com>": 33,
+    "Eshnikeee <206278114+Eshnikeee@users.noreply.github.com>": 16,
+    "Macaxprogram29 <nayelyvera2020@gmail.com>": 39,
+    "Eshnikeee <leo-daga@hotmail.com>": 8
+  }
+}
