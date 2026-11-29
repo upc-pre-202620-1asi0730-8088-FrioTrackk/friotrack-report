@@ -140,7 +140,9 @@ final_backlog=list(csv.DictReader((repo/'assets/annexes/sprint4-backlog.csv').op
 assert len({row['Task Id'] for row in final_backlog})==len(final_backlog), 'Duplicate Sprint 4 task'
 assert all(4<=int(row['Estimation (Hours)'])<=8 and row['Status'] in ('To Do','In Process','To Review','Done') for row in final_backlog), 'Invalid Sprint 4 task'
 coverage=list(csv.DictReader((repo/'docs/tb2/requirements-coverage.csv').open(encoding='utf8',newline='')))
-assert set(row['Story Id'] for row in coverage)==set(results['storyIds']), 'TB2 coverage must include every story'
+coverage_ids=[row['Story Id'] for row in coverage]
+assert len(set(coverage_ids))==len(coverage_ids), 'A TB2 story appears more than once in the coverage matrix'
+assert set(coverage_ids)==set(results['storyIds']), 'TB2 coverage must include every story'
 results['tb2']={'tasks':len(final_backlog),'hours':sum(int(row['Estimation (Hours)']) for row in final_backlog),'coverage':len(coverage),'documentLinksChecked':document_links['tb2']}
 results['av2']={'tables':len(tables),'foreignKeys':sum(len(t['foreignKeys']) for t in tables.values()),'schemaViews':len(schema_manifest),'documentLinksChecked':document_links['av2'],'proposedTasks':len(proposal),'proposedHours':sum(int(row['Proposed Estimation Hours']) for row in proposal)}
 print(json.dumps(results,ensure_ascii=True,indent=2))
