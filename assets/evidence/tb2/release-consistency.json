@@ -1,0 +1,21 @@
+{
+  "release_scope": "TB2 technical consistency review",
+  "source_branch": "feature/tb2-rodrigo-report",
+  "documented_urls": {
+    "frontend": "https://friotracktb1bce6db1b.z22.web.core.windows.net/",
+    "landing": "https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/",
+    "api_health": "https://friotrack-api-bce6db1b.azurewebsites.net/api/health",
+    "scalar": "https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1"
+  },
+  "consistency_checks": [
+    "The report links the published frontend, landing and API evidence.",
+    "Scalar and the OpenAPI document use the same public API host.",
+    "SMTP configuration is described as private App Service configuration.",
+    "The coordinator route is documented as an administratively provisioned account, not public registration.",
+    "Team-owned videos and final exports are explicitly marked as pending instead of being presented as published."
+  ],
+  "limitations": [
+    "This file does not replace a fresh browser capture of every public URL.",
+    "A final release version and package checksum require the team's final export."
+  ]
+}
