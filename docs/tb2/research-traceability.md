@@ -15,3 +15,15 @@
 Las personas son síntesis de diseño; sus nombres son ficticios. Los criterios de éxito del Lean UX Canvas son umbrales propuestos para sesiones futuras. Los resultados se registran con participante, rol, versión, tarea, ayuda, tiempo, respuesta y referencia al video. Las pruebas técnicas acreditan comportamiento del software y no reemplazan observaciones de usuarios.
 
 Los resultados comerciales requieren seguimiento tras el lanzamiento. Ni la cifra nacional de pérdida de alimentos ni el uso de una demostración prueban reducción de mermas, satisfacción, adopción o retención.
+
+## Sesiones de referencia para la validación TB2
+
+Las cinco fichas del [registro AV2](../av2/validation-records.csv) orientan la repetición de tareas. Para acreditar una ejecución autónoma en TB2, registrar una nueva observación con la cuenta correspondiente al segmento, la versión y el minuto de la tarea.
+
+| Sesión | Perfil o interacción registrados | Comprobación pendiente |
+| --- | --- | --- |
+| AV2-C01 | Un representante del coordinador vio un recorrido guiado con la cuenta de Cliente de Carga. | Programar y revisar un conflicto de reserva con cuenta de Coordinador Logístico. |
+| AV2-C02 | Una representante del coordinador vio monitoreo, alertas e historial en una demostración guiada con su perfil. | Interpretar una alerta y explicar qué confirma la recuperación durante una tarea autónoma. |
+| AV2-L01 | Una representante del cliente vio el flujo guiado en su perfil y comentó la legibilidad del reporte. | Encontrar el envío asignado y consultar el informe de trazabilidad de forma autónoma. |
+| AV2-L02 | Un representante del cliente comentó la landing tras verla. | Identificar el alcance en la landing y consultar un envío propio en la aplicación. |
+| AV2-L03 | El montaje incluyó un recorrido narrado con la cuenta de Coordinador Logístico. | Confirmar las responsabilidades de la persona en el segmento cliente antes de repetir el flujo con su cuenta. |
