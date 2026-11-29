@@ -1,0 +1,36 @@
+{
+  "repository": "report-friotrack",
+  "branch": "feature/tb2-rodrigo-report",
+  "scope": "Commits created on this feature branch after the existing report correction history",
+  "author": "rodrigoxd67 <rodrigosaavedraflores6@gmail.com>",
+  "commits": [
+    {
+      "sha": "fcb636f",
+      "message": "docs(report): add SMTP recovery evidence"
+    },
+    {
+      "sha": "0018b33",
+      "message": "docs(report): link SMTP verification evidence"
+    },
+    {
+      "sha": "10be8b4",
+      "message": "docs(report): record SMTP verification checks"
+    },
+    {
+      "sha": "4d9e298",
+      "message": "docs(report): update Sprint 4 SMTP status"
+    },
+    {
+      "sha": "ea68f6f",
+      "message": "docs(report): record Sprint 4 Trello traceability"
+    },
+    {
+      "sha": "9ff4254",
+      "message": "docs(report): update TB2 version history"
+    }
+  ],
+  "limitations": [
+    "The branch has not been pushed from this environment because GitHub network access is unavailable.",
+    "Team-owned videos, validation sessions and the Team Leader evaluation are not represented as completed evidence."
+  ]
+}
