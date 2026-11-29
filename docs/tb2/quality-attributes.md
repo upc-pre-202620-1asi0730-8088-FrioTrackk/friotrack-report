@@ -21,6 +21,12 @@ El [registro técnico](../../assets/evidence/tb2-quality/technical-verification.
 
 La revisión no declara certificación WCAG, disponibilidad comercial garantizada ni validación de sensores físicos. La entrega externa de correo depende de las credenciales del proveedor del equipo.
 
+## Integración de mejoras del 29 de noviembre
+
+El [registro de verificación](../../assets/evidence/tb2-integration-2026-11-29/verification.json) identifica las revisiones de código probadas. Se ejecutaron 36 pruebas unitarias de API, 76 comprobaciones con PostgreSQL, 42 pruebas de frontend, 11 de las reglas de despliegue y 9 de la landing. La publicación local de ASP.NET Core y la compilación de producción de Vue finalizaron correctamente.
+
+Las [24 comprobaciones de navegador](../../assets/evidence/tb2-integration-2026-11-29/browser-verification.json) incluyen conservación del formulario tras un error, foco de consentimiento y confirmación de contraseña, enlaces de recuperación inválidos, reintento de disponibilidad y consulta de métricas cuando falla la auditoría. La [verificación de diseño](../../assets/evidence/tb2-integration-2026-11-29/design-verification.json) comprueba el foco del formulario comercial en ambos idiomas. La [integración PostgreSQL](../../assets/evidence/tb2-integration-2026-11-29/postgres-verification.json) comprueba los contratos OpenAPI y el uso único del token de recuperación en minúsculas. Estos registros corresponden al entorno aislado de integración; la versión pública conserva su recibo de despliegue independiente.
+
 ## Comprobación del foco del formulario comercial
 
 En el formulario de demostración, un envío válido lleva el foco a la confirmación. Al elegir enviar otro mensaje, el foco vuelve al primer campo. El [PR de la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/pull/15) registra la corrección y la comprobación con teclado en español e inglés. Las [pruebas de la rama](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/actions/runs/46301578072) verifican el commit `36588f9`. La comprobación corresponde a la rama de revisión y al formulario en modo demostración.
