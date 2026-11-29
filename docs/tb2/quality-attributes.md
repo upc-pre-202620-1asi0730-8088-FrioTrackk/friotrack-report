@@ -20,3 +20,7 @@ Los resultados corresponden al candidato técnico 0.4.1. Las comprobaciones loca
 El [registro técnico](../../assets/evidence/tb2-quality/technical-verification.json), la [integración](../../assets/evidence/tb2-quality/postgres-verification.json), el [navegador](../../assets/evidence/tb2-quality/browser-verification.json) y la [revisión de diseño](../../assets/evidence/tb2-quality/design-verification.json) identifican el método y los casos ejecutados. Las capturas con datos de demostración acreditan presentación; no demuestran reducción de pérdidas ni frecuencia de dificultades entre usuarios.
 
 La revisión no declara certificación WCAG, disponibilidad comercial garantizada ni validación de sensores físicos. La entrega externa de correo depende de las credenciales del proveedor del equipo.
+
+## Comprobación del foco del formulario comercial
+
+En el formulario de demostración, un envío válido lleva el foco a la confirmación. Al elegir enviar otro mensaje, el foco vuelve al primer campo. El [PR de la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/pull/15) registra la corrección y la comprobación con teclado en español e inglés. Las [pruebas de la rama](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/actions/runs/46301578072) verifican el commit `36588f9`. La comprobación corresponde a la rama de revisión y al formulario en modo demostración.
