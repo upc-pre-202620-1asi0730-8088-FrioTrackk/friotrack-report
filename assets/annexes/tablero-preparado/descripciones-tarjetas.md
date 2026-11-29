@@ -18,8 +18,8 @@ Mantener contenido, estructura semántica y estilos de la propuesta de valor en 
 **Evidencia y límite:** Contenido publicado; aceptación del equipo no registrada.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -41,8 +41,8 @@ Comprobar lectura y acceso a enlaces en escritorio y móvil, registrar resultado
 **Evidencia y límite:** Revisión técnica local del 11/11: landing ES/EN a 390 y 1440 px sin desbordamiento y CTA por perfil/idioma comprobados. Aceptación del equipo y revisión de publicación no registradas en este corte.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -64,8 +64,8 @@ Mantener corredores y distinguir cobertura propuesta de cobertura contratada o v
 **Evidencia y límite:** Sección publicada; revisar exactitud y alcance de las afirmaciones.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -87,8 +87,8 @@ Revisar los cuatro corredores y el canal de consulta en inglés y español con e
 **Evidencia y límite:** Revisión de aceptación por idioma no registrada para esta tarea.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -110,8 +110,8 @@ Validar campos, formato de correo y consentimiento sin mostrar éxito antes de u
 **Evidencia y límite:** Validación local implementada; el receptor permanece sin registro.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -133,8 +133,8 @@ Conectar un receptor real, verificar recepción y comprobar fallos de transporte
 **Evidencia y límite:** No consta receptor comercial operativo; depende de configurar el destino real.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -156,8 +156,8 @@ Mantener preguntas y respuestas estáticas coherentes en español e inglés sin 
 **Evidencia y límite:** FAQ publicada; revisar equivalencia y condiciones comerciales.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -179,8 +179,8 @@ Revisar consulta por teclado, foco, expansión y cambio de idioma; adjuntar resu
 **Evidencia y límite:** No existe evidencia específica de aceptación accesible del FAQ.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint1-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint1-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -202,8 +202,8 @@ Validar carga, fechas, cliente, capacidad y rangos; guardar envío y reservas si
 **Evidencia y límite:** Implementación de programación descrita en evidencias; aceptación del equipo abierta.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -225,8 +225,8 @@ Ejecutar casos de capacidad insuficiente, solapamiento y datos inválidos; contr
 **Evidencia y límite:** Revisión integral no registrada; el borrador persistido del diseño continúa sin registro fuera de los criterios actuales de US33.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -248,8 +248,8 @@ Permitir iniciar y entregar; impedir cancelación en tránsito o entregado y con
 **Evidencia y límite:** Ciclo implementado según registro; no hay aceptación del equipo adjunta.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -271,8 +271,8 @@ Comprobar transiciones rechazadas y liberación de recursos al entregar o cancel
 **Evidencia y límite:** Falta registrar revisión integral; DRAFT persistido pertenece al diseño objetivo sin registro.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -294,8 +294,8 @@ Presentar lectura y fecha del envío autorizado; distinguir datos de prueba y an
 **Evidencia y límite:** Se muestran datos de prueba; no acredita sensores físicos ni ingesta en vivo.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -317,8 +317,8 @@ Integrar nuevas lecturas y verificar ausencia de actualización sin presentarlas
 **Evidencia y límite:** No consta integración de sensores físicos o flujo de nuevas mediciones.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -340,8 +340,8 @@ Relacionar recorrido y posición con el envío y marcar la ubicación ilustrativ
 **Evidencia y límite:** Mapa ilustrativo implementado; ubicación real sin registro de integración.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -363,8 +363,8 @@ Comprobar posición válida, ausencia de coordenadas y fallo de teselas; registr
 **Evidencia y límite:** Faltan resultados de aceptación completos para la consulta geográfica.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -386,8 +386,8 @@ Filtrar los envíos autorizados por código y unidad y resolver consultas sin co
 **Evidencia y límite:** Implementado; filtros completos por revisar según registro original.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -409,8 +409,8 @@ Comprobar coincidencias, resultados vacíos y ausencia de datos no autorizados c
 **Evidencia y límite:** No consta cierre de la revisión funcional completa de filtros.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -432,8 +432,8 @@ Exponer las series y unidades disponibles del envío sin convertir datos de ejem
 **Evidencia y límite:** Gráfica y tabla de prueba disponibles; no hay mediciones de vibración verificadas.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -455,8 +455,8 @@ Integrar variables comprometidas y probar periodos sin mediciones y sus unidades
 **Evidencia y límite:** Sensores y vibración no están implementados según registro original.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -478,8 +478,8 @@ Aplicar mínimo menor que máximo y humedad entre 0 y 100 al programar el envío
 **Evidencia y límite:** Reglas verificadas para rangos del envío; aceptación de producto sin registro.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -501,8 +501,8 @@ Ejecutar valores frontera e inválidos y comprobar que el último rango válido 
 **Evidencia y límite:** La revisión de aceptación de todos los valores frontera no está adjunta.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -524,8 +524,8 @@ Consultar alertas del envío y conservar su fecha, condición y relación con la
 **Evidencia y límite:** Historial disponible; el registro original deja filtros del catálogo por revisar.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -547,8 +547,8 @@ Verificar fechas invertidas, periodos sin resultados y resultados cronológicos 
 **Evidencia y límite:** Filtros completos y su aceptación permanecen abiertos.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -570,8 +570,8 @@ Persistir comentario válido con autor y fecha y reconocer la alerta sin cerrarl
 **Evidencia y límite:** Acción implementada según evidencia; aceptación del equipo no adjunta.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -593,8 +593,8 @@ Ejecutar comentario vacío y perfiles sin permiso y verificar que no se crean ac
 **Evidencia y límite:** Falta revisión funcional completa de ambos escenarios y perfiles.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -616,8 +616,8 @@ Exponer registros autorizados de un envío con fecha, unidad de medida y rango d
 **Evidencia y límite:** Historial de prueba implementado; no acredita registros de sensores físicos.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -639,8 +639,8 @@ Comprobar periodos vacíos o incompletos e impedir que se interpreten como cumpl
 **Evidencia y límite:** No se adjunta revisión integral de periodos sin datos.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -662,8 +662,8 @@ Generar CSV del historial e identificar envío, periodo y datos de prueba en la 
 **Evidencia y límite:** Exportación en cliente; no constituye endpoint de exportación TS06.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -685,8 +685,8 @@ Comprobar contenido, caracteres, falta de datos y errores antes de aceptar el ar
 **Evidencia y límite:** Falta registrar aceptación funcional de los archivos y errores.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -708,8 +708,8 @@ Aplicar autorización del servidor a envíos, alertas y recursos y rechazar coma
 **Evidencia y límite:** Aislamiento verificado en pruebas API; falta aceptación del equipo.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -731,8 +731,8 @@ Ejecutar accesos cruzados y comandos no autorizados y vincular resultados a ambo
 **Evidencia y límite:** Hay verificaciones de autorización; corresponde revisar su cobertura y aceptar el resultado.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -754,8 +754,8 @@ Validar capacidad positiva, placa y sensor únicos antes de guardar una unidad.
 **Evidencia y límite:** Implementado; revisión funcional del equipo abierta en registro original.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -777,8 +777,8 @@ Comprobar alta correcta, placa duplicada y capacidad inválida con persistencia 
 **Evidencia y límite:** No consta aceptación funcional completa de US14.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -800,8 +800,8 @@ Actualizar datos válidos y proteger los recursos que mantienen una asignación 
 **Evidencia y límite:** Implementado; se mantiene la revisión funcional abierta.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -823,8 +823,8 @@ Comprobar datos obligatorios, duplicados y edición de unidades asignadas sin al
 **Evidencia y límite:** Falta aceptación funcional integral de US15.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -846,8 +846,8 @@ Registrar datos y licencia única y validar los campos disponibles antes de habi
 **Evidencia y límite:** Registro implementado; vigencia de licencia no verificada.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -869,8 +869,8 @@ Aplicar la vigencia de la licencia y probar licencia vencida, inválida y duplic
 **Evidencia y límite:** Criterio de vigencia comprometido no verificado en el registro original.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -892,8 +892,8 @@ Validar disponibilidad y solapamiento para la reserva conjunta durante el interv
 **Evidencia y límite:** Validación descrita en API; aceptación del equipo abierta.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -915,8 +915,8 @@ Comprobar solapamiento de conductor y vehículo y ausencia de reservas parciales
 **Evidencia y límite:** Falta evidencia de aceptación integral de conflictos y simultaneidad.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -938,8 +938,8 @@ Mantener enlaces de entrada al login con perfil e idioma sin asignar privilegios
 **Evidencia y límite:** Entrada por perfil e idioma documentada en octubre; repositorio landing actualizado en release 0.1.0 del 10/11. Aceptación del equipo sin registro.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -961,8 +961,8 @@ Comprobar ambos segmentos e idiomas y documentar comportamiento cuando el acceso
 **Evidencia y límite:** No consta revisión integral del escenario de indisponibilidad.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -984,8 +984,8 @@ Definir destino autorizado y conectar el transporte de la solicitud con recepci�
 **Evidencia y límite:** No hay receptor operativo acreditado ni asignación histórica registrada.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1007,8 +1007,8 @@ Ejecutar recepción válida, correo inválido y fallo de transporte y conservar 
 **Evidencia y límite:** Depende del receptor; no se acepta una confirmación solo local como recepción.
 
 **Producto vinculado:** friotrack-landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1030,8 +1030,8 @@ Aplicar inglés por defecto y conservar el idioma explícito durante los flujos 
 **Evidencia y límite:** Recorridos registrados en ambos idiomas; revisar cobertura completa.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1053,8 +1053,8 @@ Comprobar textos y errores, cambios de idioma y ausencia de claves de traducció
 **Evidencia y límite:** No consta aceptación completa de traducciones y fallback.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1076,8 +1076,8 @@ Validar credenciales en servidor y utilizar únicamente los permisos devueltos p
 **Evidencia y límite:** Verificado en pruebas API y recorridos; aceptación de producto sin registro.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1099,8 +1099,8 @@ Comprobar credenciales correctas, incorrectas y restauración de sesión sin fil
 **Evidencia y límite:** Existe evidencia técnica; revisar cobertura con criterios vigentes.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1122,8 +1122,8 @@ Invalidar token en servidor y eliminar la referencia de sesión del cliente.
 **Evidencia y límite:** Revocación verificada según registro; falta aceptación del equipo.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1145,8 +1145,8 @@ Comprobar token revocado y sesión previamente expirada sin restaurar acceso.
 **Evidencia y límite:** Pruebas de sesión registradas; confirmar escenarios y aceptación.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1168,8 +1168,8 @@ Validar datos, correo único y términos y asignar exclusivamente el rol públic
 **Evidencia y límite:** Verificado por pruebas API; aceptación funcional del registro sin registro.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1191,8 +1191,8 @@ Comprobar intento de coordinador, duplicados y consentimiento ausente sin crear 
 **Evidencia y límite:** Hay comprobaciones API de seguridad; revisar cobertura funcional completa.
 
 **Producto vinculado:** friotrack-frontend.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1214,8 +1214,8 @@ Generar build reproducible y paquetes separados de frontend y API con configurac
 **Evidencia y límite:** Build y publicación registrados en recibos técnicos; no implica release GitHub aceptada.
 
 **Producto vinculado:** frontend + API + landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1237,8 +1237,8 @@ Contrastar HTTPS, hashes de archivos, permisos y rutas inexistentes contra la ve
 **Evidencia y límite:** Recibos de verificación disponibles; confirmar artefactos del corte revisado.
 
 **Producto vinculado:** frontend + API + landing.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1260,8 +1260,8 @@ Actualizar capítulos, enlaces, índice y anexos preservando atribuciones y los 
 **Evidencia y límite:** Contenido integrado en el informe; nueva revisión académica sin registro.
 
 **Producto vinculado:** report-friotrack.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1283,8 +1283,8 @@ Comprobar tablas, referencias, diagramas y formato de los entregables antes de a
 **Evidencia y límite:** Revisión técnica del 11/11: 22 diagramas, referencias y exportación comprobados. Falta aceptación del equipo; no acredita ejecución conjunta por los asignados históricos.
 
 **Producto vinculado:** report-friotrack.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1306,8 +1306,8 @@ Contrastar exposición y evaluación individual con integrantes y entrega y regi
 **Evidencia y límite:** Exposición y performance adjuntos; revisión del contenido por equipo sin registro.
 
 **Producto vinculado:** report-friotrack.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 
@@ -1329,8 +1329,8 @@ Incorporar registros reales de planning, review y retrospectiva y actualizar la 
 **Evidencia y límite:** Actas y captura actual de estados no adjuntas; no reconstruir reuniones inexistentes.
 
 **Producto vinculado:** report-friotrack.
-**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/main/assets/annexes/sprint2-backlog.csv
-**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack#31-user-stories
+**Fuente del backlog:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/main/assets/annexes/sprint2-backlog.csv
+**Criterios de las historias:** https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report#31-user-stories
 
 
 

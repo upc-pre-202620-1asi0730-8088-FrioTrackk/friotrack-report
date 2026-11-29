@@ -1,0 +1,22 @@
+# Atributos de calidad y verificación
+
+Los resultados corresponden al candidato técnico 0.4.1. Las comprobaciones locales no constituyen un SLA del servicio publicado ni una prueba de aceptación con usuarios.
+
+| ID | Atributo y escenario | Comportamiento requerido | Evidencia |
+| --- | --- | --- | --- |
+| QA-01 | Autorización: un cliente o una empresa intenta acceder a registros ajenos. | Filtrar consultas y rechazar identificadores conocidos o comandos sin permiso. | Integración PostgreSQL: aislamiento, 401/403/404 y restricciones de cuentas. |
+| QA-02 | Consistencia: dos coordinadores reservan el mismo recurso o un lote contiene una lectura inválida. | Aceptar una reserva compatible y confirmar o revertir el lote completo. | Pruebas concurrentes y rollback de lecturas, alertas e historial. |
+| QA-03 | Confidencialidad: se cierra sesión o se cambia acceso o contraseña. | Revocar sesiones y no devolver hashes ni credenciales de infraestructura. | Revocación persistida, restablecimiento de un uso y consulta de cuentas. |
+| QA-04 | Robustez: falta consentimiento o llega una solicitud de tamaño excesivo. | Rechazar antes de entregar correo; limitar el cuerpo a 64 KiB y evitar trazas internas en la respuesta. | 74 comprobaciones de integración; casos de consentimiento, 413 y cabeceras. |
+| QA-05 | Usabilidad por perfil: el cliente revisa una alerta térmica o de señal. | Mostrar instrucciones compatibles con sus permisos, título de señal y ausencia de medición cuando no existe. | Capturas y comprobación de coordinador/cliente en ES/EN. |
+| QA-06 | Adaptabilidad e idioma: consultas en móvil, tableta o escritorio. | Mantener navegación y contenido accesibles sin desbordamiento horizontal; conservar ES/EN. | Navegador a 390, 768 y 1440 px; diccionarios y textos del informe. |
+| QA-07 | Mantenibilidad: integrar una mejora entre productos. | Separar responsabilidades por contexto y capas, usar contratos, pruebas, ramas feature, PR e integración en develop/main. | Repositorios, CI y PR relacionados en Sprint 4. |
+| QA-08 | Trazabilidad: se solicita un informe después de actualizar un envío. | Obtener la copia persistida autorizada con fechas, rangos, lecturas, incidencias y procedencia. | Snapshot inmutable, pruebas de contenido del informe y descarga PDF. |
+| QA-09 | Privacidad: el visitante consulta condiciones antes del registro o contacto. | Explicar datos y terceros; permitir leer términos sin perder el formulario y exigir aceptación comercial. | Landing en ambos idiomas y prueba de apertura de términos desde registro. |
+| QA-10 | Disponibilidad: el proveedor de correo está sin configurar o el hosting queda inactivo. | Informar indisponibilidad sin afirmar una entrega inexistente; conservar los procedimientos de recuperación. | Capabilities, respuestas 503 y configuración de despliegue. |
+
+## Alcance de las comprobaciones
+
+El [registro técnico](../../assets/evidence/tb2-quality/technical-verification.json), la [integración](../../assets/evidence/tb2-quality/postgres-verification.json), el [navegador](../../assets/evidence/tb2-quality/browser-verification.json) y la [revisión de diseño](../../assets/evidence/tb2-quality/design-verification.json) identifican el método y los casos ejecutados. Las capturas con datos de demostración acreditan presentación; no demuestran reducción de pérdidas ni frecuencia de dificultades entre usuarios.
+
+La revisión no declara certificación WCAG, disponibilidad comercial garantizada ni validación de sensores físicos. La entrega externa de correo depende de las credenciales del proveedor del equipo.

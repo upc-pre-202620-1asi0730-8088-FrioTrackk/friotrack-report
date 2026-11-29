@@ -73,6 +73,7 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | AV2 | 15/11/2026 | Saavedra Flores, Rodrigo Andree | Revisión del informe en 13 commits: portada final, objetivos en español, planificación, matrices de participación, backlogs, fichas audiovisuales, enlaces y colaboración. |
 | Corrección AV2 · v3.0.1 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Hipótesis en español, objetivo de negocio del Sprint 3, cierre documental del backlog, cuentas de demostración, referencia Scalar y verificación de la landing publicada. |
 | Preparación TB2 · Sprint 4 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
+| Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
 
 <div style="page-break-after: always;"></div>
 
@@ -135,6 +136,12 @@ El avance de las 30 tareas se presenta en [Sprint Backlog 3](#5233-sprint-backlo
 ![Contribuciones al informe en el corte técnico de TB2](assets/evidence/tb2/report-collaboration.svg)
 
 El [registro por autor](assets/evidence/tb2/report-collaboration.json) identifica la revisión analizada y el conteo reproducible de commits sin merges. Incluye aportes históricos del informe. Los cambios del incremento se relacionan con sus productos en [Sprint 4](#524-sprint-4--tb2).
+
+### Colaboración en la revisión TB2 del 28 de noviembre
+
+![Contribuciones al informe en la revisión TB2](assets/evidence/tb2-quality/report-collaboration.svg)
+
+El [conteo reproducible por autor](assets/evidence/tb2-quality/report-collaboration.json) identifica la revisión fuente y conserva las contribuciones históricas. Los cambios de esta revisión se atribuyen mediante sus commits y PR; no se reasignan aportes entre integrantes.
 
 ### Gráficos de colaboración del informe
 
@@ -377,7 +384,9 @@ En su etapa inicial, FríoTrack enfoca sus operaciones en el mercado peruano. El
 
 **Product Description**
 
-FríoTrack es una plataforma web distribuida enfocada en la gestión inteligente y el monitoreo continuo de la cadena de frío, concebida para transformar los niveles de visibilidad, control operativo y trazabilidad térmica en el transporte terrestre de alimentos perecibles y productos congelados a nivel nacional. La solución centraliza y procesa en tiempo casi real la telemetría recolectada durante cada traslado, registrando de forma sistemática variables críticas como la temperatura ambiental e interna del compartimento frigorífico, la humedad relativa, la ubicación geográfica exacta del vehículo mediante posicionamiento GPS, la tipología de la carga transportada, los puntos de origen y destino, y la generación automática de alertas inmediatas ante cualquier excursión térmica o contingencia detectada durante el trayecto.
+FríoTrack es una plataforma web para coordinar y consultar el transporte refrigerado de alimentos. Reúne programación de envíos, recursos, condiciones registradas, alertas, atención, historial e informes. El Coordinador Logístico administra la operación de su empresa y el Cliente de Carga consulta sus envíos asignados.
+
+La propuesta contempla monitoreo durante el traslado. La versión académica usa datos de demostración y no presenta su registro manual como recepción autónoma desde sensores físicos. Las mejoras verificadas de TB2 se relacionan con sus historias y pruebas en Sprint 4.
 
 ### 1.2.1. Antecedentes y problemática
 
@@ -744,6 +753,8 @@ Tive ofrece una solución especializada para el monitoreo de temperatura y ubica
 ## 2.2. Entrevistas
 
 Se diseñó una investigación mediante entrevistas semiestructuradas dirigidas a representantes de ambos segmentos. En el material recopilado se registran tres entrevistas por segmento y se desarrollaron tres resúmenes en total.
+
+La etapa de descubrimiento exploró conservación, inventario y distribución de productos perecibles. Sus guiones y respuestas se conservan como registro de esa investigación. La delimitación posterior del producto prioriza el transporte refrigerado; la [síntesis de necesidades y personas](#23-needfinding) relaciona esas fuentes con el alcance elegido sin atribuir a las entrevistas validación de funciones que no se observaron.
 
 ### 2.2.1. Diseño de entrevistas
 
@@ -3158,10 +3169,10 @@ La organización del equipo es [upc-pre-202620-1asi0730-8088-FrioTrackk](https:/
 
 | Repository | Branch / location | Content |
 | --- | --- | --- |
-| [report-friotrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | `develop` → `main` | Informe acumulativo, imágenes, anexos y evidencias. |
-| [friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Repositorio independiente de la landing | HTML, estilos, internacionalización y contenido público. La publicación Azure se identifica mediante sus hashes de archivos. |
-| [friotrack-frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | `develop` → `main` | Aplicación Vue, pruebas y scripts de despliegue. |
-| [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | `develop` → `main` | API ASP.NET Core, configuración y pruebas del producto Web Services. |
+| [friotrack-report](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | `develop` → `main` | Informe acumulativo, imágenes, anexos y evidencias. |
+| [friotrack-website](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Repositorio independiente de la landing | HTML, estilos, internacionalización y contenido público. La publicación Azure se identifica mediante sus hashes de archivos. |
+| [friotrack-webapp](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | `develop` → `main` | Aplicación Vue, pruebas y scripts de despliegue. |
+| [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | `develop` → `main` | API ASP.NET Core, configuración y pruebas del producto Web Services. |
 
 La versión `v2.0.0` se integró desde `develop` hacia `main`. Las correcciones de cierre de TB1 siguen el mismo flujo sobre esas ramas existentes. Se conserva el historial previo. Los mensajes nuevos siguen Conventional Commits y describen el cambio en inglés. El versionado del informe es independiente de la versión del paquete frontend y de la versión devuelta por `/api/health`.
 
@@ -3169,7 +3180,7 @@ La integración del frontend está registrada en los [PR #4](https://github.com/
 
 #### Revisión de repositorios y releases
 
-La [consulta pública previa a la corrección del 10 de noviembre de 2026](assets/evidence/github-audit-2026-11-10.json) registra el estado histórico de repositorios y releases. La revisión añade [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) como repositorio público independiente y fuente canónica de Web Services. El incremento AV2 compila, verifica y empaqueta el servicio desde ese repositorio, separado del bundle Vue. Las versiones de la tabla siguiente son antecedentes de TB1; el corte AV2 se documenta en el Sprint 3.
+La [consulta pública previa a la corrección del 10 de noviembre de 2026](assets/evidence/github-audit-2026-11-10.json) registra el estado histórico de repositorios y releases. La revisión añade [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) como repositorio público independiente y fuente canónica de Web Services. El incremento AV2 compila, verifica y empaqueta el servicio desde ese repositorio, separado del bundle Vue. Las versiones de la tabla siguiente son antecedentes de TB1; el corte AV2 se documenta en el Sprint 3.
 
 | Producto | Versión de corrección | Alcance |
 | --- | --- | --- |
@@ -3216,11 +3227,13 @@ La configuración de la SPA define `VITE_API_URL` y `VITE_LANDING_URL`. La API s
 | API hosting | Windows App Service, .NET 10; `friotrack-api-bce6db1b` |
 | App Service plan | `plan-friotrack-free`, Free F1; Always On desactivado |
 | Transport | HTTPS; TLS mínimo 1.2 en App Service |
-| Persistence | Archivo JSON privado; una sola instancia |
+| Persistence | PostgreSQL privado en Neon; 18 tablas y acceso exclusivo por la API |
 
 El plan F1 puede requerir un arranque después de periodos de inactividad. La landing mantiene el formulario de contacto sin receptor comercial configurado; su validación no se presenta como una solicitud recibida.
 
-AV2 requiere una conexión privada PostgreSQL mediante `FRIOTRACK_DB` o `ConnectionStrings__FrioTrack`, con persistencia `postgres`, migraciones explícitas y CORS. Las semillas ficticias se habilitan de forma expresa en una base nueva y sus contraseñas se suministran como variables privadas. La base es privada y la SPA accede a los datos a través de la API. La publicación de 5.2.3.7 conserva los registros anteriores y separa los datos de demostración.
+La configuración vigente utiliza una conexión privada PostgreSQL mediante `FRIOTRACK_DB` o `ConnectionStrings__FrioTrack`, con persistencia `postgres`, migraciones explícitas y CORS. Las semillas ficticias se habilitan de forma expresa en una base nueva y sus contraseñas se suministran como variables privadas. La base es privada y la SPA accede a los datos a través de la API. La publicación de 5.2.3.7 conserva los registros anteriores y separa los datos de demostración.
+
+Los [atributos de calidad y sus escenarios](docs/tb2/quality-attributes.md) relacionan autorización, consistencia, robustez, usabilidad, adaptabilidad, mantenibilidad, trazabilidad y privacidad con comprobaciones reproducibles.
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
@@ -3732,7 +3745,7 @@ Scalar presenta la documentación interactiva de la API: autenticación Bearer, 
 | Registrar incidencia y leer avisos | `POST /api/shipments/{id}/incidents`, `POST /api/notifications/read` | Nota para incidencia; destinatario de sesión para avisos | `200`; errores de permisos/reglas | Lectura explícita del destinatario, no lectura automática. |
 | Generar y consultar reporte | `POST /api/shipments/{id}/reports`, `GET /api/reports/{id}` | Envío entregado; reporte autorizado | `200`; `400`, `401`, `403`, `404` según operación | Copia JSON persistida; no se presenta como PDF. |
 
-La especificación publicada se sirve en [/swagger/v1/swagger.json](https://friotrack-api-bce6db1b.azurewebsites.net/swagger/v1/swagger.json) y la referencia interactiva en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). La [comprobación original de Swagger](assets/evidence/av2/public-swagger-verification.json) se conserva como evidencia histórica del 14/11/2026. Estos paths pertenecen al host de la API, sin prefijo `/api`. Las mutaciones devuelven la proyección actualizada junto con el resultado; los errores incluyen código y mensaje. La tabla manual de TB1 no sustituye la especificación desplegada de AV2. El repositorio canónico es [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). Las operaciones ejecutadas desde Scalar deben respetar los mismos permisos que la SPA.
+La especificación publicada se sirve en [/swagger/v1/swagger.json](https://friotrack-api-bce6db1b.azurewebsites.net/swagger/v1/swagger.json) y la referencia interactiva en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). La [comprobación original de Swagger](assets/evidence/av2/public-swagger-verification.json) se conserva como evidencia histórica del 14/11/2026. Estos paths pertenecen al host de la API, sin prefijo `/api`. Las mutaciones devuelven la proyección actualizada junto con el resultado; los errores incluyen código y mensaje. La tabla manual de TB1 no sustituye la especificación desplegada de AV2. El repositorio canónico es [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). Las operaciones ejecutadas desde Scalar deben respetar los mismos permisos que la SPA.
 
 
 **Referencia Scalar — revisión del 26/11/2026**
@@ -3818,7 +3831,7 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | US22 | S4-T08 | Integrar administración de cuentas | 4 | Alexander Sebastián Atauje Barreto | Done | Navegador por perfil |
 | US21 | S4-T09 | Integrar recuperación de acceso | 4 | Alexander Sebastián Atauje Barreto | Done | Navegador y gateway HTTP |
 | TS07 / TS03 | S4-T10 | Completar contratos y baja lógica de recursos | 4 | Alexander Sebastián Atauje Barreto | Done | Contrato OpenAPI |
-| Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 23 pruebas C#, 71 PostgreSQL, 38 frontend y 15 de navegador |
+| Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador |
 | Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2/deployment.json) |
 | US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Do | Proveedor del equipo |
 | Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | Trello del equipo |
@@ -3831,12 +3844,12 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-La API 0.4.0 incorpora controllers REST dentro de IAM, Monitoring, Shipment Management, Commercial Contact y Alert and Reporting. Los contratos de comandos y consultas separan modificaciones y lecturas. Se mantienen EF Core/PostgreSQL, los agregados y las 18 tablas existentes. El generador de documentos y el adaptador SMTP implementan puertos de aplicación.
+La API 0.4.1 incorpora controllers REST dentro de IAM, Monitoring, Shipment Management, Commercial Contact y Alert and Reporting. Los contratos de comandos y consultas separan modificaciones y lecturas. Se mantienen EF Core/PostgreSQL, los agregados y las 18 tablas existentes. El generador de documentos y el adaptador SMTP implementan puertos de aplicación.
 
 | Producto | Funciones incorporadas | Fuente |
 | --- | --- | --- |
-| Web Services 0.4.0 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). |
-| SPA 0.4.0 | Analítica y auditoría, acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). |
+| Web Services 0.4.1 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). |
+| SPA 0.4.1 | Analítica y auditoría, acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). |
 | Landing Page | Mantiene los CTA por perfil, los videos publicados y los enlaces de comunidad. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/). |
 
 La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contracts.md) relacionan los conceptos de clase con las implementaciones y detallan los endpoints. La [matriz de cobertura](docs/tb2/requirements-coverage.csv) distingue implementación, dependencia de configuración y alcance posterior.
@@ -3845,10 +3858,10 @@ La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contrac
 
 | Comprobación | Resultado del corte | Evidencia |
 | --- | --- | --- |
-| Dominio C# | 23 pruebas aprobadas. | Reglas de estado, rangos, recursos y notificaciones de la API. |
-| Integración PostgreSQL 17 | 71 comprobaciones aprobadas; base local aislada y descartable. | [Recibo de integración](assets/evidence/tb2/postgres-verification.json). |
-| Frontend | 38 pruebas aprobadas de reglas y gateway; build de producción correcto. | Suite `tests/` del frontend. |
-| Navegador con API y PostgreSQL | 15 comprobaciones de perfiles, ES/EN y anchos 390, 768 y 1440. | [Recibo de navegador](assets/evidence/tb2/browser-verification.json). |
+| Dominio C# | 25 pruebas aprobadas. | Reglas de estado, rangos, recursos y notificaciones de la API. |
+| Integración PostgreSQL 17 | 74 comprobaciones aprobadas; base local aislada y descartable. | [Recibo de integración](assets/evidence/tb2-quality/postgres-verification.json). |
+| Frontend | 41 pruebas aprobadas de reglas y gateway; build de producción correcto. | Suite `tests/` del frontend. |
+| Navegador con API y PostgreSQL | 20 comprobaciones de perfiles, ES/EN y anchos 390, 768 y 1440. | [Recibo de navegador](assets/evidence/tb2-quality/browser-verification.json). |
 | Recuperación por correo | Enlace de un uso y vencimiento probados con SMTP local; el envío real depende de la configuración del proveedor. | Comprobaciones de token, sesión y estado no disponible en la suite PostgreSQL. |
 
 ![Analítica del coordinador en el entorno integrado de prueba](assets/evidence/tb2/analytics-coordinator-1440.png)
@@ -3882,7 +3895,7 @@ La publicación del 27/11/2026 corresponde a API `e8ae81f` y SPA `fb71ed4`. Se v
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-La API y la SPA 0.4.0 están publicadas y se comprobaron con las cuentas de ambos perfiles. El [recibo de despliegue](assets/evidence/tb2/deployment.json) identifica las revisiones y hashes de los artefactos. La [verificación pública](assets/evidence/tb2/public-verification.json) registra 8 comprobaciones de navegación y permisos y 38 rutas OpenAPI y el estado real de las capacidades.
+La API y la SPA 0.4.1 están publicadas y se comprobaron con las cuentas de ambos perfiles. El [recibo de despliegue](assets/evidence/tb2/deployment.json) identifica las revisiones y hashes de los artefactos. La [verificación pública](assets/evidence/tb2/public-verification.json) registra 8 comprobaciones de navegación y permisos y 38 rutas OpenAPI y el estado real de las capacidades.
 
 ![Analítica del coordinador en Azure](assets/evidence/tb2/public-analytics-coordinator-1440.png)
 
@@ -4164,6 +4177,20 @@ La captura de AV2-L02 acredita la sesión remota. El hallazgo procede de la resp
 
 ![Evidencia H-03: cuenta Cliente de Carga con instrucciones de registro de acciones correctivas](assets/images/chapter-05/av2/validation-irma-barreto.png)
 
+#### Revisión técnica de las mejoras en TB2
+
+| Hallazgo | Cambio implementado | Verificación técnica | Evaluación con participantes |
+| --- | --- | --- | --- |
+| H-01 | Informe bilingüe con ruta, estado, fechas, rangos, lecturas, alertas y atención. | Contenido probado y descarga autorizada; conserva el snapshot de origen. | Comprobar lectura y comunicación del resumen sin ayuda. |
+| H-02 | Mensaje explícito de transporte en alertas y alcance de la demostración en términos. | Revisión de mensajes y de sus versiones ES/EN. | Repetir la distinción entre temperatura de transporte y vencimiento de inventario. |
+| H-03 | Ayuda diferenciada por rol; el cliente consulta las acciones del coordinador. | Pruebas y capturas de ambos perfiles; la API conserva el rechazo de comandos sin permiso. | Observar la comprensión del rol y su alcance en una nueva sesión. |
+
+![Alertas del cliente en TB2: instrucciones de consulta](assets/evidence/tb2-quality/alerts-cargo-client-es.png)
+
+![Alertas del coordinador en TB2: atención de incidencias](assets/evidence/tb2-quality/alerts-coordinator-es.png)
+
+La [verificación técnica](assets/evidence/tb2-quality/technical-verification.json) distingue corrección del software y aceptación del usuario. Los hallazgos AV2 se conservan con su fecha y contexto original; las nuevas capturas corresponden al candidato TB2.
+
 #### Prioridad y seguimiento
 
 | Orden | Hallazgo | Seguimiento | Evidencia de cierre requerida |
@@ -4363,10 +4390,10 @@ La evaluación conserva las calificaciones del [documento compartido por el equi
 
 | Product | Repository / source | Content |
 | --- | --- | --- |
-| Project Report | [report-friotrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | Informe, recursos y anexos; consolidación en `develop` e integración en `main`. |
-| Landing Page | [friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Fuente independiente de la landing. |
-| Frontend Web Application | [friotrack-frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | Vue/PrimeVue, pruebas y configuración Azure. |
-| Web Services | [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | ASP.NET Core, autenticación, autorización, EF Core/PostgreSQL, comandos de dominio y OpenAPI; producto versionado independientemente. |
+| Project Report | [friotrack-report](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | Informe, recursos y anexos; consolidación en `develop` e integración en `main`. |
+| Landing Page | [friotrack-website](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Fuente independiente de la landing. |
+| Frontend Web Application | [friotrack-webapp](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | Vue/PrimeVue, pruebas y configuración Azure. |
+| Web Services | [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | ASP.NET Core, autenticación, autorización, EF Core/PostgreSQL, comandos de dominio y OpenAPI; producto versionado independientemente. |
 
 La API dispone de [repositorio público independiente](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). La copia `api/` del frontend y sus scripts anteriores fueron retirados del corte AV2. La API canónica implementa EF Core/PostgreSQL en su repositorio independiente. El almacén JSON y los recibos TB1 se conservan como antecedentes; no se migran automáticamente al nuevo destino.
 

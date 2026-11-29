@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-29T01:28:07.668Z",
+  "scope": "Local candidate, isolated PostgreSQL and fresh browser; not participant acceptance",
+  "apiVersion": "0.4.1",
+  "frontendVersion": "0.4.1",
+  "domainTests": {
+    "passed": 25
+  },
+  "postgresChecks": {
+    "passed": 74
+  },
+  "frontendTests": {
+    "passed": 41
+  },
+  "landingTests": {
+    "passed": 6
+  },
+  "browserChecks": {
+    "passed": 20
+  },
+  "designChecks": {
+    "passed": 8
+  },
+  "deliveryPdfGenerated": false
+}
