@@ -4243,7 +4243,7 @@ Los enlaces identifican el mismo material de presentación en las plataformas co
 
 ## Conclusiones
 
-El Sprint 4 amplía la operación de FríoTrack con comparación mensual y trimestral de rutas, consulta de acciones e informes, gestión de acceso por empresa y recepción atómica de lotes de demostración. Los casos de prueba verifican que el cliente conserve su alcance asignado y que los cambios de acceso y contraseña revoquen sesiones. La recuperación está implementada y requiere conectar un proveedor para la entrega real de correo.
+El Sprint 4 amplía la operación de FríoTrack con comparación mensual y trimestral de rutas, consulta de acciones e informes, gestión de acceso por empresa y recepción atómica de lotes de demostración. Los casos de prueba verifican que el cliente conserve su alcance asignado y que los cambios de acceso y contraseña revoquen sesiones. La recuperación está implementada y su entrega SMTP fue comprobada en el entorno publicado; la recepción comercial permanece pendiente de una prueba autorizada independiente.
 
 La arquitectura conserva ASP.NET Core y EF Core/PostgreSQL en los servicios, Vue y PrimeVue en la SPA, y puertos para las integraciones. Los controllers del incremento aplican recursos tipados y contratos separados de comandos y consultas. Los resultados de pruebas son evidencia técnica y se distinguen de la aceptación de los usuarios y de la retrospectiva del equipo.
 
