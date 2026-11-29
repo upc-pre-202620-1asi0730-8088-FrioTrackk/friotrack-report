@@ -139,6 +139,11 @@ assert not re.search(r'\b(?:API|REST|PostgreSQL|EF Core|SDK)\b',sprint3goal), 'S
 final_backlog=list(csv.DictReader((repo/'assets/annexes/sprint4-backlog.csv').open(encoding='utf-8-sig',newline='')))
 assert len({row['Task Id'] for row in final_backlog})==len(final_backlog), 'Duplicate Sprint 4 task'
 assert all(4<=int(row['Estimation (Hours)'])<=8 and row['Status'] in ('To Do','In Process','To Review','Done') for row in final_backlog), 'Invalid Sprint 4 task'
+for row in final_backlog:
+    task_id = row['Task Id']
+    assert row['Assigned To'].strip(), f'{task_id} is missing an assignee'
+    if row['Status'] == 'Done':
+        assert row['Evidence'].strip(), f'{task_id} is Done without recorded evidence'
 coverage=list(csv.DictReader((repo/'docs/tb2/requirements-coverage.csv').open(encoding='utf8',newline='')))
 coverage_ids=[row['Story Id'] for row in coverage]
 assert len(set(coverage_ids))==len(coverage_ids), 'A TB2 story appears more than once in the coverage matrix'
