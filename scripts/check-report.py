@@ -106,21 +106,24 @@ for entry in schema_manifest:
     assert editable.tag=='mxfile' and len(editable.findall('diagram'))==1, 'Invalid AV2 editable'
     assert 'assets/architecture/av2/'+entry['svg'] in text, 'AV2 schema view missing from report'
 
-av2_docs=list((repo/'docs/av2').glob('*.md'))+[av2/'README.md']
-av2_links=0
-for doc in av2_docs:
+document_links=collections.Counter()
+supplemental_docs = {
+    'av2': [*(repo/'docs/av2').glob('*.md'), av2/'README.md'],
+    'tb2': list((repo/'docs/tb2').glob('*.md')),
+}
+for milestone, doc in ((milestone, doc) for milestone, docs in supplemental_docs.items() for doc in docs):
     content=doc.read_text(encoding='utf-8-sig')
     for raw in re.findall(r'!?\[[^\]]*\]\(([^\s]+?)(?:\s+"[^"]*")?\)',content):
         link=html.unescape(raw.strip('<>'))
         if re.match(r'^[a-zA-Z]+:',link):continue
-        av2_links+=1
+        document_links[milestone]+=1
         target,_,anchor=link.partition('#')
         resolved=(doc.parent/unquote(target)).resolve() if target else doc.resolve()
-        assert resolved.is_relative_to(repo.resolve()) and resolved.is_file(), 'Missing AV2 document link: '+raw
+        assert resolved.is_relative_to(repo.resolve()) and resolved.is_file(), f'Missing document link in {doc.name}: {raw}'
         if anchor and resolved.suffix.lower()=='.md':
             headings={slug(h) for h in re.findall(r'^#{1,6} (.+)$',resolved.read_text(encoding='utf-8-sig'),re.M)}
             headings.update(re.findall(r'(?:id|name)=[\"\']([^\"\']+)',resolved.read_text(encoding='utf-8-sig')))
-            assert unquote(anchor) in headings, 'Missing AV2 document anchor: '+raw
+            assert unquote(anchor) in headings, f'Missing document anchor in {doc.name}: {raw}'
 proposal=list(csv.DictReader((repo/'docs/av2/sprint3-backlog-proposal.csv').open(encoding='utf-8-sig',newline='')))
 assert len({row['Task Id'] for row in proposal})==len(proposal), 'Duplicate Sprint 3 proposal task'
 assert all(4<=int(row['Proposed Estimation Hours'])<=8 for row in proposal), 'Invalid proposed task hours'
@@ -138,8 +141,6 @@ assert len({row['Task Id'] for row in final_backlog})==len(final_backlog), 'Dupl
 assert all(4<=int(row['Estimation (Hours)'])<=8 and row['Status'] in ('To Do','In Process','To Review','Done') for row in final_backlog), 'Invalid Sprint 4 task'
 coverage=list(csv.DictReader((repo/'docs/tb2/requirements-coverage.csv').open(encoding='utf8',newline='')))
 assert set(row['Story Id'] for row in coverage)==set(results['storyIds']), 'TB2 coverage must include every story'
-for raw in re.findall(r'!?\[[^\]]*\]\(([^\s]+?)\)',(repo/'docs/tb2/architecture-and-contracts.md').read_text(encoding='utf8')):
-    if not re.match(r'^[a-zA-Z]+:',raw): assert (repo/'docs/tb2'/unquote(raw.split('#')[0])).is_file(), 'Missing TB2 architecture reference'
-results['tb2']={'tasks':len(final_backlog),'hours':sum(int(row['Estimation (Hours)']) for row in final_backlog),'coverage':len(coverage)}
-results['av2']={'tables':len(tables),'foreignKeys':sum(len(t['foreignKeys']) for t in tables.values()),'schemaViews':len(schema_manifest),'documentLinksChecked':av2_links,'proposedTasks':len(proposal),'proposedHours':sum(int(row['Proposed Estimation Hours']) for row in proposal)}
+results['tb2']={'tasks':len(final_backlog),'hours':sum(int(row['Estimation (Hours)']) for row in final_backlog),'coverage':len(coverage),'documentLinksChecked':document_links['tb2']}
+results['av2']={'tables':len(tables),'foreignKeys':sum(len(t['foreignKeys']) for t in tables.values()),'schemaViews':len(schema_manifest),'documentLinksChecked':document_links['av2'],'proposedTasks':len(proposal),'proposedHours':sum(int(row['Proposed Estimation Hours']) for row in proposal)}
 print(json.dumps(results,ensure_ascii=True,indent=2))
