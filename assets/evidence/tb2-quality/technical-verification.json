@@ -21,5 +21,15 @@
   "designChecks": {
     "passed": 8
   },
-  "deliveryPdfGenerated": false
+  "deliveryPdfGenerated": false,
+  "publicVerification": {
+    "checks": 17,
+    "openApiPaths": 38,
+    "status": "passed",
+    "sourceRevisions": {
+      "api": "eb895d87bdac9568c8a8095b1d1d2db90ae9a325",
+      "frontend": "cdd32d91e0b84b4ad04e95cd50317d9e078e9b61",
+      "landing": "648c2359cab9fa6b12ee84b95a262b3d72b81102"
+    }
+  }
 }

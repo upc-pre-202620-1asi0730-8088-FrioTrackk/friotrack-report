@@ -3809,7 +3809,7 @@ El incremento del Sprint 4 amplía la supervisión del transporte con análisis 
 
 | Aspecto | Aporte registrado | Evidencia |
 | --- | --- | --- |
-| Desarrollo y pruebas del incremento | Alexander Sebastián Atauje Barreto. | [PR de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/pull/3), [PR de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/pull/8) y pruebas del corte. |
+| Desarrollo y pruebas del incremento | Alexander Sebastián Atauje Barreto. | [PR de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/pull/5), [PR de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/pull/9) y pruebas del corte. |
 | Reporte y trazabilidad | Alexander Sebastián Atauje Barreto. | Sprint 4, matriz de cobertura y referencias de implementación. |
 | Entrevistas y comunicación de AV2 | Aportes históricos de Alexander, Joaquín, Rodrigo y Nayely. | Fichas de 5.3 y recursos de 5.4–5.5, identificados como AV2. |
 
@@ -3832,7 +3832,7 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | US21 | S4-T09 | Integrar recuperación de acceso | 4 | Alexander Sebastián Atauje Barreto | Done | Navegador y gateway HTTP |
 | TS07 / TS03 | S4-T10 | Completar contratos y baja lógica de recursos | 4 | Alexander Sebastián Atauje Barreto | Done | Contrato OpenAPI |
 | Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador |
-| Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2/deployment.json) |
+| Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2-quality/deployment.json) |
 | US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Do | Proveedor del equipo |
 | Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | Trello del equipo |
 | Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
@@ -3891,17 +3891,19 @@ La publicación del incremento conserva la base existente y utiliza la configura
 
 La disponibilidad del correo se consulta en `/api/capabilities`. Un proveedor sin configurar se informa como no disponible. Las lecturas y coordenadas siguen siendo de demostración, y la integración del mapa conserva OpenStreetMap y su atribución.
 
-La publicación del 27/11/2026 corresponde a API `e8ae81f` y SPA `fb71ed4`. Se verificaron 20 archivos publicados de la SPA. La configuración y los datos existentes se conservaron.
+La revisión publicada el 28/11/2026 corresponde a API `eb895d8`, SPA `cdd32d9` y landing `648c235`. Se verificaron 20 archivos de la SPA y 15 de la landing. La base y su configuración se conservaron; la API se comprobó sobre IIS con rechazo HTTP 413 de solicitudes que superan el límite configurado.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-La API y la SPA 0.4.1 están publicadas y se comprobaron con las cuentas de ambos perfiles. El [recibo de despliegue](assets/evidence/tb2/deployment.json) identifica las revisiones y hashes de los artefactos. La [verificación pública](assets/evidence/tb2/public-verification.json) registra 8 comprobaciones de navegación y permisos y 38 rutas OpenAPI y el estado real de las capacidades.
+La API y la SPA 0.4.1 están publicadas y se comprobaron con las cuentas de ambos perfiles. El [recibo de despliegue](assets/evidence/tb2-quality/deployment.json) identifica las revisiones y hashes de los artefactos. La [verificación pública](assets/evidence/tb2-quality/public-verification.json) registra 17 comprobaciones de navegación y permisos y 38 rutas OpenAPI y el estado real de las capacidades.
 
-![Analítica del coordinador en Azure](assets/evidence/tb2/public-analytics-coordinator-1440.png)
+![Analítica del coordinador en Azure](assets/evidence/tb2-quality/public-analytics-coordinator-1440.png)
 
-![Analítica del cliente en Azure](assets/evidence/tb2/public-analytics-cargo-client-390.png)
+![Analítica del cliente en Azure](assets/evidence/tb2-quality/public-analytics-cargo-client-390.png)
 
-![Consulta trimestral del coordinador en Azure](assets/evidence/tb2/public-quarterly-coordinator.png)
+![Consulta trimestral del coordinador en Azure](assets/evidence/tb2-quality/public-quarterly-coordinator.png)
+
+![Landing publicada: contacto e iconos sociales](assets/evidence/tb2-quality/public-social-es.png)
 
 El corte técnico relaciona cambios de API, integración de la SPA, pruebas y reporte con sus commits y PR. La colaboración audiovisual se incorpora mediante la retrospectiva y los testimonios del equipo en sus respectivos registros. Los aportes de otros sprints se conservan en las secciones históricas.
 
