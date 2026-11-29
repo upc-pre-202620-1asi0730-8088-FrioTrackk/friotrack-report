@@ -12,7 +12,7 @@ US06,Detección de excursiones térmicas,Implementado en el alcance de demostrac
 US07,Notificaciones de incidencias en plataforma,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US08,Configuración de umbrales térmicos,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US09,Historial de alertas emitidas,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
-US35,Registro de acción correctiva,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
+US35,Registro de acción correctiva,Implementado en el alcance de demostración,"El coordinador registra la atención; el cliente consulta el historial. Una lectura posterior dentro de ambos rangos confirma la recuperación."
 TS02,Endpoint de consulta de alertas,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US10,Consulta de historial térmico,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US11,Exportación de informes de trazabilidad,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
@@ -20,7 +20,7 @@ US12,Gráficos estadísticos comparativos,Implementado en el alcance de demostra
 US13,Registro de bitácora de auditoría,Implementado en el alcance de demostración,Bitácora por periodo UTC y nombre de usuario. Una acción correctiva se muestra una vez; las lecturas individuales de un lote se conservan.
 US28,Generación de reportes PDF ejecutivos,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US29,Panel de analítica de incidencias,Implementado en el alcance de demostración,Analítica mensual y trimestral por rutas; agrega las lecturas individuales del periodo y conserva valores nulos cuando no existen muestras.
-US36,Consulta de envíos del Cliente de Carga,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
+US36,Consulta de envíos del Cliente de Carga,Implementado en el alcance de demostración,"La consulta devuelve solo envíos asignados a la cuenta. El acceso a un identificador ajeno se comprueba en la verificación de PostgreSQL."
 TS06,Endpoint de exportación de reportes,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US14,Registro de nueva unidad refrigerada,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US15,Edición de datos de unidad,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
@@ -36,9 +36,9 @@ US27,Preguntas frecuentes (FAQ),Implementado en el alcance de demostración,"Fun
 US31,Planes y acceso desde la Landing,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US30,Gestión de multi-idioma (i18n),Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 TS07,Documentación Swagger OpenAPI,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
-US19,Inicio de sesión en el sistema,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
-US20,Cierre de sesión seguro,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
+US19,Inicio de sesión en el sistema,Implementado en el alcance de demostración,"El servidor obtiene el perfil de la cuenta y devuelve una sesión opaca. El rol indicado en la URL solo orienta la pantalla de acceso."
+US20,Cierre de sesión seguro,Implementado en el alcance de demostración,"Salir revoca la sesión en el servidor y retira la sesión del navegador. La verificación de integración prueba que un token revocado se rechaza."
 US21,Recuperación de contraseña,Parcial,El flujo está implementado y probado con SMTP local; requiere configurar el proveedor para entregar mensajes reales.
-US22,Gestión de perfiles de usuario,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
-US32,Registro de Cliente de Carga,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
-TS05,Endpoint de autenticación y sesión,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
+US22,Gestión de perfiles de usuario,Implementado en el alcance de demostración,"Cada cuenta puede editar sus datos de contacto. La administración de rol y habilitación corresponde al coordinador de la misma empresa."
+US32,Registro de Cliente de Carga,Implementado en el alcance de demostración,"El registro público requiere consentimiento y crea un cliente de carga. El coordinador le asigna envíos después del registro."
+TS05,Endpoint de autenticación y sesión,Implementado en el alcance de demostración,"La API emite y verifica sesiones Bearer opacas. Consulta las rutas de identidad de la especificación y las pruebas de expiración y revocación."
