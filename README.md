@@ -4501,6 +4501,7 @@ La entrega se organiza según el enunciado de TB1, páginas 31–32. Los archivo
 | [Published files](assets/evidence/azure-file-verification.json) | Comparación SHA-256 de los archivos públicos. |
 | [API HTTPS checks](assets/evidence/azure-api-verification.json) | Autenticación y autorización del servicio publicado. |
 | [Browser checks](assets/evidence/azure-browser-verification.json) | Login, aislamiento de cuenta, refresco y logout. |
+| [Sprint 4 en Trello](assets/evidence/tb2/trello-sprint4.json) | URLs reales, estados observados, responsables, estimaciones, aceptación y evidencias disponibles de S4-T13 a S4-T20. |
 | [Configuración SMTP en Azure](assets/evidence/tb2/smtp-azure-settings-1.png), [variables complementarias](assets/evidence/tb2/smtp-azure-settings-2.png) | Evidencia visual de las variables privadas del proveedor SMTP configuradas en App Service; los valores permanecen ocultos. |
 | [Correo de recuperación recibido](assets/evidence/tb2/smtp-recovery-email.png) | Recepción real del mensaje de recuperación en una cuenta autorizada. |
 | [Formulario de restablecimiento](assets/evidence/tb2/smtp-reset-form-en.png), [confirmación en español](assets/evidence/tb2/smtp-reset-success-es.png) | Recorrido completo del enlace de un solo uso y confirmación del cambio de contraseña. |

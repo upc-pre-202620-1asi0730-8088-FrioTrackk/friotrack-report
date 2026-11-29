@@ -1,0 +1,85 @@
+{
+  "board": "https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack",
+  "verified_on": "2026-11-29",
+  "source": "real Trello board",
+  "cards": [
+    {
+      "id": "S4-T13",
+      "url": "https://trello.com/c/4o4nZ8h8/98-s4-t13-configurar-y-comprobar-smtp-real",
+      "status": "En proceso",
+      "responsible": "BlackStartup",
+      "estimate_hours": 4,
+      "acceptance": "Authorized recovery email is received and the single-use reset link completes successfully.",
+      "evidence": [
+        "10be8b4",
+        "0018b33",
+        "fcb636f"
+      ]
+    },
+    {
+      "id": "S4-T14",
+      "url": "https://trello.com/c/A0BX3h3E/99-s4-t14-actualizar-tablero-trello-y-evidencias",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 4,
+      "acceptance": "Sprint 4 cards contain identifiers, ownership, estimates, acceptance criteria and real evidence links.",
+      "evidence": [
+        "trello-sprint4.json"
+      ]
+    },
+    {
+      "id": "S4-T15",
+      "url": "https://trello.com/c/I9DxKApx/100-s4-t15-ejecutar-validaciones-aut%C3%B3nomas-y-completar-fichas",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 8,
+      "acceptance": "Autonomous sessions and authentic validation forms cover both target segments.",
+      "evidence": []
+    },
+    {
+      "id": "S4-T16",
+      "url": "https://trello.com/c/1Sn16fNc/101-s4-t16-grabar-y-publicar-about-the-product",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 6,
+      "acceptance": "The final product video is published with the required demonstration and authentic opinions.",
+      "evidence": []
+    },
+    {
+      "id": "S4-T17",
+      "url": "https://trello.com/c/Fof321N1/102-s4-t17-grabar-y-publicar-about-the-team",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 6,
+      "acceptance": "The team video includes the real meeting, retrospective and member testimonies.",
+      "evidence": []
+    },
+    {
+      "id": "S4-T18",
+      "url": "https://trello.com/c/xnuEipSP/103-s4-t18-preparar-y-grabar-exposici%C3%B3n-tb2",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 8,
+      "acceptance": "The final presentation and recorded TB2 exposition are available with all members participating.",
+      "evidence": []
+    },
+    {
+      "id": "S4-T19",
+      "url": "https://trello.com/c/BpfQ1IEi/104-s4-t19-obtener-evaluaci%C3%B3n-del-team-leader",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 4,
+      "acceptance": "The Team Leader records the real responsibilities and evaluation for TB2.",
+      "evidence": []
+    },
+    {
+      "id": "S4-T20",
+      "url": "https://trello.com/c/GIA37IE0/105-s4-t20-empaquetar-y-registrar-entrega-final",
+      "status": "To-do",
+      "responsible": "BlackStartup",
+      "estimate_hours": 6,
+      "acceptance": "Final videos, permissions, report sections and delivery exports are checked before closure.",
+      "evidence": []
+    }
+  ]
+}

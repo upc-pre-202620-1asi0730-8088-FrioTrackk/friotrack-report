@@ -12,7 +12,7 @@ TS07 / TS03,S4-T10,Completar contratos y baja lógica de recursos,"Mantener Scal
 Calidad,S4-T11,Verificar reglas y recorrido integrado,"Ejecutar pruebas de dominio, integración, gateway y navegador.",8,Alexander Sebastián Atauje Barreto,Done,"25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador"
 Despliegue,S4-T12,Publicar el incremento,"Conservar datos, comprobar los artefactos y probar ambos perfiles.",8,Alexander Sebastián Atauje Barreto,Done,Publicación y verificación pública del 27/11/2026
 US21 / US25,S4-T13,Conectar proveedor de correo,Configurar remitente y credenciales privadas; comprobar una entrega autorizada.,4,Equipo BlackStartup,To Review,SMTP configurado en Azure y recuperación verificada; revisión del equipo pendiente
-Gestión,S4-T14,Actualizar tablero del sprint,Relacionar las tarjetas terminadas con evidencias e incorporar una captura real.,4,Equipo BlackStartup,To Do,Trello del equipo
+Gestión,S4-T14,Actualizar tablero del sprint,Relacionar las tarjetas terminadas con evidencias e incorporar una captura real.,4,Equipo BlackStartup,To Do,assets/evidence/tb2/trello-sprint4.json; captura del tablero pendiente
 Validación,S4-T15,Registrar validación del incremento,Completar participantes y tareas autónomas de ambos segmentos con el perfil correcto.,8,Equipo BlackStartup,To Do,Sesiones y fichas reales
 Comunicación,S4-T16,Publicar About-the-Product final,Integrar demostración y una opinión real de cada segmento.,6,Equipo BlackStartup,To Do,Stream y YouTube
 Colaboración,S4-T17,Publicar About-the-Team final,"Incluir reunión presencial, retrospectiva y testimonios de los cuatro miembros.",6,Equipo BlackStartup,To Do,Stream y YouTube
