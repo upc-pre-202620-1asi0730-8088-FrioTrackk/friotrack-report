@@ -74,6 +74,7 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | Corrección AV2 · v3.0.1 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Hipótesis en español, objetivo de negocio del Sprint 3, cierre documental del backlog, cuentas de demostración, referencia Scalar y verificación de la landing publicada. |
 | Preparación TB2 · Sprint 4 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
 | Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
+| Evidencia TB2 · SMTP y Trello | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
 
 <div style="page-break-after: always;"></div>
 
