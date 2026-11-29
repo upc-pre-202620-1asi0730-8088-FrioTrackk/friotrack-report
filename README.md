@@ -96,15 +96,15 @@ El equipo activo está conformado por Alexander, Joaquín, Rodrigo y Nayely. Ben
 
 | Integrante | Usuario de GitHub | Commits del informe (sin merges) | Evidencia |
 | --- | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c). |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c). |
 | Bardales Rodriguez, Benjamin Elias | Benja72312 | 0 | Retirado del equipo en TB1; sin participación en esta entrega. Se conservan sus aportes históricos de AV1. |
-| Daga Chávez, Joaquín Leonardo | Eshnikeee | 8 | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/369cc991c51dd2424aded38766728918bf27de71). |
-| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 13 | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/d525d9e34c6469488dca96042e610adbd6739b6d). |
-| Vera Solsol, Nayely Macarena | Macaxprogram29 | 4 | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e). |
+| Daga Chávez, Joaquín Leonardo | Eshnikeee | 8 | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/369cc991c51dd2424aded38766728918bf27de71). |
+| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 13 | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d525d9e34c6469488dca96042e610adbd6739b6d). |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | 4 | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e). |
 
 La captura de GitHub Contributors y los metadatos del mismo corte se presentan en 5.2.2.8.
 
-Los registros completos y sus fechas están en [current-commits.json](assets/evidence/current-commits.json). La integración de autenticación, API y configuración Azure se registra además en el [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend). La evaluación individual corresponde al Team Leader y no se deduce de la cantidad de commits.
+Los registros completos y sus fechas están en [current-commits.json](assets/evidence/current-commits.json). La integración de autenticación, API y configuración Azure se registra además en el [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). La evaluación individual corresponde al Team Leader y no se deduce de la cantidad de commits.
 
 ### Entrega AV2
 
@@ -112,15 +112,15 @@ El equipo activo está conformado por Alexander, Joaquín, Rodrigo y Nayely. El 
 
 | Integrante | Usuario de GitHub | Commits del informe (sin merges) | Evidencia |
 | --- | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Documentación de arquitectura relacional e integración del Sprint 3, evidencias de pruebas y despliegue, presentación base y entrevistas de Farit Santoyo e Irma Barreto. [f155aba](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/f155aba22acdcac35619b71eec3a5c4c4b3c6349), [1302fe8](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/1302fe84b55c663c7141ff0f4b1b44c6f52aeb82), [d94d6b2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/d94d6b2d40ad222c7ed2b48b3a4824e341de629e) y [5e1b01f](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/5e1b01f02486babe7bf0f6157841252e63208f4b). |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Documentación de arquitectura relacional e integración del Sprint 3, evidencias de pruebas y despliegue, presentación base y entrevistas de Farit Santoyo e Irma Barreto. [f155aba](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/f155aba22acdcac35619b71eec3a5c4c4b3c6349), [1302fe8](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/1302fe84b55c663c7141ff0f4b1b44c6f52aeb82), [d94d6b2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d94d6b2d40ad222c7ed2b48b3a4824e341de629e) y [5e1b01f](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/5e1b01f02486babe7bf0f6157841252e63208f4b). |
 | Bardales Rodriguez, Benjamin Elias | Benja72312 | 0 | Retirado del equipo; sin participación registrada en AV2. Se conservan sus aportes históricos de AV1. |
-| Daga Chávez, Joaquín Leonardo | Eshnikeee | 16 | Entrevista de validación de Gustavo Honorio y 13 actualizaciones del Sprint 3: objetivo, alcance, aceptación, matriz, evidencias, videos e índice. [bdcdb8d](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/bdcdb8daf430f537f88c197cf22a71b0a2edd306), [0ce82e4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/0ce82e43f328d011ebf5b91472341037fada465b) y [cbe1271](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/cbe1271dfe4f18a97e7e08d28a704ef17a4598e2). |
-| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 14 | Estandarización de fichas de validación, entrevista de Jari Hassan Syeda y 13 commits de revisión del informe: carátula, planificación, objetivos en español, matrices, backlogs, videos y registro de colaboración. [75b182b](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/75b182b2ce15bc9724b895666f9ad3f82f032cb9). |
-| Vera Solsol, Nayely Macarena | Macaxprogram29 | 35 | Incorporación de enlaces de About-the-Product, captura de Trello y actualización de tareas, estados, responsables y evidencias del Sprint Backlog 3; integración del backlog en el informe. [52a38f4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/52a38f43104b66ee7ffa36a8f7f599d888d406e8), [1e299b3](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/1e299b35314c6e1bd233ae23028b6e61493814da) y [6060878](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/60608781ab84deaf60fa7aca22abf596a221b270). |
+| Daga Chávez, Joaquín Leonardo | Eshnikeee | 16 | Entrevista de validación de Gustavo Honorio y 13 actualizaciones del Sprint 3: objetivo, alcance, aceptación, matriz, evidencias, videos e índice. [bdcdb8d](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/bdcdb8daf430f537f88c197cf22a71b0a2edd306), [0ce82e4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0ce82e43f328d011ebf5b91472341037fada465b) y [cbe1271](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/cbe1271dfe4f18a97e7e08d28a704ef17a4598e2). |
+| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 14 | Estandarización de fichas de validación, entrevista de Jari Hassan Syeda y 13 commits de revisión del informe: carátula, planificación, objetivos en español, matrices, backlogs, videos y registro de colaboración. [75b182b](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/75b182b2ce15bc9724b895666f9ad3f82f032cb9). |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | 35 | Incorporación de enlaces de About-the-Product, captura de Trello y actualización de tareas, estados, responsables y evidencias del Sprint Backlog 3; integración del backlog en el informe. [52a38f4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/52a38f43104b66ee7ffa36a8f7f599d888d406e8), [1e299b3](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/1e299b35314c6e1bd233ae23028b6e61493814da) y [6060878](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/60608781ab84deaf60fa7aca22abf596a221b270). |
 
-El [historial de develop](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commits/develop/) permite consultar autores, fechas y cambios. El conteo excluye merges y se limita al repositorio del informe. Las tareas de implementación conservan la atribución indicada en sus evidencias.
+El [historial de develop](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/develop/) permite consultar autores, fechas y cambios. El conteo excluye merges y se limita al repositorio del informe. Las tareas de implementación conservan la atribución indicada en sus evidencias.
 
-La implementación relacional y sus pruebas se registran en la [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf), la integración REST en el [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) y la preparación de reproductores en la [landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/36f206712d0952b41ad6b3e6893645d9a0fcc682), con autor registrado Alexander1Alexander2. Nayely realizó el video About-the-Product y su [configuración publicada en la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/6f8e6a090ba20c3b4195d6acb598d2b46bb837fe). El conteo de la tabla comprende únicamente el repositorio del informe.
+La implementación relacional y sus pruebas se registran en la [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf), la integración REST en el [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) y la preparación de reproductores en la [landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/36f206712d0952b41ad6b3e6893645d9a0fcc682), con autor registrado Alexander1Alexander2. Nayely realizó el video About-the-Product y su [configuración publicada en la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/6f8e6a090ba20c3b4195d6acb598d2b46bb837fe). El conteo de la tabla comprende únicamente el repositorio del informe.
 
 Los materiales complementarios del curso registran las lecciones [1 y 2 de Rodrigo](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/f16dd22e352c00c63a59d233447ec485d67266a1), [3 y 4 de Alexander](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/3f444b8412cb9a85cdc65a8aa5bc40c27b0ee90b), [5 y 6 de Nayely](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/45eca287f0a20839300a11967c5d4372612aea1a) y [7 y 8 de Joaquín](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/c2617b4f22c07bb8c098de7dae5489296bf9d1ef). Sus commits pertenecen al repositorio del curso y se consultan por separado.
 
@@ -144,7 +144,7 @@ El gráfico resume los **35 commits sin merges** del snapshot de `main` con cort
 
 ![Captura original de GitHub Contributors para report-friotrack](assets/images/chapter-05/github-contributors-tb1.png)
 
-*Captura histórica entregada por el equipo. [GitHub Contributors del informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/graphs/contributors). La colaboración de la siguiente iteración requiere aportes reales en cada repositorio.*
+*Captura histórica entregada por el equipo. [GitHub Contributors del informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/graphs/contributors). La colaboración de la siguiente iteración requiere aportes reales en cada repositorio.*
 
 ### Corte de revisión del 11 de noviembre de 2026
 
@@ -159,9 +159,9 @@ El [seguimiento de observaciones del docente](assets/annexes/correcciones-docent
 La carátula y el informe completo se mantienen en Markdown dentro de este `README.md`. Los capítulos, imágenes y anexos se integran sobre la rama existente `develop`; `main` contiene la versión publicada. El índice usa anclas internas y funciona en ambas ramas y en la etiqueta de entrega.
 
 - [Organización FríoTrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk)
-- [Informe en develop](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/tree/develop)
-- [Informe en main](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/tree/main)
-- [Historial del informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commits/develop/)
+- [Informe en develop](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/tree/develop)
+- [Informe en main](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/tree/main)
+- [Historial del informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/develop/)
 
 ## Contenido
 
@@ -287,11 +287,11 @@ Capacidad de funcionar eficazmente en un equipo cuyos miembros proporcionan lide
 
 | Integrante | AV1: responsabilidades registradas | TB1: acciones y evidencia |
 | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Startup Profile, Lean UX y coordinación del informe. | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c) |
+| Atauje Barreto, Alexander Sebastián | Startup Profile, Lean UX y coordinación del informe. | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c) |
 | Bardales Rodriguez, Benjamin Elias | Arquitectura, diseño y desarrollo de landing. | Retirado del equipo en TB1; sus aportes de AV1 permanecen en el registro histórico. |
-| Daga Chávez, Joaquín Leonardo | Especificación de historias y Gherkin. | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/369cc991c51dd2424aded38766728918bf27de71) |
-| Saavedra Flores, Rodrigo Andree | Configuración de desarrollo y despliegue de landing. | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/d525d9e34c6469488dca96042e610adbd6739b6d) |
-| Vera Solsol, Nayely Macarena | Impact Mapping, historias, backlog y Trello. | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e) |
+| Daga Chávez, Joaquín Leonardo | Especificación de historias y Gherkin. | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/369cc991c51dd2424aded38766728918bf27de71) |
+| Saavedra Flores, Rodrigo Andree | Configuración de desarrollo y despliegue de landing. | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d525d9e34c6469488dca96042e610adbd6739b6d) |
+| Vera Solsol, Nayely Macarena | Impact Mapping, historias, backlog y Trello. | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e) |
 
 La distribución por capítulos mantiene el liderazgo por especialidad. La integración enlaza la investigación y los requisitos con el diseño y con una versión publicada de la aplicación. El historial distingue la elaboración inicial de los artefactos y su incorporación al nuevo informe.
 
@@ -311,11 +311,11 @@ La entrega técnica ofrece una aplicación accesible desde Azure, el informe con
 
 | Integrante | AV2: responsabilidades registradas | AV2: acciones y evidencia |
 | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Integración técnica de API, persistencia relacional, SPA y documentación del incremento. | Implementó los flujos relacionales, integró el contrato REST y documentó pruebas, despliegue y entrevistas. [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf), [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) e [informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/f155aba22acdcac35619b71eec3a5c4c4b3c6349). |
+| Atauje Barreto, Alexander Sebastián | Integración técnica de API, persistencia relacional, SPA y documentación del incremento. | Implementó los flujos relacionales, integró el contrato REST y documentó pruebas, despliegue y entrevistas. [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf), [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) e [informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/f155aba22acdcac35619b71eec3a5c4c4b3c6349). |
 | Bardales Rodriguez, Benjamin Elias | Sin asignación en AV2 por retiro del integrante. | Sus aportes de AV1 permanecen en el registro histórico; no se le atribuyen actividades del Sprint 3. |
-| Daga Chávez, Joaquín Leonardo | Validación con un participante del segmento Cliente de Carga y preparación de las lecciones 7 y 8. | Documentó la entrevista de Gustavo Honorio, la captura, la autorización y el enlace de la grabación. [0ce82e4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/0ce82e43f328d011ebf5b91472341037fada465b). |
-| Saavedra Flores, Rodrigo Andree | Organización de registros de validación, documentación de una entrevista y preparación de las lecciones 1 y 2. | Estandarizó las fichas e incorporó la entrevista de Jari Hassan Syeda con su evidencia fotográfica. [75b182b](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/75b182b2ce15bc9724b895666f9ad3f82f032cb9). |
-| Vera Solsol, Nayely Macarena | Revisión de historias y backlog, organización de Trello, validación, lecciones 5 y 6 y comunicación del producto. | Actualizó el Sprint Backlog 3, incorporó su captura y evidencias, registró la entrevista de Carol Solsol, realizó About-the-Product y publicó sus enlaces en el informe y la landing. [Backlog](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/60608781ab84deaf60fa7aca22abf596a221b270), [video](#54-video-about-the-product) y [landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/6f8e6a090ba20c3b4195d6acb598d2b46bb837fe). |
+| Daga Chávez, Joaquín Leonardo | Validación con un participante del segmento Cliente de Carga y preparación de las lecciones 7 y 8. | Documentó la entrevista de Gustavo Honorio, la captura, la autorización y el enlace de la grabación. [0ce82e4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0ce82e43f328d011ebf5b91472341037fada465b). |
+| Saavedra Flores, Rodrigo Andree | Organización de registros de validación, documentación de una entrevista y preparación de las lecciones 1 y 2. | Estandarizó las fichas e incorporó la entrevista de Jari Hassan Syeda con su evidencia fotográfica. [75b182b](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/75b182b2ce15bc9724b895666f9ad3f82f032cb9). |
+| Vera Solsol, Nayely Macarena | Revisión de historias y backlog, organización de Trello, validación, lecciones 5 y 6 y comunicación del producto. | Actualizó el Sprint Backlog 3, incorporó su captura y evidencias, registró la entrevista de Carol Solsol, realizó About-the-Product y publicó sus enlaces en el informe y la landing. [Backlog](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/60608781ab84deaf60fa7aca22abf596a221b270), [video](#54-video-about-the-product) y [landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/6f8e6a090ba20c3b4195d6acb598d2b46bb837fe). |
 
 El equipo distribuyó la integración técnica, la investigación con usuarios, la documentación y la presentación del producto. Las fichas de validación conservan los comentarios de los participantes y su alcance. Las asignaciones pendientes del Sprint 3 se distinguen de los aportes ya documentados.
 
@@ -327,7 +327,7 @@ El equipo distribuyó la integración técnica, la investigación con usuarios, 
 | Bardales Rodriguez, Benjamin Elias | Sin actividades asignadas en AV2 por retiro del integrante. | Sin resultados de AV2 atribuidos; se mantiene su participación histórica de AV1. |
 | Daga Chávez, Joaquín Leonardo | Recoger la perspectiva de una bodega receptora sobre la propuesta de FríoTrack. | Entrevista AV2-L02 con opiniones sobre seguimiento, alertas y recepción de productos. El registro distingue la reacción verbal a la landing de una prueba de tareas en la aplicación. |
 | Saavedra Flores, Rodrigo Andree | Facilitar la revisión conjunta de las entrevistas y recoger oportunidades de mejora. | Fichas de validación uniformes y entrevista AV2-L03 de Jari Hassan Syeda, con comentarios sobre claridad de botones y consulta de información. |
-| Vera Solsol, Nayely Macarena | Relacionar historias, tareas y estados del sprint, y comunicar el funcionamiento del producto. | Registro histórico de 30 tareas y captura de Trello en 5.2.3.3; [entrevista de Carol Solsol](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/0f7c77ecaa913d249fba7e01fa78cda9c792d024); [materiales y prácticas de las lecciones 5 y 6](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/45eca287f0a20839300a11967c5d4372612aea1a); About-the-Product en 5.4 e integración en la landing. |
+| Vera Solsol, Nayely Macarena | Relacionar historias, tareas y estados del sprint, y comunicar el funcionamiento del producto. | Registro histórico de 30 tareas y captura de Trello en 5.2.3.3; [entrevista de Carol Solsol](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0f7c77ecaa913d249fba7e01fa78cda9c792d024); [materiales y prácticas de las lecciones 5 y 6](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/45eca287f0a20839300a11967c5d4372612aea1a); About-the-Product en 5.4 e integración en la landing. |
 
 El corte histórico del Sprint Backlog 3 al 15/11/2026 se conserva junto con la captura del tablero. El cierre documental del 26/11/2026 relaciona **28 tareas terminadas en Done** con sus evidencias de implementación, revisión y publicación. La ampliación de las sesiones de Coordinador Logístico y el seguimiento del tablero se registran separadamente en [5.2.3.3](#5233-sprint-backlog-3).
 
@@ -1777,7 +1777,7 @@ La información geográfica indica de forma explícita si corresponde a una ruta
 
 La Landing Page es la primera interacción de un potencial usuario con FríoTrack. Su diseño busca que el visitante comprenda en pocos segundos qué problema resuelve la plataforma, para quién está pensada y cómo comenzar. Para lograrlo se recurre a un recorrido vertical de doce secciones que se puede recorrer con la vista, en línea con la observación de Krug (2014) de que los usuarios de la web escanean las páginas en lugar de leerlas completas. Cada sección tiene un único propósito y un titular que se entiende por sí solo, y la barra de navegación permite saltar directamente a las secciones principales.
 
-La Landing Page se implementó con HTML, CSS y JavaScript sin bibliotecas externas y se publica en el repositorio [`friotrack-landing`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing) del equipo, con el sitio disponible en [Azure Static Website](https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/). Las capturas de este capítulo corresponden a esa implementación, de modo que el diseño que se documenta es el mismo que se entrega. La franja de cargas que se ubica bajo el héroe se documenta dentro de la sección 1, porque forma con él un solo bloque visual, y por eso el recorrido se mantiene en doce secciones.
+La Landing Page se implementó con HTML, CSS y JavaScript sin bibliotecas externas y se publica en el repositorio [`friotrack-landing`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) del equipo, con el sitio disponible en [Azure Static Website](https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/). Las capturas de este capítulo corresponden a esa implementación, de modo que el diseño que se documenta es el mismo que se entrega. La franja de cargas que se ubica bajo el héroe se documenta dentro de la sección 1, porque forma con él un solo bloque visual, y por eso el recorrido se mantiene en doce secciones.
 
 **Tabla 4.15**
 
@@ -2712,13 +2712,15 @@ La Tabla 4.20 resume las interacciones que el prototipo permite. Los menús late
 | Iniciar sesión | Botón «Iniciar sesión» | Abre el Dashboard del Coordinador Logístico. |
 | Iniciar sesión | Enlace «Regístrate» | Abre Crear cuenta. |
 | Iniciar sesión | Enlace «¿Olvidaste tu contraseña?» | Abre Recuperar contraseña. |
-| Crear cuenta | Botón «Crear cuenta» y enlace «Inicia sesión» | Regresan a Iniciar sesión. En el sistema real, crear la cuenta redirige al Dashboard (Coordinador Logístico) o a Envíos por recibir (Cliente de Carga). |
+| Crear cuenta | Botón «Crear cuenta» y enlace «Inicia sesión» | Regresan a Iniciar sesión. El registro público del sistema crea únicamente una cuenta Cliente de Carga; el acceso de coordinador requiere una cuenta habilitada. |
 | Recuperar contraseña | Enlace «Volver a iniciar sesión» | Regresa a Iniciar sesión. |
 | Dashboard | Botón «Nuevo envío» | Abre el paso 1 del registro de un envío. |
 | Dashboard | Tarjeta de un envío de la lista | Abre el detalle del envío. |
 | Envíos | Botón «Nuevo envío» y cada fila de la tabla | Abren el paso 1 del registro y el detalle del envío, respectivamente. |
-| Nuevo envío · paso 1 | Botones «Siguiente» y «Cancelar» | El HTML histórico omite pasos 2 y 3; esta limitación se conserva como antecedente. En la aplicación Vue TB1 se recorren los cuatro pasos. |
-| Nuevo envío · paso 4 | Botones «Atrás», «Confirmar y programar» y «Cancelar» | Regresan al paso 1 o vuelven a la lista de envíos. |
+| Nuevo envío · paso 1 | Botones «Siguiente» y «Cancelar» | Avanza al paso 2 de condiciones; conserva el recorrido de cuatro pasos. |
+| Nuevo envío · paso 2 | Intervalo de temperatura y botón «Comprobar y continuar» | Rechaza un mínimo mayor o igual al máximo; permite continuar al paso 3. |
+| Nuevo envío · paso 3 | Recursos disponibles o reservados y botón «Revisar programación» | Simula un conflicto de reserva o permite revisar el paso 4. |
+| Nuevo envío · paso 4 | Botones «Atrás», «Confirmar y programar» y «Cancelar» | Regresan al paso 3 o vuelven a la lista de envíos. |
 | Detalle del envío | Pestaña «Alertas» y botón «Registrar incidencia» | Abren la pestaña Alertas o la ventana modal de acción correctiva. |
 | Detalle · Alertas | Botón «Registrar acción» y pestaña «Resumen» | Abren la ventana modal o regresan al resumen. |
 | Registrar acción correctiva | Botones «Guardar acción» y «Cancelar» | Regresan a la pestaña Alertas. |
@@ -2763,7 +2765,7 @@ El recorrido que se muestra en la Figura 4.86 sigue el camino principal del Coor
 | Prototipo interactivo en HTML (archivo del repositorio) | [`assets/prototype/friotrack-prototype.html`](assets/prototype/friotrack-prototype.html). Para verlo, descargue el archivo y ábralo en un navegador. |
 | Archivo de Figma del Bloque 4 (Product Design) | [figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv). Contiene las páginas Portada, 4.1 Style Guidelines, 4.2 IA y User Flows, 4.3 Landing Page y 4.5 Web App (wireframes y mock-ups). Las capturas de cada página están en [`assets/figma/capturas/`](assets/figma/README.md) y los archivos SVG de origen en [`assets/figma/svg/`](assets/figma/README.md). |
 | Landing Page publicada (Azure) | [FríoTrack Landing Page](https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/) |
-| Repositorio de la Landing Page | [github.com/upc-pre-202620-1asi0730-8088-FrioTrack/friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing) |
+| Repositorio de la Landing Page | [github.com/upc-pre-202620-1asi0730-8088-FrioTrack/friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) |
 | Video del prototipo funcional | [Recorrido local, 4:46](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-prototypenavigation-sprint-2.mp4). Acceso, programación, monitoreo, acciones correctivas y consulta de cliente. |
 
 ## 4.6. Domain-Driven Software Architecture
@@ -3156,25 +3158,25 @@ La organización del equipo es [upc-pre-202620-1asi0730-8088-FrioTrackk](https:/
 
 | Repository | Branch / location | Content |
 | --- | --- | --- |
-| [report-friotrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack) | `develop` → `main` | Informe acumulativo, imágenes, anexos y evidencias. |
-| [friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing) | Repositorio independiente de la landing | HTML, estilos, internacionalización y contenido público. La publicación Azure se identifica mediante sus hashes de archivos. |
-| [friotrack-frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend) | `develop` → `main` | Aplicación Vue, pruebas y scripts de despliegue. |
-| [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api) | `develop` → `main` | API ASP.NET Core, configuración y pruebas del producto Web Services. |
+| [report-friotrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | `develop` → `main` | Informe acumulativo, imágenes, anexos y evidencias. |
+| [friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Repositorio independiente de la landing | HTML, estilos, internacionalización y contenido público. La publicación Azure se identifica mediante sus hashes de archivos. |
+| [friotrack-frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | `develop` → `main` | Aplicación Vue, pruebas y scripts de despliegue. |
+| [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | `develop` → `main` | API ASP.NET Core, configuración y pruebas del producto Web Services. |
 
 La versión `v2.0.0` se integró desde `develop` hacia `main`. Las correcciones de cierre de TB1 siguen el mismo flujo sobre esas ramas existentes. Se conserva el historial previo. Los mensajes nuevos siguen Conventional Commits y describen el cambio en inglés. El versionado del informe es independiente de la versión del paquete frontend y de la versión devuelta por `/api/health`.
 
-La integración del frontend está registrada en los [PR #4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/pull/4) y [PR #5](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/pull/5). La revisión histórica de octubre es [`dc49d7e`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/dc49d7e28e13c8d0f78fa913dd5353ea162012c6). La corrección de fuentes publicada como `0.1.1` es [`a09062a`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/a09062a7109c34755345ca2e195f0d405fb180a2); su CI no acredita un nuevo despliegue Azure.
+La integración del frontend está registrada en los [PR #4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/pull/4) y [PR #5](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/pull/5). La revisión histórica de octubre es [`dc49d7e`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/dc49d7e28e13c8d0f78fa913dd5353ea162012c6). La corrección de fuentes publicada como `0.1.1` es [`a09062a`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/a09062a7109c34755345ca2e195f0d405fb180a2); su CI no acredita un nuevo despliegue Azure.
 
 #### Revisión de repositorios y releases
 
-La [consulta pública previa a la corrección del 10 de noviembre de 2026](assets/evidence/github-audit-2026-11-10.json) registra el estado histórico de repositorios y releases. La revisión añade [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api) como repositorio público independiente y fuente canónica de Web Services. El incremento AV2 compila, verifica y empaqueta el servicio desde ese repositorio, separado del bundle Vue. Las versiones de la tabla siguiente son antecedentes de TB1; el corte AV2 se documenta en el Sprint 3.
+La [consulta pública previa a la corrección del 10 de noviembre de 2026](assets/evidence/github-audit-2026-11-10.json) registra el estado histórico de repositorios y releases. La revisión añade [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) como repositorio público independiente y fuente canónica de Web Services. El incremento AV2 compila, verifica y empaqueta el servicio desde ese repositorio, separado del bundle Vue. Las versiones de la tabla siguiente son antecedentes de TB1; el corte AV2 se documenta en el Sprint 3.
 
 | Producto | Versión de corrección | Alcance |
 | --- | --- | --- |
-| [Informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/releases) | `v2.0.5` | Diagramas y evidencias fechadas; integración local ES/EN y móvil/escritorio, preparación del tablero y publicación verificada. Carátula conservada. |
-| [Frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/releases) | `0.1.1` | Organización por contextos, puerto/adaptador HTTP, separación técnica del servicio y pruebas locales. |
-| [Landing Page](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/releases) | `0.1.0` | Primera release del repositorio, con acceso por perfil/idioma y resultado de contacto coherente. |
-| [Web Services](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/releases) | `0.1.0` | Primera release independiente de la API ASP.NET Core con persistencia JSON. |
+| [Informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases) | `v2.0.5` | Diagramas y evidencias fechadas; integración local ES/EN y móvil/escritorio, preparación del tablero y publicación verificada. Carátula conservada. |
+| [Frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases) | `0.1.1` | Organización por contextos, puerto/adaptador HTTP, separación técnica del servicio y pruebas locales. |
+| [Landing Page](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases) | `0.1.0` | Primera release del repositorio, con acceso por perfil/idioma y resultado de contacto coherente. |
+| [Web Services](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases) | `0.1.0` | Primera release independiente de la API ASP.NET Core con persistencia JSON. |
 
 Las etiquetas históricas se conservan. En frontend, `0.0.1` y `0.0.3` apuntan a `d944ba1`; no se usan para afirmar un incremento funcional entre esas versiones. Cada nueva release identifica un commit concreto y sus comprobaciones. Los cambios de esta revisión corresponden al código fuente y al reporte; las evidencias Azure de octubre no acreditan que esta revisión haya sido desplegada.
 
@@ -3187,10 +3189,10 @@ Las nuevas publicaciones utilizan etiquetas `vMAJOR.MINOR.PATCH` y títulos con 
 
 | Producto | Release vigente | Referencia de publicación |
 | --- | --- | --- |
-| Informe | [FríoTrack Report v3.0.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/releases/tag/v3.0.1) | Hipótesis, planificación, anexos y evidencias de esta revisión. |
-| Landing Page | [FríoTrack Landing v0.2.2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/releases/tag/v0.2.2) | Videos publicados y enlaces de comunidad; comprobación responsive. |
-| Frontend | [FríoTrack Frontend v0.2.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/releases/tag/v0.2.1) | Identifica el código vigente de la SPA; no introduce un cambio funcional. |
-| Web Services | [FríoTrack Web Services v0.2.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/releases/tag/v0.2.1) | Referencia Scalar publicada y contratos OpenAPI. |
+| Informe | [FríoTrack Report v3.0.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.1) | Hipótesis, planificación, anexos y evidencias de esta revisión. |
+| Landing Page | [FríoTrack Landing v0.2.2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v0.2.2) | Videos publicados y enlaces de comunidad; comprobación responsive. |
+| Frontend | [FríoTrack Frontend v0.2.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v0.2.1) | Identifica el código vigente de la SPA; no introduce un cambio funcional. |
+| Web Services | [FríoTrack Web Services v0.2.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v0.2.1) | Referencia Scalar publicada y contratos OpenAPI. |
 
 ### 5.1.3. Source Code Style Guide & Conventions
 
@@ -3285,9 +3287,9 @@ El repositorio de la landing conserva los commits del desarrollo AV1. Las fechas
 
 | Repository | Branch | CommitId | CommitMessage | CommitMessageBody | Committed on Date |
 | --- | --- | --- | --- | --- | --- |
-| friotrack-landing | main | [02b76e5](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/02b76e5e97803fbbcc176bdec8492da8d4fa585e) | Merge pull request #6 from upc-pre-202620-1asi0730-8088-FrioTrack/develop | release: publicar la landing rediseñada en main | 19/09/2026 |
-| friotrack-landing | main | [c63b6b0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/c63b6b0b8613cb2b161aa352bd25e47e7e3c9aca) | Merge pull request #3 from upc-pre-202620-1asi0730-8088-FrioTrack/feature/terms-and-conditions | feat: bilingual terms and conditions page | 19/09/2026 |
-| friotrack-landing | main | [c64f54f](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/c64f54f4b18ddd96ee4c6ebe514835d20baa07b9) | Merge pull request #2 from upc-pre-202620-1asi0730-8088-FrioTrack/feature/landing-page | feat: landing page markup, scripts and team assets | 19/09/2026 |
+| friotrack-landing | main | [02b76e5](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/02b76e5e97803fbbcc176bdec8492da8d4fa585e) | Merge pull request #6 from upc-pre-202620-1asi0730-8088-FrioTrack/develop | release: publicar la landing rediseñada en main | 19/09/2026 |
+| friotrack-landing | main | [c63b6b0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/c63b6b0b8613cb2b161aa352bd25e47e7e3c9aca) | Merge pull request #3 from upc-pre-202620-1asi0730-8088-FrioTrack/feature/terms-and-conditions | feat: bilingual terms and conditions page | 19/09/2026 |
+| friotrack-landing | main | [c64f54f](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/c64f54f4b18ddd96ee4c6ebe514835d20baa07b9) | Merge pull request #2 from upc-pre-202620-1asi0730-8088-FrioTrack/feature/landing-page | feat: landing page markup, scripts and team assets | 19/09/2026 |
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
@@ -3428,16 +3430,16 @@ Los registros siguientes pertenecen al repositorio actual del informe y al front
 
 | Repository | Branch | CommitId | CommitMessage | CommitMessageBody | Committed on Date |
 | --- | --- | --- | --- | --- | --- |
-| report-friotrack | `develop` | [06144a7](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/06144a7647cec13030e819eeb7288f482bc5bd91) | docs(tb1): consolidate report with authenticated Azure deployment | Update the report index, version history, Student Outcome and Sprint 2 evidence using the current repositories and verified commit metadata. Align the backlog identifiers with implemented workflows, restore referenced design assets and document the deployed supporting API, conclusions and delivery annexes. | 2026-10-08T23:17:51-05:00 |
-| report-friotrack | `develop` | [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/369cc991c51dd2424aded38766728918bf27de71) | docs(chapter-02): update interview video link | — | 2026-10-08T18:18:11-05:00 |
-| report-friotrack | `develop` | [c216ca0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/c216ca06517fca1c2496cf31b83e54c73eefe686) | docs(chapter-02): update interviews and photographic evidence | — | 2026-10-08T17:51:58-05:00 |
-| report-friotrack | `develop` | [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c) | docs(chapter-05): edit report | — | 2026-10-08T16:47:09-05:00 |
-| report-friotrack | `develop` | [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/d525d9e34c6469488dca96042e610adbd6739b6d) | docs(chapter-04): add 4.8 database design | — | 2026-10-08T15:16:56-05:00 |
-| report-friotrack | `develop` | [7530bcc](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/7530bcc800b711dbd4de43d79cc0603dbff04500) | docs(chapter-03): add section 3.3 product backlog | — | 2026-10-08T13:42:48-05:00 |
-| report-friotrack | `develop` | [37a975a](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/37a975a52afd0adc57e948f183140868695cd2c2) | docs(chapter1): update chapter 1 content | Revise and adjust content of chapter 1 introduction. | 2026-10-08T12:01:43-05:00 |
-| report-friotrack | `develop` | [c28876c](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/c28876cacc022a107a229ca6f64c1f5c1360903a) | docs(student-outcome): add SO5 teamwork contributions | — | 2026-10-08T00:05:36-05:00 |
-| friotrack-frontend | `main` | [9a2ad38](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/9a2ad386cae79aba5fb77b9c1daf9a607bf8cec8) | feat(auth): connect role-based access to ASP.NET Core API | — | 2026-10-08T22:12:21-05:00 |
-| friotrack-frontend | `main` | [5bce6b1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/5bce6b1deced47d098e6237c20bb452dae93d0ac) | docs(azure): record deployment configuration and validation | — | 2026-10-08T22:13:05-05:00 |
+| report-friotrack | `develop` | [06144a7](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/06144a7647cec13030e819eeb7288f482bc5bd91) | docs(tb1): consolidate report with authenticated Azure deployment | Update the report index, version history, Student Outcome and Sprint 2 evidence using the current repositories and verified commit metadata. Align the backlog identifiers with implemented workflows, restore referenced design assets and document the deployed supporting API, conclusions and delivery annexes. | 2026-10-08T23:17:51-05:00 |
+| report-friotrack | `develop` | [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/369cc991c51dd2424aded38766728918bf27de71) | docs(chapter-02): update interview video link | — | 2026-10-08T18:18:11-05:00 |
+| report-friotrack | `develop` | [c216ca0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/c216ca06517fca1c2496cf31b83e54c73eefe686) | docs(chapter-02): update interviews and photographic evidence | — | 2026-10-08T17:51:58-05:00 |
+| report-friotrack | `develop` | [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c) | docs(chapter-05): edit report | — | 2026-10-08T16:47:09-05:00 |
+| report-friotrack | `develop` | [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d525d9e34c6469488dca96042e610adbd6739b6d) | docs(chapter-04): add 4.8 database design | — | 2026-10-08T15:16:56-05:00 |
+| report-friotrack | `develop` | [7530bcc](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/7530bcc800b711dbd4de43d79cc0603dbff04500) | docs(chapter-03): add section 3.3 product backlog | — | 2026-10-08T13:42:48-05:00 |
+| report-friotrack | `develop` | [37a975a](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/37a975a52afd0adc57e948f183140868695cd2c2) | docs(chapter1): update chapter 1 content | Revise and adjust content of chapter 1 introduction. | 2026-10-08T12:01:43-05:00 |
+| report-friotrack | `develop` | [c28876c](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/c28876cacc022a107a229ca6f64c1f5c1360903a) | docs(student-outcome): add SO5 teamwork contributions | — | 2026-10-08T00:05:36-05:00 |
+| friotrack-frontend | `main` | [9a2ad38](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/9a2ad386cae79aba5fb77b9c1daf9a607bf8cec8) | feat(auth): connect role-based access to ASP.NET Core API | — | 2026-10-08T22:12:21-05:00 |
+| friotrack-frontend | `main` | [5bce6b1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/5bce6b1deced47d098e6237c20bb452dae93d0ac) | docs(azure): record deployment configuration and validation | — | 2026-10-08T22:13:05-05:00 |
 
 
 La versión frontend fue integrada primero en `develop` y después en `main`. La documentación del informe se consolida directamente en `develop`; el historial permite identificar la aportación de cada cuenta sin mezclar los conteos de repositorios diferentes.
@@ -3487,7 +3489,7 @@ El [video del prototipo funcional](deliverables/upc-pre-202620-1asi0730-8088-bla
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
-La aplicación consume la API de apoyo en `https://friotrack-api-bce6db1b.azurewebsites.net/api`. Su implementación y sus pruebas están en el [repositorio frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/tree/main/api). Este servicio autentica cuentas, filtra información y procesa comandos; no utiliza json-server. La revisión publica además el repositorio independiente de Web Services, sin atribuirle un nuevo despliegue Azure.
+La aplicación consume la API de apoyo en `https://friotrack-api-bce6db1b.azurewebsites.net/api`. Su implementación y sus pruebas están en el [repositorio frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/tree/main/api). Este servicio autentica cuentas, filtra información y procesa comandos; no utiliza json-server. La revisión publica además el repositorio independiente de Web Services, sin atribuirle un nuevo despliegue Azure.
 
 | Action | HTTP method / syntax | Parameters / body | Response |
 | --- | --- | --- | --- |
@@ -3515,7 +3517,7 @@ Content-Type: application/json
 
 An invalid login returns HTTP 401 with `{"code":"invalidCredentials"}`. A successful login returns an opaque random token with an eight-hour expiry. The browser stores it in `sessionStorage`; logout revokes its hash in the server. The token is not a JWT. Passwords use individually salted PBKDF2-SHA256 hashes with 210,000 iterations. Public registration cannot grant coordinator privileges.
 
-The deployed service uses a private single-instance JSON store. Physical telemetry ingestion, relational transactions, organization tenancy, verified email, password recovery and external notifications remain outside this implementation. OpenAPI/Swagger for the final backend remains TS07; this endpoint table is manual contract documentation and does not claim a deployed Swagger interface. Documentation changes are recorded in frontend commit [`5bce6b1`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/5bce6b1deced47d098e6237c20bb452dae93d0ac).
+The deployed service uses a private single-instance JSON store. Physical telemetry ingestion, relational transactions, organization tenancy, verified email, password recovery and external notifications remain outside this implementation. OpenAPI/Swagger for the final backend remains TS07; this endpoint table is manual contract documentation and does not claim a deployed Swagger interface. Documentation changes are recorded in frontend commit [`5bce6b1`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/5bce6b1deced47d098e6237c20bb452dae93d0ac).
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -3529,9 +3531,9 @@ La nueva landing y la primera aplicación frontend se publicaron en Azure. La pu
 | Cliente de Carga | [Iniciar sesión](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) | Credenciales verificadas por la API; consulta de envíos asignados. |
 | Supporting API | [Comprobar estado](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) | Azure App Service, .NET 10 y Free F1. |
 
-El [registro estático](assets/evidence/azure-deployment.json), el [registro API](assets/evidence/azure-api-deployment.json) y la [comparación de archivos](assets/evidence/azure-file-verification.json) documentan los recursos, la fecha y los resultados. **34 archivos** de la publicación conjunta frontend/landing coincidieron con sus hashes locales; una ruta inexistente respondió HTTP 404. La validación posterior del repositorio frontend confirmó los **20 archivos** correspondientes a su propio build. El recibo conjunto identifica los archivos desplegados en octubre. La sincronización posterior del repositorio independiente de landing está publicada como `0.1.0` en [`1de2988`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/1de2988d4f2f7b829d99f0d3a3649ca36bac8adb); ese cambio de fuentes no constituye un nuevo recibo Azure.
+El [registro estático](assets/evidence/azure-deployment.json), el [registro API](assets/evidence/azure-api-deployment.json) y la [comparación de archivos](assets/evidence/azure-file-verification.json) documentan los recursos, la fecha y los resultados. **34 archivos** de la publicación conjunta frontend/landing coincidieron con sus hashes locales; una ruta inexistente respondió HTTP 404. La validación posterior del repositorio frontend confirmó los **20 archivos** correspondientes a su propio build. El recibo conjunto identifica los archivos desplegados en octubre. La sincronización posterior del repositorio independiente de landing está publicada como `0.1.0` en [`1de2988`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/1de2988d4f2f7b829d99f0d3a3649ca36bac8adb); ese cambio de fuentes no constituye un nuevo recibo Azure.
 
-Las capturas 5.6–5.9 muestran la ejecución sobre las URLs públicas. La [guía de despliegue](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/blob/main/docs/azure-deployment.md) contiene los comandos de compilación, publicación y verificación. El sitio publica términos en el footer de ambas interfaces. Los correos iniciales son `coordinador@friotrack.app` y `cliente@friotrack.app`; sus contraseñas se entregan por separado y no se incorporan al informe público.
+Las capturas 5.6–5.9 muestran la ejecución sobre las URLs públicas. La [guía de despliegue](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/blob/main/docs/azure-deployment.md) contiene los comandos de compilación, publicación y verificación. El sitio publica términos en el footer de ambas interfaces. Los correos iniciales son `coordinador@friotrack.app` y `cliente@friotrack.app`; sus contraseñas se entregan por separado y no se incorporan al informe público.
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
@@ -3543,18 +3545,18 @@ La siguiente captura corresponde a **35 commits sin merges en `main`**, al corte
 
 | Integrante | Usuario de GitHub | Commits del informe (sin merges) | Evidencia |
 | --- | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c). |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c). |
 | Bardales Rodriguez, Benjamin Elias | Benja72312 | 0 | Retirado del equipo en TB1; sin participación en esta entrega. Se conservan sus aportes históricos de AV1. |
-| Daga Chávez, Joaquín Leonardo | Eshnikeee | 8 | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/369cc991c51dd2424aded38766728918bf27de71). |
-| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 13 | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/d525d9e34c6469488dca96042e610adbd6739b6d). |
-| Vera Solsol, Nayely Macarena | Macaxprogram29 | 4 | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e). |
+| Daga Chávez, Joaquín Leonardo | Eshnikeee | 8 | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/369cc991c51dd2424aded38766728918bf27de71). |
+| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 13 | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d525d9e34c6469488dca96042e610adbd6739b6d). |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | 4 | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e). |
 
 
 Benjamin no participó en TB1 por su retiro; el Participant Performance Report registra 00. Los cuatro integrantes activos mantienen la evaluación de 20 consignada en el documento compartido por el equipo. El número de commits sirve como evidencia de colaboración y no determina la calificación.
 
 ### 5.2.3. Sprint 3 — AV2
 
-[Informe AV2 en PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/releases/download/v3.0.1/upc-pre-202620-1asi0730-8088-blackstartup-report-av2.pdf). La versión reúne la documentación, las entrevistas individuales y las evidencias publicadas del avance.
+[Informe AV2 en PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v3.0.1/upc-pre-202620-1asi0730-8088-blackstartup-report-av2.pdf). La versión reúne la documentación, las entrevistas individuales y las evidencias publicadas del avance.
 
 Documentos complementarios: [presentación editable](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-av2.pptx), [presentación en PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-av2.pdf), [informe de participación en Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-av2.docx) e [informe de participación en PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-av2.pdf). La evaluación de AV2 fue emitida por Alexander Sebastián Atauje Barreto, Team Leader de BlackStartup.
 
@@ -3654,16 +3656,16 @@ El Sprint 3 permitió programar y supervisar envíos refrigerados y consultar la
 | Soporte | Colaboración del equipo | S3-T26 | Publicar About-the-Team AV2 | Enlazar el video entregado en Stream y YouTube e integrarlo en la landing. | 6 | Equipo BlackStartup | Done | [About-the-Team publicado](#video-about-the-team) |
 | Soporte | Demostración del producto | S3-T27 | Grabar navegación del incremento | Grabar un recorrido del Sprint 3 desde la landing hasta las funciones centrales de ambos perfiles; enlazarlo en el informe. | 4 | Equipo BlackStartup | Done | [Recorrido publicado](#5235-execution-evidence-for-sprint-review) |
 | Soporte | Exposición académica | S3-T28 | Consolidar exposición AV2 | Enlazar la exposición AV2 entregada por el equipo. | 8 | Equipo BlackStartup | Done | [Exposición AV2](#videos-de-av2) |
-| Soporte | Documentación de entrega | S3-T29 | Integrar reporte y presentación AV2 | Integrar el informe acumulativo y la presentación AV2 con las evidencias de la entrega. | 8 | Alexander Sebastián Atauje Barreto | Done | [Entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/releases/tag/v3.0.0-av2.5) |
-| Soporte | Preparación de entrega | S3-T30 | Revisar y empaquetar la entrega | Publicar el PDF del informe y el archivo complementario de la entrega AV2 con nomenclatura uniforme. | 6 | Alexander Sebastián Atauje Barreto | Done | [Archivos de la entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/releases/tag/v3.0.0-av2.5) |
+| Soporte | Documentación de entrega | S3-T29 | Integrar reporte y presentación AV2 | Integrar el informe acumulativo y la presentación AV2 con las evidencias de la entrega. | 8 | Alexander Sebastián Atauje Barreto | Done | [Entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0-av2.5) |
+| Soporte | Preparación de entrega | S3-T30 | Revisar y empaquetar la entrega | Publicar el PDF del informe y el archivo complementario de la entrega AV2 con nomenclatura uniforme. | 6 | Alexander Sebastián Atauje Barreto | Done | [Archivos de la entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0-av2.5) |
 
 El registro S3-T22 conserva las dos sesiones de Coordinador Logístico en [5.3.2](#532-registro-de-entrevistas); la ampliación a un tercer participante se incorpora al siguiente ciclo de validación. El registro S3-T20 conserva el seguimiento del tablero histórico. La publicación de un video y la ejecución de una entrevista se distinguen de su evaluación de contenido en las secciones 5.3, 5.4 y 5.5.
 
 **Evidencias de trabajo**
 
-- **Alexander Atauje Barreto:** [implementación relacional de la API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/commit/8c31d62), [pruebas PostgreSQL](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/commit/e9aca8e), [integración REST de la SPA](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/c844513), [preparación de la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/36f2067) y [evidencia de despliegue](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/1302fe8). Documentó entrevistas de ambos segmentos en [5.3.2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/blob/develop/README.md#532-registro-de-entrevistas).
-- **Joaquín Daga Chávez:** [PR de documentación de la entrevista de Cliente de Carga](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/pull/4).
-- **Nayely Vera Solsol:** [registro de una entrevista de Coordinador Logístico](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/commit/0f7c77e), [enlaces de About-the-Product en el informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/pull/7), [configuración en la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/pull/8) y [despliegue de GitHub Pages](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/actions/runs/43691667295).
+- **Alexander Atauje Barreto:** [implementación relacional de la API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/8c31d62), [pruebas PostgreSQL](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/e9aca8e), [integración REST de la SPA](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513), [preparación de la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/36f2067) y [evidencia de despliegue](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/1302fe8). Documentó entrevistas de ambos segmentos en [5.3.2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/blob/develop/README.md#532-registro-de-entrevistas).
+- **Joaquín Daga Chávez:** [PR de documentación de la entrevista de Cliente de Carga](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/pull/4).
+- **Nayely Vera Solsol:** [registro de una entrevista de Coordinador Logístico](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0f7c77e), [enlaces de About-the-Product en el informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/pull/7), [configuración en la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/pull/8) y [despliegue de GitHub Pages](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/actions/runs/43691667295).
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
@@ -3671,13 +3673,13 @@ Los commits siguientes están publicados en la organización, con la identidad G
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on Date |
 | --- | --- | --- | --- | --- | --- |
-| friotrack-api | `main` / `develop` | [e9aca8e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/commit/e9aca8e735edde7699e9447863c7f56b12e062e8) | ci(api): verify PostgreSQL persistence and package local services | — | 2026-11-13T14:58:22-05:00 |
-| friotrack-api | `main` / `develop` | [8c31d62](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf) | feat(api): implement relational shipment workflows for AV2 | — | 2026-11-13T14:58:22-05:00 |
-| friotrack-frontend | `main` / `develop` | [9ef083e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/9ef083eba26bd16ea648ce8dd2f2fd2bfa694baa) | refactor(web): retire embedded API and guard PostgreSQL deployments | — | 2026-11-13T15:00:09-05:00 |
-| friotrack-frontend | `main` / `develop` | [c844513](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) | feat(web): integrate REST workflows and isolate session transitions | — | 2026-11-13T15:00:09-05:00 |
-| friotrack-landing | `main` / `develop` | [36f2067](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/commit/36f206712d0952b41ad6b3e6893645d9a0fcc682) | feat(landing): prepare bilingual product videos for AV2 | — | 2026-11-13T15:01:41-05:00 |
+| friotrack-api | `main` / `develop` | [e9aca8e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/e9aca8e735edde7699e9447863c7f56b12e062e8) | ci(api): verify PostgreSQL persistence and package local services | — | 2026-11-13T14:58:22-05:00 |
+| friotrack-api | `main` / `develop` | [8c31d62](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf) | feat(api): implement relational shipment workflows for AV2 | — | 2026-11-13T14:58:22-05:00 |
+| friotrack-frontend | `main` / `develop` | [9ef083e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/9ef083eba26bd16ea648ce8dd2f2fd2bfa694baa) | refactor(web): retire embedded API and guard PostgreSQL deployments | — | 2026-11-13T15:00:09-05:00 |
+| friotrack-frontend | `main` / `develop` | [c844513](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) | feat(web): integrate REST workflows and isolate session transitions | — | 2026-11-13T15:00:09-05:00 |
+| friotrack-landing | `main` / `develop` | [36f2067](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/36f206712d0952b41ad6b3e6893645d9a0fcc682) | feat(landing): prepare bilingual product videos for AV2 | — | 2026-11-13T15:01:41-05:00 |
 
-Las [verificaciones de GitHub de los productos](assets/evidence/av2/product-github-checks.json) registran resultados satisfactorios para los tres commits del corte. Las releases de código fuente se consultan en [API 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/releases/tag/0.2.0), [SPA 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/releases/tag/0.2.0) y [landing 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing/releases/tag/0.2.0).
+Las [verificaciones de GitHub de los productos](assets/evidence/av2/product-github-checks.json) registran resultados satisfactorios para los tres commits del corte. Las releases de código fuente se consultan en [API 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/0.2.0), [SPA 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/0.2.0) y [landing 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/0.2.0).
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
@@ -3730,14 +3732,14 @@ Scalar presenta la documentación interactiva de la API: autenticación Bearer, 
 | Registrar incidencia y leer avisos | `POST /api/shipments/{id}/incidents`, `POST /api/notifications/read` | Nota para incidencia; destinatario de sesión para avisos | `200`; errores de permisos/reglas | Lectura explícita del destinatario, no lectura automática. |
 | Generar y consultar reporte | `POST /api/shipments/{id}/reports`, `GET /api/reports/{id}` | Envío entregado; reporte autorizado | `200`; `400`, `401`, `403`, `404` según operación | Copia JSON persistida; no se presenta como PDF. |
 
-La especificación publicada se sirve en [/swagger/v1/swagger.json](https://friotrack-api-bce6db1b.azurewebsites.net/swagger/v1/swagger.json) y la referencia interactiva en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). La [comprobación original de Swagger](assets/evidence/av2/public-swagger-verification.json) se conserva como evidencia histórica del 14/11/2026. Estos paths pertenecen al host de la API, sin prefijo `/api`. Las mutaciones devuelven la proyección actualizada junto con el resultado; los errores incluyen código y mensaje. La tabla manual de TB1 no sustituye la especificación desplegada de AV2. El repositorio canónico es [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api). Las operaciones ejecutadas desde Scalar deben respetar los mismos permisos que la SPA.
+La especificación publicada se sirve en [/swagger/v1/swagger.json](https://friotrack-api-bce6db1b.azurewebsites.net/swagger/v1/swagger.json) y la referencia interactiva en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). La [comprobación original de Swagger](assets/evidence/av2/public-swagger-verification.json) se conserva como evidencia histórica del 14/11/2026. Estos paths pertenecen al host de la API, sin prefijo `/api`. Las mutaciones devuelven la proyección actualizada junto con el resultado; los errores incluyen código y mensaje. La tabla manual de TB1 no sustituye la especificación desplegada de AV2. El repositorio canónico es [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). Las operaciones ejecutadas desde Scalar deben respetar los mismos permisos que la SPA.
 
 
 **Referencia Scalar — revisión del 26/11/2026**
 
 ![Documentación pública de FríoTrack en Scalar](assets/evidence/review-2026-11-26/scalar-public.png)
 
-La API `0.2.1` publica Scalar y mantiene la especificación OpenAPI en su ruta original. El [recibo de despliegue](assets/evidence/review-2026-11-26/deployment.json) relaciona la revisión de código con el artefacto y la publicación en Azure. La [comprobación pública](assets/evidence/review-2026-11-26/public-verification.json) registra la carga de Scalar y del documento OpenAPI. Los [ejemplos de solicitud](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/blob/main/docs/api-reference.md) explican autenticación, consultas y comandos.
+La API `0.2.1` publica Scalar y mantiene la especificación OpenAPI en su ruta original. El [recibo de despliegue](assets/evidence/review-2026-11-26/deployment.json) relaciona la revisión de código con el artefacto y la publicación en Azure. La [comprobación pública](assets/evidence/review-2026-11-26/public-verification.json) registra la carga de Scalar y del documento OpenAPI. Los [ejemplos de solicitud](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/docs/api-reference.md) explican autenticación, consultas y comandos.
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
@@ -3745,7 +3747,7 @@ El 14/11/2026 se publicó el incremento AV2 en los recursos existentes de Azure,
 
 | Producto | Versión / commit | URL | Verificación real |
 | --- | --- | --- | --- |
-| Landing AV2 | `0.2.0` / `36f2067` | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-landing/) | Recibo del corte inicial: ocho archivos HTTP 200 coinciden con los bytes del commit. La incorporación posterior de About-the-Product se documenta en [5.4](#54-video-about-the-product). |
+| Landing AV2 | `0.2.0` / `36f2067` | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/) | Recibo del corte inicial: ocho archivos HTTP 200 coinciden con los bytes del commit. La incorporación posterior de About-the-Product se documenta en [5.4](#54-video-about-the-product). |
 | SPA AV2 | `0.2.1` / `574f3c1` | [Aplicación publicada](https://friotracktb1bce6db1b.z22.web.core.windows.net/) | 20 archivos publicados y verificados por SHA-256; recorridos autenticados de ambos perfiles. |
 | Web Services AV2 | `0.2.0` / `e9aca8e` | [API](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) · [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1) | Kudu completado; PostgreSQL activo; acceso anónimo 401 y registro público de coordinador 403; login y logout por perfil. |
 | PostgreSQL | 17 / migración inicial EF Core | Acceso privado en Neon | 18 tablas de dominio y 31 FK verificadas; datos históricos conservados y demostración aislada. |
@@ -3794,7 +3796,7 @@ El incremento del Sprint 4 amplía la supervisión del transporte con análisis 
 
 | Aspecto | Aporte registrado | Evidencia |
 | --- | --- | --- |
-| Desarrollo y pruebas del incremento | Alexander Sebastián Atauje Barreto. | [PR de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/pull/3), [PR de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend/pull/8) y pruebas del corte. |
+| Desarrollo y pruebas del incremento | Alexander Sebastián Atauje Barreto. | [PR de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/pull/3), [PR de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/pull/8) y pruebas del corte. |
 | Reporte y trazabilidad | Alexander Sebastián Atauje Barreto. | Sprint 4, matriz de cobertura y referencias de implementación. |
 | Entrevistas y comunicación de AV2 | Aportes históricos de Alexander, Joaquín, Rodrigo y Nayely. | Fichas de 5.3 y recursos de 5.4–5.5, identificados como AV2. |
 
@@ -3833,9 +3835,9 @@ La API 0.4.0 incorpora controllers REST dentro de IAM, Monitoring, Shipment Mana
 
 | Producto | Funciones incorporadas | Fuente |
 | --- | --- | --- |
-| Web Services 0.4.0 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api). |
-| SPA 0.4.0 | Analítica y auditoría, acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend). |
-| Landing Page | Mantiene los CTA por perfil, los videos publicados y los enlaces de comunidad. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-landing/). |
+| Web Services 0.4.0 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). |
+| SPA 0.4.0 | Analítica y auditoría, acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). |
+| Landing Page | Mantiene los CTA por perfil, los videos publicados y los enlaces de comunidad. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/). |
 
 La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contracts.md) relacionan los conceptos de clase con las implementaciones y detallan los endpoints. La [matriz de cobertura](docs/tb2/requirements-coverage.csv) distingue implementación, dependencia de configuración y alcance posterior.
 
@@ -3869,7 +3871,7 @@ La publicación del incremento conserva la base existente y utiliza la configura
 
 | Producto | Acceso |
 | --- | --- |
-| Landing | [FríoTrack](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-landing/). |
+| Landing | [FríoTrack](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/). |
 | SPA | [Aplicación publicada](https://friotracktb1bce6db1b.z22.web.core.windows.net/). |
 | API | [Health](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) y [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). |
 | Cuentas de demostración | [Anexo C](#anexo-c-acceso-a-los-productos-publicados). |
@@ -4199,10 +4201,10 @@ Los enlaces identifican el mismo material de presentación en las plataformas co
 | Estados y estimación de tareas | Se registra el cierre documental con Done, estimaciones de 4–8 horas y evidencia por tarea; el corte original se conserva por separado. | [Sprint Backlog 3](#5233-sprint-backlog-3). |
 | Accesos de prueba en anexos | Se añaden username y password de las dos cuentas exclusivas de demostración, comprobadas en el entorno publicado. | [Anexo C](#anexo-c-acceso-a-los-productos-publicados) y [verificación de acceso](assets/evidence/review-2026-11-26/demo-access.json). |
 | Documentación de API en Scalar | Se publica Scalar 2.21.0 con la especificación OpenAPI y la autenticación Bearer. | [Referencia pública](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). |
-| Video del producto y enlaces sociales | Se comprueba el reproductor About-the-Product y se enlazan YouTube y la comunidad de GitHub en ambos idiomas. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-landing/) y [comprobación pública](assets/evidence/review-2026-11-26/public-verification.json). |
+| Video del producto y enlaces sociales | Se comprueba el reproductor About-the-Product y se enlazan YouTube y la comunidad de GitHub en ambos idiomas. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/) y [comprobación pública](assets/evidence/review-2026-11-26/public-verification.json). |
 | Responsive de la landing | Se revisan anchos de 390, 768 y 1440 píxeles sin desbordamiento horizontal. | [Resultados de navegador](assets/evidence/review-2026-11-26/browser-verification.json). |
 | Consistencia de releases | Se unifica la nomenclatura de las releases vigentes con prefijo v y versión semántica. | [Revisión de repositorios y releases](#revisión-de-repositorios-y-releases). |
-| Calidad técnica y trazabilidad | Se comprueban reglas de dominio y 38 casos de integración con PostgreSQL 17, incluida la persistencia tras reiniciar el servicio. | [Resultados de integración](assets/evidence/review-2026-11-26/postgres-api-verification.json) y [PR de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api/pull/1). |
+| Calidad técnica y trazabilidad | Se comprueban reglas de dominio y 38 casos de integración con PostgreSQL 17, incluida la persistencia tras reiniciar el servicio. | [Resultados de integración](assets/evidence/review-2026-11-26/postgres-api-verification.json) y [PR de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/pull/1). |
 
 ![Video del producto integrado en la landing publicada](assets/evidence/review-2026-11-26/landing-product-public.png)
 
@@ -4361,12 +4363,12 @@ La evaluación conserva las calificaciones del [documento compartido por el equi
 
 | Product | Repository / source | Content |
 | --- | --- | --- |
-| Project Report | [report-friotrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack) | Informe, recursos y anexos; consolidación en `develop` e integración en `main`. |
-| Landing Page | [friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-landing) | Fuente independiente de la landing. |
-| Frontend Web Application | [friotrack-frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-frontend) | Vue/PrimeVue, pruebas y configuración Azure. |
-| Web Services | [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api) | ASP.NET Core, autenticación, autorización, EF Core/PostgreSQL, comandos de dominio y OpenAPI; producto versionado independientemente. |
+| Project Report | [report-friotrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | Informe, recursos y anexos; consolidación en `develop` e integración en `main`. |
+| Landing Page | [friotrack-landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Fuente independiente de la landing. |
+| Frontend Web Application | [friotrack-frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | Vue/PrimeVue, pruebas y configuración Azure. |
+| Web Services | [friotrack-api](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | ASP.NET Core, autenticación, autorización, EF Core/PostgreSQL, comandos de dominio y OpenAPI; producto versionado independientemente. |
 
-La API dispone de [repositorio público independiente](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-api). La copia `api/` del frontend y sus scripts anteriores fueron retirados del corte AV2. La API canónica implementa EF Core/PostgreSQL en su repositorio independiente. El almacén JSON y los recibos TB1 se conservan como antecedentes; no se migran automáticamente al nuevo destino.
+La API dispone de [repositorio público independiente](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). La copia `api/` del frontend y sus scripts anteriores fueron retirados del corte AV2. La API canónica implementa EF Core/PostgreSQL en su repositorio independiente. El almacén JSON y los recibos TB1 se conservan como antecedentes; no se migran automáticamente al nuevo destino.
 
 ## Anexo C. Acceso a los productos publicados
 
