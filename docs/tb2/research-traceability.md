@@ -27,3 +27,9 @@ Las cinco fichas del [registro AV2](../av2/validation-records.csv) orientan la r
 | AV2-L01 | Una representante del cliente vio el flujo guiado en su perfil y comentó la legibilidad del reporte. | Encontrar el envío asignado y consultar el informe de trazabilidad de forma autónoma. |
 | AV2-L02 | Un representante del cliente comentó la landing tras verla. | Identificar el alcance en la landing y consultar un envío propio en la aplicación. |
 | AV2-L03 | El montaje incluyó un recorrido narrado con la cuenta de Coordinador Logístico. | Confirmar las responsabilidades de la persona en el segmento cliente antes de repetir el flujo con su cuenta. |
+
+## Registro de una comprobación posterior
+
+El [protocolo de tareas AV2](../av2/validation-protocol.md) distingue programación y conflicto de reserva (`C3` y `C4`) de consulta de condiciones, aviso e historial (`L3` a `L5`). Para repetir una tarea, conservar su objetivo y registrar la versión de landing, SPA y API y el perfil que se abrió. Si la persona recibe una indicación del moderador, anotar la ayuda junto al resultado de la tarea.
+
+Relacionar cada observación con el código de ficha, tarea, minuto y versión corregida en el [formato de evaluación heurística](../av2/heuristics-template.md). Las capturas, pruebas y enlaces de un PR permiten comprobar qué se cambió. El registro de una nueva sesión permite comprobar si la persona completó la tarea y explicó el resultado por su cuenta.
