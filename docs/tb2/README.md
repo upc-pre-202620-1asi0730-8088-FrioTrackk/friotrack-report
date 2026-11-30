@@ -15,7 +15,7 @@ El [informe principal](../../README.md#524-sprint-4--tb2) documenta el objetivo 
 
 ## Investigación y diseño
 
-El incremento reutiliza las 18 tablas y los datos existentes. La entrega real de correo requiere configurar el proveedor; el servicio expone su disponibilidad mediante `/api/capabilities`. Las evidencias audiovisuales conservan el hito al que pertenecen, sin sustituir las grabaciones finales de TB2 por registros anteriores.
+El incremento reutiliza las 18 tablas y los datos existentes. El equipo registró la [recepción SMTP y el restablecimiento](../../assets/evidence/tb2/smtp-verification.json); la consulta pública de `/api/capabilities` del 29 de noviembre devuelve `passwordRecovery: true` y `commercialContact: true`. La landing conserva el formulario en modo demostración hasta completar la verificación de entrega comercial. Las evidencias audiovisuales conservan el hito al que pertenecen, sin sustituir las grabaciones finales de TB2 por registros anteriores.
 
 - [Investigación y decisiones](research-traceability.md).
 - [Atributos de calidad](quality-attributes.md).

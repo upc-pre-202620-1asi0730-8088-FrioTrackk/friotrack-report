@@ -15,7 +15,8 @@
     },
     {
       "name": "recovery_message",
-      "result": "message received in the authorized test mailbox"
+      "result": "message received in the authorized test mailbox",
+      "source": "Team-provided receipt record; the private recovery link is excluded from published evidence"
     },
     {
       "name": "single_use_reset",
@@ -26,7 +27,6 @@
     "smtp-azure-settings-1.png",
     "smtp-azure-settings-2.png",
     "smtp-azure-settings-3.png",
-    "smtp-recovery-email.png",
     "smtp-reset-form-en.png",
     "smtp-reset-success-es.png"
   ],

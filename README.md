@@ -3834,8 +3834,8 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | TS07 / TS03 | S4-T10 | Completar contratos y baja lógica de recursos | 4 | Alexander Sebastián Atauje Barreto | Done | Contrato OpenAPI |
 | Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador |
 | Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2-quality/deployment.json) |
-| US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Do | Proveedor del equipo |
-| Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | Trello del equipo |
+| US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | In Process | SMTP configurado y recuperación registrada; falta verificar la entrega comercial. |
+| Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); captura del tablero sin registrar. |
 | Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
 | Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
 | Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
@@ -3863,7 +3863,7 @@ La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contrac
 | Integración PostgreSQL 17 | 74 comprobaciones aprobadas; base local aislada y descartable. | [Recibo de integración](assets/evidence/tb2-quality/postgres-verification.json). |
 | Frontend | 41 pruebas aprobadas de reglas y gateway; build de producción correcto. | Suite `tests/` del frontend. |
 | Navegador con API y PostgreSQL | 20 comprobaciones de perfiles, ES/EN y anchos 390, 768 y 1440. | [Recibo de navegador](assets/evidence/tb2-quality/browser-verification.json). |
-| Recuperación por correo | Enlace de un uso y vencimiento probados con SMTP local; el envío real depende de la configuración del proveedor. | Comprobaciones de token, sesión y estado no disponible en la suite PostgreSQL. |
+| Recuperación por correo | Enlace de un uso y vencimiento probados con SMTP local; recepción y cambio de contraseña registrados por el equipo en Azure. | [Evidencia SMTP](assets/evidence/tb2/smtp-verification.json) y comprobaciones de token y sesión en PostgreSQL. |
 
 ![Analítica del coordinador en el entorno integrado de prueba](assets/evidence/tb2/analytics-coordinator-1440.png)
 
@@ -4503,9 +4503,7 @@ La entrega se organiza según el enunciado de TB1, páginas 31–32. Los archivo
 | [API HTTPS checks](assets/evidence/azure-api-verification.json) | Autenticación y autorización del servicio publicado. |
 | [Browser checks](assets/evidence/azure-browser-verification.json) | Login, aislamiento de cuenta, refresco y logout. |
 | [Sprint 4 en Trello](assets/evidence/tb2/trello-sprint4.json) | URLs reales, estados observados, responsables, estimaciones, aceptación y evidencias disponibles de S4-T13 a S4-T20. |
-| [Aportes de la rama TB2](assets/evidence/tb2/report-branch-contributions.json) | Commits nuevos de esta rama, autoría, alcance y limitaciones de publicación. |
-| [Lista de comprobación TB2](assets/annexes/tb2-closure-checklist.md) | Separación factual entre evidencias técnicas registradas y dependencias humanas para el cierre. |
 | [Consistencia de publicación TB2](assets/evidence/tb2/release-consistency.json) | URLs públicas, Scalar, alcance de cuentas y límites de la revisión técnica. |
 | [Configuración SMTP en Azure](assets/evidence/tb2/smtp-azure-settings-1.png), [variables complementarias](assets/evidence/tb2/smtp-azure-settings-2.png) | Evidencia visual de las variables privadas del proveedor SMTP configuradas en App Service; los valores permanecen ocultos. |
-| [Correo de recuperación recibido](assets/evidence/tb2/smtp-recovery-email.png) | Recepción real del mensaje de recuperación en una cuenta autorizada. |
+| [Comprobación SMTP](assets/evidence/tb2/smtp-verification.json) | Registro del equipo sobre recepción del correo y cambio de contraseña; excluye el enlace privado de recuperación. |
 | [Formulario de restablecimiento](assets/evidence/tb2/smtp-reset-form-en.png), [confirmación en español](assets/evidence/tb2/smtp-reset-success-es.png) | Recorrido completo del enlace de un solo uso y confirmación del cambio de contraseña. |
