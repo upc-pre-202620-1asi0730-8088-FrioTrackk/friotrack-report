@@ -1,0 +1,14 @@
+Session ID,Task ID,Start,End,Observation,Evidence type,Finding ID
+AV2-C01,C1,00:00:42,00:00:56,Diferencia seguimiento del envío y funciones de coordinador y cliente.,Comprensión verbal de la propuesta,
+AV2-C01,C2,00:01:09,00:01:15,Elige verbalmente el acceso de coordinador; la cabecera de la sesión muestra Cliente de Carga.,Recorrido guiado con cuenta cliente,
+AV2-C01,C3,00:01:41,00:01:54,"Enumera carga, ruta, fechas, cliente y recursos que comprobaría al programar.",Respuesta sobre una tarea propuesta,
+AV2-C01,C5,00:02:12,00:02:23,Distingue registrar atención de comprobar recuperación mediante lecturas posteriores.,Comprensión verbal de alertas,
+AV2-C01,C4,00:02:30,00:02:39,Propone consultar el horario y cambiar el recurso ante una reserva.,Respuesta sobre un conflicto propuesto,
+AV2-C01,C6,00:02:43,00:02:53,Solicita un resumen del traslado fácil de compartir al responder consultas.,Comentario de utilidad y formato,H-01
+AV2-C01,CIERRE,00:03:19,00:03:29,Propone explicaciones breves de programación y mensajes claros de estados y alertas.,Propuesta de mejora,
+AV2-L01,L1,00:00:47,00:01:12,"Relaciona seguimiento, temperatura y antecedentes con consultas al proveedor.",Comprensión verbal de la propuesta,
+AV2-L01,L2,00:01:20,00:01:47,"Elige cliente y enumera código, destino, carga y fecha para identificar el pedido.",Recorrido guiado con cuenta cliente,
+AV2-L01,L3,00:02:30,00:02:53,Revisa la fecha de la lectura y mantiene la comprobación física al recibir alimentos.,Interpretación de datos y límites,
+AV2-L01,L4,00:03:26,00:03:39,Distingue el aviso leído de la solución de la incidencia.,Comprensión verbal de notificaciones,
+AV2-L01,L5,00:03:49,00:04:09,El JSON resulta técnico; solicita un resumen legible y compartible con fechas e incidencias.,Comentario de dificultad de lectura,H-01
+AV2-L01,CIERRE,00:04:40,00:04:52,"Pide mensajes sencillos, letras legibles, estado, incidencias y actualización.",Propuesta de mejora,H-01
