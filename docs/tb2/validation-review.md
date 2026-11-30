@@ -6,11 +6,11 @@ Fecha de revisión: **30 de noviembre de 2026**. Las sesiones de referencia pert
 
 | Sesión | Participante | Segmento registrado | Duración original | Fuente de la revisión |
 | --- | --- | --- | --- | --- |
-| AV2-C01 | Farit Alejandro Santoyo Espejo | Coordinador Logístico | 00:03:40 | MP4 original, contenido temporal y capturas. |
-| AV2-C02 | Carol Solsol | Coordinador Logístico | 00:05:41 | Ficha y captura del registro AV2. |
-| AV2-L01 | Irma Barreto | Cliente de Carga | 00:05:05 | MP4 original, contenido temporal y capturas. |
-| AV2-L02 | Luis Gustavo Honorio Astudillo | Cliente de Carga | 00:08:12 | Ficha y captura del registro AV2. |
-| AV2-L03 | Jari Hassan Syeda | Cliente de Carga | 00:08:50 | Ficha y captura del registro AV2. |
+| AV2-C01 | [Farit Alejandro Santoyo Espejo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQArjur2ZtRBSqwIc2ym8oKWAW9frVlVWEE4bP-plcaCjLI?e=LaJWeQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | Coordinador Logístico | 00:03:40 | MP4 original, contenido temporal y capturas. |
+| AV2-C02 | [Carol Solsol](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDD2Tcr5P_BR4fMcv4JirE1ATVguTS1iobPYY6Y60oNqmc?e=clv8uq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | Coordinador Logístico | 00:05:41 | Ficha y captura del registro AV2. |
+| AV2-L01 | [Irma Barreto](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA73WP5IEN6QqfScDCafccJAdG6mCghLE82iKlJHAI26fc?e=GgNSxo&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | Cliente de Carga | 00:05:05 | MP4 original, contenido temporal y capturas. |
+| AV2-L02 | [Luis Gustavo Honorio Astudillo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202219829_upc_edu_pe/IQBdT5NO3as3Roz6-6ye7p1PAQ23iTPmPhDRtE4fXgXn6nU?e=a8co6M&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | Cliente de Carga | 00:08:12 | Ficha y captura del registro AV2. |
+| AV2-L03 | [Jari Hassan Syeda](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQBZd7aTK79XTJxMa803EK5iAWgeBGCVQDH7KAle3Ht9o84?e=6Nsxa7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | Cliente de Carga | 00:08:50 | Ficha y captura del registro AV2. |
 
 El [registro de sesiones](../av2/validation-records.csv) conserva los enlaces de Stream, fechas, datos de participación y autorizaciones registradas. Los dos archivos revisados directamente se identifican mediante duración y SHA-256 en el [registro de fuentes](../../assets/evidence/tb2-validation-review/reviewed-sources.json).
 
