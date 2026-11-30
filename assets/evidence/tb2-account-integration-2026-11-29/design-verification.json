@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-11-30T01:00:17.535Z",
+  "scope": "Fresh browser; local design assets and landing candidate; no participant results",
+  "checks": [
+    {
+      "asset": "journey-cargo-client.svg",
+      "rendered": true
+    },
+    {
+      "asset": "journey-coordinator.svg",
+      "rendered": true
+    },
+    {
+      "asset": "lean-ux-canvas.svg",
+      "rendered": true
+    },
+    {
+      "asset": "persona-cargo-client.svg",
+      "rendered": true
+    },
+    {
+      "asset": "persona-coordinator.svg",
+      "rendered": true
+    },
+    {
+      "prototype": "four-step scheduling",
+      "invalidRangeRejected": true,
+      "resourceConflictShown": true,
+      "reviewReached": true
+    },
+    {
+      "landingLanguage": "es",
+      "confirmationAndRetryFocused": true,
+      "consentRequired": true,
+      "demoNotice": true,
+      "instagram": "general portal"
+    },
+    {
+      "landingLanguage": "en",
+      "confirmationAndRetryFocused": true,
+      "consentRequired": true,
+      "demoNotice": true,
+      "instagram": "general portal"
+    }
+  ],
+  "status": "passed"
+}

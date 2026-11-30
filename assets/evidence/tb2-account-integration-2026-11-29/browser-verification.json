@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-11-30T00:59:33.639Z",
+  "scope": "Isolated local PostgreSQL, fresh browser and current TB2 candidate; not participant interviews",
+  "checks": [
+    {
+      "role": "coordinator",
+      "route": "/analytics",
+      "viewport": 390,
+      "language": "es",
+      "horizontalOverflow": false
+    },
+    {
+      "role": "coordinator",
+      "route": "/analytics",
+      "viewport": 768,
+      "language": "es",
+      "horizontalOverflow": false
+    },
+    {
+      "role": "coordinator",
+      "route": "/analytics",
+      "viewport": 1440,
+      "language": "es",
+      "horizontalOverflow": false
+    },
+    {
+      "role": "coordinator",
+      "route": "/analytics",
+      "language": "en",
+      "rendered": true
+    },
+    {
+      "role": "coordinator",
+      "quarterlyAnalyticsRendered": true
+    },
+    {
+      "role": "coordinator",
+      "auditActorFilter": true
+    },
+    {
+      "role": "coordinator",
+      "language": "es",
+      "alertInstructionsMatchRole": true,
+      "signalHasNoInventedMeasurement": true
+    },
+    {
+      "role": "coordinator",
+      "language": "en",
+      "alertInstructionsMatchRole": true,
+      "signalHasNoInventedMeasurement": true
+    },
+    {
+      "role": "coordinator",
+      "accountAdministrationAllowed": true
+    },
+    {
+      "auditFailurePreservesSummary": true,
+      "invalidMonthClearsAnalytics": true
+    },
+    {
+      "accountCreationSingleRequest": true,
+      "pendingFieldsLocked": true,
+      "existingAccessDraftPreserved": true,
+      "passwordClearedAfterSuccess": true,
+      "duplicateEmailDraftPreserved": true
+    },
+    {
+      "newClientAvailableForShipmentWithoutReload": true
+    },
+    {
+      "provisionedCoordinatorCanSignIn": true,
+      "englishAccountCreation": true
+    },
+    {
+      "accountFormResponsive": true
+    },
+    {
+      "role": "cargo-client",
+      "route": "/analytics",
+      "viewport": 390,
+      "language": "es",
+      "horizontalOverflow": false
+    },
+    {
+      "role": "cargo-client",
+      "route": "/analytics",
+      "viewport": 768,
+      "language": "es",
+      "horizontalOverflow": false
+    },
+    {
+      "role": "cargo-client",
+      "route": "/analytics",
+      "viewport": 1440,
+      "language": "es",
+      "horizontalOverflow": false
+    },
+    {
+      "role": "cargo-client",
+      "route": "/analytics",
+      "language": "en",
+      "rendered": true
+    },
+    {
+      "role": "cargo-client",
+      "quarterlyAnalyticsRendered": true
+    },
+    {
+      "role": "cargo-client",
+      "auditActorFilter": true
+    },
+    {
+      "role": "cargo-client",
+      "language": "es",
+      "alertInstructionsMatchRole": true,
+      "signalHasNoInventedMeasurement": true
+    },
+    {
+      "role": "cargo-client",
+      "language": "en",
+      "alertInstructionsMatchRole": true,
+      "signalHasNoInventedMeasurement": true
+    },
+    {
+      "role": "cargo-client",
+      "accountAdministrationAllowed": false
+    },
+    {
+      "registrationDraftPreserved": true,
+      "termsAvailableBeforeConsent": true
+    },
+    {
+      "route": "/forgot-password",
+      "mailUnconfiguredStateCorrect": true
+    },
+    {
+      "registrationConsentFocus": true,
+      "passwordConfirmationFocus": true,
+      "serverErrorSummaryFocused": true,
+      "accessDestinationPreserved": true
+    },
+    {
+      "malformedResetLinkRejected": true,
+      "resetMismatchFocused": true,
+      "expiredLinkAllowsFreshRequest": true
+    },
+    {
+      "recoveryAvailabilityRetry": true
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-30T01:02:16.304977+00:00",
+  "scope": "Local integration candidate; isolated PostgreSQL and fresh browser contexts",
+  "sourceRevisions": {
+    "friotrack-api": "3c53bdd03dcf0b6fcecc4681ddb64fe3644835ab",
+    "friotrack-frontend": "c4ac7a9bec93499327924aea3a8b5f2b37879c7f",
+    "friotrack-landing": "66876a2818a9b6eff75c45b416b45e6b6a6c9d5f"
+  },
+  "results": {
+    "apiUnitTests": 45,
+    "postgresChecks": 83,
+    "frontendTests": 46,
+    "deploymentPolicyTests": 11,
+    "landingTests": 10,
+    "browserChecks": 28,
+    "designChecks": 8
+  },
+  "builds": {
+    "aspNetCorePublish": "passed",
+    "vueProductionBuild": "passed"
+  },
+  "cloudDeploymentPerformed": false
+}
