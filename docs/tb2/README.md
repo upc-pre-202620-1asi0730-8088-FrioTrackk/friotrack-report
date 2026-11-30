@@ -20,3 +20,4 @@ El incremento reutiliza las 18 tablas y los datos existentes. El equipo registr�
 
 - [Investigación y decisiones](research-traceability.md).
 - [Atributos de calidad](quality-attributes.md).
+- [Validación: fuentes, minutos, hallazgos y comprobación posterior](validation-review.md).

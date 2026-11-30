@@ -3916,6 +3916,8 @@ El corte técnico relaciona cambios de API, integración de la SPA, pruebas y re
 
 La validación AV2 reúne sesiones de presentación y revisión de FríoTrack con participantes vinculados a los dos segmentos. Cada ficha especifica el entorno y el alcance observado. Las entrevistas de descubrimiento del Capítulo II son antecedentes y no se contabilizan como sesiones de validación del nuevo incremento.
 
+El corte documental de TB2 incorpora la [revisión temporal de las sesiones y sus mejoras](docs/tb2/validation-review.md), el [registro de observaciones con minutos](docs/tb2/validation-observations.csv) y las [referencias de hallazgos, heurística y severidad](docs/tb2/validation-findings.csv). Los archivos individuales conservan su identificación AV2; la comprobación técnica posterior corresponde a la versión pública 0.4.2 del 30/11/2026.
+
 ### 5.3.1. Diseño de entrevistas
 
 El [protocolo de validación](docs/av2/validation-protocol.md) prepara **3–5 entrevistas por segmento: 6–10 en total**. Antes de cada sesión se registra versión, dispositivo, perfil de experiencia y consentimiento. Se emplean cuentas y cargas de demostración. El facilitador observa la ejecución sin indicar los pasos de solución; registra resultado, dudas y apreciaciones auténticas.
@@ -4145,7 +4147,7 @@ Se identifican tres hallazgos: uno de severidad 3 y dos de severidad 2. Las fuen
 | --- | --- |
 | Versión y entorno | AV2, aplicación pública; historial y reporte del perfil cliente. |
 | Evidencia | Irma describe el JSON como técnico y solicita un resumen fácil de leer y compartir, con fechas e incidencias. Farit pide un resumen compartible; Carol propone una exportación visual rápida. |
-| Referencia | [AV2-L01](#entrevista-av2-l01-irma-barreto), [AV2-C01](#entrevista-av2-c01-farit-alejandro-santoyo-espejo) y [AV2-C02](#entrevista-av2-c02-carol-solsol). |
+| Referencia | [AV2-L01](#entrevista-av2-l01-irma-barreto), **00:03:49–00:04:09**; [AV2-C01](#entrevista-av2-c01-farit-alejandro-santoyo-espejo), **00:02:43–00:02:53**; ficha [AV2-C02](#entrevista-av2-c02-carol-solsol). Los minutos corresponden a los originales individuales. |
 | Severidad y fundamento | **2 - Menor.** El formato añade esfuerzo para interpretar y comunicar los datos. Las fuentes no acreditan pérdida de información ni un bloqueo de descarga. |
 | Principio afectado | H2 y H8: expresar los datos en términos del trabajo del cliente y priorizar el contenido útil para decidir. |
 | Recomendación | Añadir un resumen con código, origen, destino, estado, actualización, rango, incidencias y acciones. Ofrecer impresión o PDF y conservar JSON como opción técnica identificada. |
@@ -4175,7 +4177,7 @@ La captura de AV2-L02 acredita la sesión remota. El hallazgo procede de la resp
 | --- | --- |
 | Versión y entorno | Pantalla de alertas durante AV2-L01; cuenta Andrea Salas, Cliente de Carga. |
 | Evidencia observada | La cabecera identifica «Cliente de carga», mientras el texto pide describir qué se hizo y por qué, con un mínimo de ocho caracteres, y explica el reconocimiento de la alerta. Esa acción corresponde al coordinador. |
-| Referencia y captura | [Captura original de AV2-L01](assets/images/chapter-05/av2/validation-irma-barreto.png). |
+| Referencia y captura | [AV2-L01 en 00:03:10](assets/evidence/tb2-validation-review/irma-alerts-000310.png) y [AV2-C01 en 00:02:20](assets/evidence/tb2-validation-review/farit-alerts-000220.png). |
 | Severidad y fundamento | **2 - Menor.** El mensaje sugiere una acción ajena al rol y puede generar dudas. La captura no demuestra que el cliente pueda ejecutarla; la autorización del servidor se evalúa por separado. |
 | Principio afectado | H4 y H2: mantener consistencia entre rol, instrucciones y acciones disponibles. |
 | Recomendación | Mostrar al cliente «Revisa las alertas y las acciones registradas por el coordinador». Reservar las instrucciones de registro y el mínimo de caracteres para el perfil autorizado. |
@@ -4197,6 +4199,8 @@ La captura de AV2-L02 acredita la sesión remota. El hallazgo procede de la resp
 ![Alertas del coordinador en TB2: atención de incidencias](assets/evidence/tb2-quality/alerts-coordinator-es.png)
 
 La [verificación técnica](assets/evidence/tb2-quality/technical-verification.json) distingue corrección del software y aceptación del usuario. Los hallazgos AV2 se conservan con su fecha y contexto original; las nuevas capturas corresponden al candidato TB2.
+
+La [comprobación publicada del 30/11/2026](assets/evidence/tb2-validation-review/technical-retest.json) completó siete verificaciones sobre API 0.4.2: instrucciones por rol en ambos idiomas, descarga PDF autorizada y explicación del alcance de transporte en la landing. La [revisión temporal](docs/tb2/validation-review.md) relaciona esas correcciones con los comentarios y capturas de las sesiones originales.
 
 #### Prioridad y seguimiento
 

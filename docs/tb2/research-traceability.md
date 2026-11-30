@@ -18,6 +18,8 @@ Los resultados comerciales requieren seguimiento tras el lanzamiento. Ni la cifr
 
 ## Sesiones de referencia para la validación TB2
 
+La [revisión del 30/11/2026](validation-review.md) incorpora referencias temporales de las grabaciones de Farit e Irma y la comprobación técnica de las mejoras publicadas en API 0.4.2. El registro conserva la modalidad y la fecha de cada fuente.
+
 Las cinco fichas del [registro AV2](../av2/validation-records.csv) orientan la repetición de tareas. Para acreditar una ejecución autónoma en TB2, registrar una nueva observación con la cuenta correspondiente al segmento, la versión y el minuto de la tarea.
 
 | Sesión | Perfil o interacción registrados | Comprobación pendiente |
