@@ -1,0 +1,22 @@
+[
+  {
+    "session": "AV2-C01",
+    "file": "videoentrevistafarito.mp4",
+    "durationSeconds": 220.1,
+    "sha256": "7a4f93ddcfc75fd7df507a08fe48c1b6a873f26ec5b2c4ce599a6e230457dc01",
+    "width": 1916,
+    "height": 1000,
+    "reviewDate": "2026-11-30",
+    "recordingMilestone": "AV2 / Sprint 3"
+  },
+  {
+    "session": "AV2-L01",
+    "file": "entrevistairmabarretoo.mp4",
+    "durationSeconds": 305.002646,
+    "sha256": "02c79ea4cad4c2e53a44d6ff7d611e425c09ff9961fde0d67b049cc363d8c7ec",
+    "width": 1914,
+    "height": 1000,
+    "reviewDate": "2026-11-30",
+    "recordingMilestone": "AV2 / Sprint 3"
+  }
+]

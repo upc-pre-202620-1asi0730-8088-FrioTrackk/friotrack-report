@@ -1,0 +1,5 @@
+Finding ID,Session ID,Start,End,Observation,Heuristic,Severity,Improvement,Evidence file,Technical check
+H-01,AV2-C01,00:02:43,00:02:53,Necesidad de resumen compartible,H2 / H8,2,"PDF bilingüe con fechas, rangos, incidencias y acciones.",technical-retest.json,Descarga PDF autorizada: HTTP 200 y firma PDF; contenido cubierto en la suite PostgreSQL.
+H-01,AV2-L01,00:03:49,00:04:09,JSON técnico para consulta y comunicación,H2 / H8,2,Resumen legible y descarga PDF.,technical-retest.json,Verificación técnica de descarga; la lectura autónoma del resumen corresponde a una sesión de uso.
+H-03,AV2-C01,00:02:20,00:02:20,Cuenta cliente muestra instrucciones de registro de acciones correctivas,H2 / H4,2,Instrucciones de consulta para cliente y de atención para coordinador.,farit-alerts-000220.png,Verificación publicada en ambos perfiles y ES/EN.
+H-03,AV2-L01,00:03:10,00:03:10,Cuenta cliente muestra instrucciones de registro de acciones correctivas,H2 / H4,2,Ayuda diferenciada según el rol autorizado.,irma-alerts-000310.png,Verificación publicada en ambos perfiles y ES/EN.

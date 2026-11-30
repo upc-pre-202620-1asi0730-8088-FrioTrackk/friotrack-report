@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-11-30T15:39:41.597Z",
+  "method": "Technical verification of published corrections; no participant session performed",
+  "checks": [
+    {
+      "finding": "H-03",
+      "role": "cargo-client",
+      "language": "es",
+      "instructionsMatchRole": true,
+      "observedHelp": "Consulta las alertas de tus envíos y las acciones registradas por el coordinador logístico."
+    },
+    {
+      "finding": "H-03",
+      "role": "cargo-client",
+      "language": "en",
+      "instructionsMatchRole": true,
+      "observedHelp": "Review your shipments’ alerts and the actions recorded by the logistics coordinator."
+    },
+    {
+      "finding": "H-03",
+      "role": "coordinator",
+      "language": "es",
+      "instructionsMatchRole": true,
+      "observedHelp": "Revisa las alertas del transporte y registra la atención realizada. Atender una alerta no acredita su recuperación."
+    },
+    {
+      "finding": "H-03",
+      "role": "coordinator",
+      "language": "en",
+      "instructionsMatchRole": true,
+      "observedHelp": "Review transport alerts and record the response taken. Acknowledging an alert does not establish recovery."
+    },
+    {
+      "finding": "H-01",
+      "method": "Authorized monthly PDF download; content and scope verified separately by integration suite",
+      "status": 200,
+      "contentType": "application/pdf",
+      "pdfSignature": true,
+      "bytes": 29270
+    },
+    {
+      "finding": "H-02",
+      "language": "es",
+      "scopeClarified": true,
+      "observedAnswer": "FríoTrack registra condiciones, alertas e historial durante el transporte refrigerado. La gestión de inventario y vencimientos queda fuera de este alcance."
+    },
+    {
+      "finding": "H-02",
+      "language": "en",
+      "scopeClarified": true,
+      "observedAnswer": "FríoTrack records conditions, alerts and history during refrigerated transport. Inventory and expiry management are outside that scope."
+    }
+  ],
+  "apiVersion": "0.4.2",
+  "status": "passed"
+}
