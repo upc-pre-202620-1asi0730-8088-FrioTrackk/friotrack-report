@@ -80,9 +80,11 @@ classDiagram
 | GET | `/api/reports/{id}/pdf` | Copia persistida de trazabilidad; aplica los permisos del envío. |
 | POST | `/api/shipments/{id}/readings/batch` | 1–100 lecturas ordenadas; validación y confirmación atómica. |
 | GET | `/api/accounts` | Solo el coordinador de la empresa; excluye credenciales. |
+| POST | `/api/accounts` | Solo un coordinador crea clientes o coordinadores en su empresa. Devuelve `201` sin iniciar una sesión para la cuenta creada. |
+| GET | `/api/accounts/{id}` | Consulta del recurso indicado en `Location`; requiere un coordinador de la misma empresa. |
 | PUT | `/api/accounts/{id}/access` | Cambia rol o habilitación dentro de la empresa. Revoca las sesiones del afectado cuando cambia uno de esos valores. |
 | POST | `/api/auth/forgot-password` | Solicitud genérica, sin revelar la existencia de la cuenta. |
 | POST | `/api/auth/reset-password` | Token de un solo uso, 15 minutos y revocación de sesiones. |
 | GET | `/api/capabilities` | Disponibilidad de funciones; no contiene secretos de configuración. |
 
-La especificación completa se consulta en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). El proveedor de correo debe configurarse para activar el envío real. La bitácora contiene eventos de los envíos autorizados. El intervalo explícito se expresa con `from` y `to`, por ejemplo desde `2026-10-01T00:00:00Z` hasta `2027-01-01T00:00:00Z`, y se usa cuando están presentes ambos parámetros. El trimestre agrega todas las lecturas registradas y evita promediar promedios mensuales redondeados. El reporte PDF ejecutivo corresponde al mes elegido. Las métricas conservan la procedencia de demostración.
+La especificación completa se consulta en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). El equipo registró la configuración del proveedor y el restablecimiento por correo; la prueba de entrega comercial se documenta por separado. La bitácora contiene eventos de los envíos autorizados. El intervalo explícito se expresa con `from` y `to`, por ejemplo desde `2026-10-01T00:00:00Z` hasta `2027-01-01T00:00:00Z`, y se usa cuando están presentes ambos parámetros. El trimestre agrega todas las lecturas registradas y evita promediar promedios mensuales redondeados. El reporte PDF ejecutivo corresponde al mes elegido. Las métricas conservan la procedencia de demostración.

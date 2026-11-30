@@ -1,0 +1,26 @@
+{
+  "recordedOn": "2026-11-29",
+  "documented_urls": {
+    "frontend": "https://friotracktb1bce6db1b.z22.web.core.windows.net/",
+    "landing": "https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/",
+    "api_health": "https://friotrack-api-bce6db1b.azurewebsites.net/api/health",
+    "scalar": "https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1"
+  },
+  "anonymousPublicChecks": {
+    "health": {
+      "status": "ok",
+      "version": "0.4.1",
+      "persistence": "postgresql",
+      "telemetry": "demonstration"
+    },
+    "capabilities": {
+      "passwordRecovery": true,
+      "commercialContact": true,
+      "monthlyPdf": true,
+      "analytics": true,
+      "quarterlyAnalytics": true
+    }
+  },
+  "recoveryEvidence": "smtp-verification.json",
+  "contactDelivery": "Separate delivery verification required; the landing remains configured in demonstration mode"
+}

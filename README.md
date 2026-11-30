@@ -74,6 +74,7 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | Corrección AV2 · v3.0.1 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Hipótesis en español, objetivo de negocio del Sprint 3, cierre documental del backlog, cuentas de demostración, referencia Scalar y verificación de la landing publicada. |
 | Preparación TB2 · Sprint 4 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
 | Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
+| Evidencia TB2 · SMTP y Trello | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
 
 <div style="page-break-after: always;"></div>
 
@@ -3833,8 +3834,8 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | TS07 / TS03 | S4-T10 | Completar contratos y baja lógica de recursos | 4 | Alexander Sebastián Atauje Barreto | Done | Contrato OpenAPI |
 | Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador |
 | Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2-quality/deployment.json) |
-| US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Do | Proveedor del equipo |
-| Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | Trello del equipo |
+| US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | In Process | SMTP configurado y recuperación registrada; falta verificar la entrega comercial. |
+| Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); captura del tablero sin registrar. |
 | Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
 | Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
 | Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
@@ -3862,7 +3863,7 @@ La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contrac
 | Integración PostgreSQL 17 | 74 comprobaciones aprobadas; base local aislada y descartable. | [Recibo de integración](assets/evidence/tb2-quality/postgres-verification.json). |
 | Frontend | 41 pruebas aprobadas de reglas y gateway; build de producción correcto. | Suite `tests/` del frontend. |
 | Navegador con API y PostgreSQL | 20 comprobaciones de perfiles, ES/EN y anchos 390, 768 y 1440. | [Recibo de navegador](assets/evidence/tb2-quality/browser-verification.json). |
-| Recuperación por correo | Enlace de un uso y vencimiento probados con SMTP local; el envío real depende de la configuración del proveedor. | Comprobaciones de token, sesión y estado no disponible en la suite PostgreSQL. |
+| Recuperación por correo | Enlace de un uso y vencimiento probados con SMTP local; recepción y cambio de contraseña registrados por el equipo en Azure. | [Evidencia SMTP](assets/evidence/tb2/smtp-verification.json) y comprobaciones de token y sesión en PostgreSQL. |
 
 ![Analítica del coordinador en el entorno integrado de prueba](assets/evidence/tb2/analytics-coordinator-1440.png)
 
@@ -4243,7 +4244,7 @@ Los enlaces identifican el mismo material de presentación en las plataformas co
 
 ## Conclusiones
 
-El Sprint 4 amplía la operación de FríoTrack con comparación mensual y trimestral de rutas, consulta de acciones e informes, gestión de acceso por empresa y recepción atómica de lotes de demostración. Los casos de prueba verifican que el cliente conserve su alcance asignado y que los cambios de acceso y contraseña revoquen sesiones. La recuperación está implementada y requiere conectar un proveedor para la entrega real de correo.
+El Sprint 4 amplía la operación de FríoTrack con comparación mensual y trimestral de rutas, consulta de acciones e informes, gestión de acceso por empresa y recepción atómica de lotes de demostración. Los casos de prueba verifican que el cliente conserve su alcance asignado y que los cambios de acceso y contraseña revoquen sesiones. La recuperación está implementada y su entrega SMTP fue comprobada en el entorno publicado; la recepción comercial permanece pendiente de una prueba autorizada independiente.
 
 La arquitectura conserva ASP.NET Core y EF Core/PostgreSQL en los servicios, Vue y PrimeVue en la SPA, y puertos para las integraciones. Los controllers del incremento aplican recursos tipados y contratos separados de comandos y consultas. Los resultados de pruebas son evidencia técnica y se distinguen de la aceptación de los usuarios y de la retrospectiva del equipo.
 
@@ -4501,3 +4502,8 @@ La entrega se organiza según el enunciado de TB1, páginas 31–32. Los archivo
 | [Published files](assets/evidence/azure-file-verification.json) | Comparación SHA-256 de los archivos públicos. |
 | [API HTTPS checks](assets/evidence/azure-api-verification.json) | Autenticación y autorización del servicio publicado. |
 | [Browser checks](assets/evidence/azure-browser-verification.json) | Login, aislamiento de cuenta, refresco y logout. |
+| [Sprint 4 en Trello](assets/evidence/tb2/trello-sprint4.json) | URLs reales, estados observados, responsables, estimaciones, aceptación y evidencias disponibles de S4-T13 a S4-T20. |
+| [Consistencia de publicación TB2](assets/evidence/tb2/release-consistency.json) | URLs públicas, Scalar, alcance de cuentas y límites de la revisión técnica. |
+| [Configuración SMTP en Azure](assets/evidence/tb2/smtp-azure-settings-1.png), [variables complementarias](assets/evidence/tb2/smtp-azure-settings-2.png) | Evidencia visual de las variables privadas del proveedor SMTP configuradas en App Service; los valores permanecen ocultos. |
+| [Comprobación SMTP](assets/evidence/tb2/smtp-verification.json) | Registro del equipo sobre recepción del correo y cambio de contraseña; excluye el enlace privado de recuperación. |
+| [Formulario de restablecimiento](assets/evidence/tb2/smtp-reset-form-en.png), [confirmación en español](assets/evidence/tb2/smtp-reset-success-es.png) | Recorrido completo del enlace de un solo uso y confirmación del cambio de contraseña. |
