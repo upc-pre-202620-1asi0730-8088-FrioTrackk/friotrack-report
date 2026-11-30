@@ -3847,7 +3847,7 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Review | [Solicitud comercial aceptada por SMTP](assets/evidence/tb2-publication-2026-11-30/contact-verification.json). |
 | Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); captura del tablero sin registrar. |
 | Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
-| Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
+| Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | Done | [YouTube](https://www.youtube.com/watch?v=UcrAfD1u2oQ) y [Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
 | Sustentación | S4-T18 | Preparar presentación y exposición TB2 | 8 | Equipo BlackStartup | To Do | Materiales del equipo |
 | Participación | S4-T19 | Evaluar participación TB2 | 4 | Equipo BlackStartup | To Do | Evaluación emitida por el Team Leader |
@@ -4239,18 +4239,19 @@ La revisión cubre cinco fichas y una inspección de pantalla. No constituye una
 
 ## 5.4. Video About-the-Product
 
-El video About-the-Product es el recurso de presentación de FríoTrack para AV2. Complementa la propuesta de valor y ofrece un punto de acceso audiovisual al producto. Nayely Vera Solsol realizó el video y publicó su configuración en la landing.
+El video final de FríoTrack para TB2 presenta el problema de la cadena de frío, la propuesta de valor, el modelo de suscripción y una demostración de la aplicación publicada. Incluye los testimonios de Farit Santoyo, del segmento de coordinación logística, e Irma Barreto, del segmento Cliente de Carga.
 
 | Recurso | Detalle |
 | --- | --- |
 | Producto | FríoTrack — seguimiento del transporte refrigerado. |
-| Entrega | AV2 · Sprint 3. |
-| YouTube | [Ver About-the-Product — FríoTrack](https://youtu.be/t8ZrSPgQvr0) |
-| Microsoft Stream | [Ver About-the-Product — FríoTrack](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQARw8S5KAaMT4ehigZYnNDSAcF3Q_VvbYp2J2RhKlbvCBk?e=pMcJko) |
-| Integración | Reproductor de YouTube en la landing. |
-| Duración de referencia | 1–3 minutos según el formato de entrega; el reproductor indica la duración del archivo publicado. |
+| Entrega | TB2 · Sprint 4. |
+| YouTube | [Ver About-the-Product — FríoTrack](https://www.youtube.com/watch?v=UcrAfD1u2oQ) |
+| Microsoft Stream | [Ver About-the-Product — FríoTrack](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Duración | 2:37,4. |
+| Integración | Reproductor de YouTube en la landing y enlaces de acceso al video. |
+| Contenido | Problema, propuesta, beneficios, demostración, testimonios de ambos segmentos y cierre con acceso a la plataforma. |
 
-Los enlaces identifican el mismo material de presentación en las plataformas compartidas por el equipo. La navegación detallada del incremento se consulta en [5.2.3.5](#5235-execution-evidence-for-sprint-review).
+El [catálogo audiovisual de TB2](docs/tb2/video-resources.md) reúne este video y el consolidado de validación. La versión de AV2 conserva sus enlaces en el [Anexo E](#videos-de-av2).
 
 ## Registro de correcciones AV2
 
@@ -4468,7 +4469,12 @@ Los enlaces de Microsoft Stream utilizan el acceso institucional compartido por 
 
 ### Registro audiovisual de TB2
 
-El incremento técnico de Sprint 4 se documenta en [5.2.4](#524-sprint-4--tb2). Los enlaces publicados que se conservan en las tablas siguientes corresponden a AV2 y TB1, con su identificación de origen. La versión final de los materiales de TB2 se registra con su publicación y sus permisos institucionales de acceso.
+El incremento técnico de Sprint 4 se documenta en [5.2.4](#524-sprint-4--tb2). Los recursos publicados para TB2 figuran en esta tabla; los antecedentes de AV2 y TB1 se conservan en sus registros históricos.
+
+| Material | Recurso | Duración y contenido |
+| --- | --- | --- |
+| Validación: consolidado de cinco entrevistas | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQAvWb7wbvnDT6G3XzyBGpzWAVvLErSmaZ0NLVXBTIr6apQ?e=8yT1x7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) · [Índice temporal](docs/tb2/validation-consolidation.csv) | 31:28,567; Farit, Carol, Irma, Luis Gustavo y Jari. |
+| About-the-Product TB2 | [YouTube](https://www.youtube.com/watch?v=UcrAfD1u2oQ) · [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 2:37,4; presentación, demostración y testimonios de ambos segmentos. |
 
 ### Videos de AV2
 
@@ -4476,7 +4482,7 @@ El incremento técnico de Sprint 4 se documenta en [5.2.4](#524-sprint-4--tb2). 
 | --- | --- |
 | Exposición AV2 | [Exposición del equipo BlackStartup en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQC7RGHeH-X1SpVd2USNiTfJAfUao6jxlSJN3yvyEmz6q6A?e=BfGqps) |
 | Recorrido del producto AV2 | [Evidencia de ejecución del Sprint 3](#5235-execution-evidence-for-sprint-review) |
-| About-the-Product | [Video del producto](#54-video-about-the-product) |
+| About-the-Product AV2 | [YouTube](https://youtu.be/t8ZrSPgQvr0) · [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQARw8S5KAaMT4ehigZYnNDSAcF3Q_VvbYp2J2RhKlbvCBk?e=pMcJko) |
 | About-the-Team | [Ficha del video](#video-about-the-team) · [YouTube](https://youtu.be/KHjfFKsW7j0) |
 
 ### Videos de TB1
