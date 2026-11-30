@@ -555,19 +555,16 @@ El ciclo de vida de desarrollo de FríoTrack está sujeto a un conjunto de restr
 
 #### 1.2.2.4. Lean UX Canvas
 
-![Lean UX Canvas del transporte refrigerado](assets/research/tb2/lean-ux-canvas.svg)
+El Lean UX Canvas es una herramienta ágil que sintetiza los elementos clave del proceso Lean UX en un único artefacto visual colaborativo. A continuación, se presenta el canvas desarrollado por el equipo para el diseño y concepción de FrioTrack:
 
-Las hipótesis H1–H7 vinculan un beneficio esperado con una función del producto. La [trazabilidad de investigación](docs/tb2/research-traceability.md) relaciona sus fuentes, supuestos y criterios de aprendizaje. Los umbrales de la tabla siguiente son criterios de diseño para una nueva evaluación; no describen resultados ya obtenidos.
+*Lean UX Canvas*
 
-| Hipótesis | Outcome verificable | Experimento y criterio propuesto | Registro |
-| --- | --- | --- | --- |
-| H1 / H7 | Localizar un envío y reconocer la vigencia del dato. | Al menos 4 de 5 participantes del perfil encuentran el envío propuesto e identifican la hora de lectura, sin indicaciones del facilitador. | Resultado, tiempo, ayudas y sesión. |
-| H2 / H6 | Distinguir desviación, atención y recuperación. | Al menos 4 de 5 explican la diferencia utilizando el caso mostrado, sin confundirlo con vencimiento. | Respuesta auténtica y referencia temporal. |
-| H3 | Comprender y compartir antecedentes del traslado. | Al menos 4 de 5 identifican ruta, estado, rango e incidencia y obtienen el informe disponible. | Tarea ejecutada y dificultades. |
-| H4 | Interpretar la ubicación como un registro con fecha. | El participante relaciona el punto del mapa con su envío y su fecha; no lo interpreta como posicionamiento físico continuo de la demostración. | Observación cualitativa. |
-| H5 | Evitar una asignación incompatible. | El coordinador programa un caso válido e interpreta el rechazo de una reserva solapada, conservando sus datos. | Resultado y evidencia de la respuesta. |
+<p align="center">
+  <img src="assets/images/chapter-01/lean-ux-canvas.png" alt="Lean UX Canvas de FrioTrack" width="800"><br>
+  <i>Nota. Elaboración propia.</i>
+</p>
 
-Las métricas de adopción y retención requieren seguimiento posterior al lanzamiento; no se extrapolan a partir de cinco opiniones ni de datos de demostración.
+<p align="center"> Enlace público del Lean UX Canvas: https://miro.com/app/board/uXjVHIgbY-o=/?share_link_id=988098140826 </p>
 
 ## 1.3. Segmentos objetivo
 
@@ -1049,17 +1046,25 @@ De esta manera, se identificó una oportunidad para desarrollar **FrioTrack**, u
 
 ### 2.3.1. User Personas
 
-Las personas Javier Mendoza y Rosa Huamán son perfiles compuestos de diseño con nombres ficticios. Sintetizan necesidades de los registros de descubrimiento y validación, sin atribuir a un entrevistado un cargo, edad o conducta que no haya declarado.
+**Segmento objetivo: Jefes de almacén y supervisores logísticos de distribuidoras medianas**
 
-**Javier Mendoza — Coordinador Logístico.** Representa la operación de transporte refrigerado: programa envíos, comprueba disponibilidad de recursos, revisa lecturas y registra atención. Los antecedentes de Farit y Jari sustentan la necesidad de reunir información y advertir desviaciones durante el traslado.
+<div align="center">
+  <img src="assets/images/chapter-02/user-persona.jpg" alt="User Persona - Segmento 1 - Parte 1" width="600">
+</div>
 
-![Persona de Coordinador Logístico](assets/research/tb2/persona-coordinator.svg)
+<div align="center">
+  <img src="assets/images/chapter-02/user-persona2.jpg" alt="User Persona - Segmento 1 - Parte 2" width="600">
+</div>
 
-**Rosa Huamán — Cliente de Carga.** Representa a la persona que despacha o recibe alimentos y necesita consultar la entrega asignada. La experiencia de Irma aporta necesidades de claridad y revisión de productos; su validación AV2 refuerza la necesidad de un informe legible. Este perfil no convierte a una propietaria de restaurante en directora de una agroexportadora.
+**Segmento Objetivo: Propietarios y administradores de bodegas y puestos en mercados de abastos:**
 
-![Persona de Cliente de Carga](assets/research/tb2/persona-cargo-client.svg)
+<div align="center">
+  <img src="assets/images/chapter-02/user-persona-segmento2.jpg" alt="User Persona - Segmento 2 - Parte 1" width="600">
+</div>
 
-Los [registros y límites de inferencia](docs/tb2/research-traceability.md) distinguen observaciones, síntesis y supuestos. La investigación no demuestra adopción comercial ni representa a todas las empresas de cada corredor.
+<div align="center">
+  <img src="assets/images/chapter-02/user-persona-segmento2-2.jpg" alt="User Persona - Segmento 2 - Parte 2" width="600">
+</div>
 
 ### 2.3.2. User Task Matrix
 
@@ -1080,30 +1085,35 @@ El inventario de almacén, FEFO, promociones por caducidad y mantenimiento físi
 
 ### 2.3.3. User Journey Mapping
 
-Los recorridos conectan el contexto descrito en los registros con las tareas del producto y su evaluación. Las comprobaciones son propuestas de estudio; no representan tiempos, emociones ni tasas de éxito medidas.
+Los mapas As-Is presentan el recorrido actual de Javier Mendoza y Rosa Huamán, desde la recepción de productos perecibles hasta su despacho o venta. Relacionan las tareas, dificultades y oportunidades de cada persona antes de incorporar la solución.
 
-![Recorrido del Coordinador Logístico](assets/research/tb2/journey-coordinator.svg)
+**Segmento objetivo: Jefes de almacén y supervisores logísticos de distribuidoras medianas**
 
-![Recorrido del Cliente de Carga](assets/research/tb2/journey-cargo-client.svg)
+<div align="center">
+  <img src="assets/images/chapter-02/user-journey-mapping.jpg" alt="User Journey Mapping - Segmento 1" width="600">
+</div>
 
-| Etapa crítica | Problema que origina el diseño | Respuesta del producto | Evidencia de revisión |
-| --- | --- | --- | --- |
-| Supervisión del traslado. | Farit y Jari describen información dispersa y detección tardía. | Lectura con hora, rango, mapa e incidencias por envío. | Registros de descubrimiento y pruebas de consulta. |
-| Interpretación de la incidencia. | AV2-L02 y AV2-L03 asocian la propuesta con inventario. | Comunicación centrada en temperatura durante el transporte. | H-02 y nueva tarea de comprensión. |
-| Consulta por cliente. | La captura AV2-L01 contiene instrucciones del coordinador. | Ayuda y acciones diferenciadas según permisos. | H-03 y comprobación de ambos perfiles en ES/EN. |
-| Revisión y comunicación. | Irma solicita un resumen más fácil de leer. | Informe con ruta, rangos, lecturas, alertas y atención. | H-01, pruebas de contenido y lectura posterior con participante. |
+**Segmento objetivo: Propietarios y administradores de bodegas y puestos en mercados de abastos**
+
+<div align="center">
+  <img src="assets/images/chapter-02/user-journey-mapping-seg2.jpg" alt="User Journey Mapping - Segmento 2" width="600">
+</div>
 
 ### 2.3.4. Empathy Mapping
 
-| Dimensión | Coordinador Logístico | Cliente de Carga |
-| --- | --- | --- |
-| Expresa en los registros. | Falta de información actualizada, comunicación dispersa y detección tardía de fallas. | Necesidad de conocer condiciones, incidencias y disponer de información comprensible. |
-| Realiza según el contexto descrito. | Combina ERP, Excel y coordinación con conductores. | Revisa los productos y contrasta información con el proveedor. |
-| Necesidad sintetizada. | Reunir información por envío y conservar quién atendió cada situación. | Comprender qué ocurrió y comunicar una consulta con antecedentes claros. |
-| Riesgo de interpretación. | Confundir una atención registrada con recuperación térmica acreditada. | Confundir alerta de transporte con control de vencimiento de inventario. |
-| Supuesto por comprobar. | El flujo integrado reduce esfuerzo de coordinación. | El informe visual permite consultar sin asistencia. |
+Los mapas de empatía organizan las observaciones de la investigación alrededor de Javier Mendoza y Rosa Huamán: qué necesitan hacer, qué dicen, ven, hacen y escuchan, y qué piensan y sienten. Los apartados Pains y Gains sintetizan sus preocupaciones y los beneficios que buscan.
 
-Las necesidades y los riesgos sintetizados orientan el diseño; no se presentan como citas literales ni como estados emocionales observados.
+**Segmento objetivo: Jefes de almacén y supervisores logísticos de distribuidoras medianas**
+
+<div align="center">
+  <img src="assets/images/chapter-02/empathy-mapping-seg1.jpg" alt="Empathy Mapping - Segmento 1" width="600">
+</div>
+
+**Segmento objetivo: Propietarios y administradores de bodegas y puestos en mercados de abastos**
+
+<div align="center">
+  <img src="assets/images/chapter-02/empathy-mapping-seg2.jpg" alt="Empathy Mapping - Segmento 2" width="600">
+</div>
 
 ## 2.4. Big Picture EventStorming
 
