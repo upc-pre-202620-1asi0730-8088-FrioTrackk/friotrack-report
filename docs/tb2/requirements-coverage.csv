@@ -30,7 +30,7 @@ US18,Configuración de dispositivos IoT,Implementado en el alcance de demostraci
 TS03,Endpoint de gestión de flotas,Implementado en el alcance de demostración,"Creación, consulta, actualización y baja lógica por DELETE de vehículos, conductores y sensores. Conserva los registros y rechaza la baja de recursos reservados."
 US23,Propuesta de valor en Landing,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US24,Corredores logísticos en Landing,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
-US25,Formulario de contacto comercial,Parcial,"Receptor comercial implementado con destinatario fijo y límite de solicitudes. El proveedor figura habilitado; faltan la prueba de entrega comercial y la activación del formulario publicado."
+US25,Formulario de contacto comercial,Parcial,"Formulario publicado conectado al receptor; consentimiento y errores verificados. La prueba autorizada obtuvo aceptación SMTP 202. La confirmación de llegada al buzón del equipo se registra por separado."
 US26,Casos de éxito y testimonios,Parcial,Los videos de AV2 están publicados; los testimonios de la edición final se incorporan al publicar su versión de TB2.
 US27,Preguntas frecuentes (FAQ),Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
 US31,Planes y acceso desde la Landing,Implementado en el alcance de demostración,"Funciones verificadas con cuentas, envíos y lecturas de demostración; revisar las evidencias de Sprint 3 y Sprint 4."
