@@ -3943,6 +3943,18 @@ El guion conserva las preguntas completas, criterios de observación y ficha de 
 
 El [registro editable de sesiones](docs/av2/validation-records.csv) reúne cinco entrevistas: AV2-C01 de Farit Alejandro Santoyo Espejo, AV2-C02 de Carol Solsol, AV2-L01 de Irma Barreto, AV2-L02 de Luis Gustavo Honorio Astudillo y AV2-L03 de Jari Hassan Syeda. Las fichas presentan los perfiles de los participantes, el entorno observado y sus apreciaciones sobre el producto.
 
+[Ver consolidado de entrevistas de validación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQAvWb7wbvnDT6G3XzyBGpzWAVvLErSmaZ0NLVXBTIr6apQ?e=8yT1x7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). Duración del montaje: **31:28,567**. Los intervalos siguientes corresponden al mapa temporal del montaje compartido por el equipo.
+
+| Sesión | Participante | Segmento | Inicio | Fin |
+| --- | --- | --- | --- | --- |
+| AV2-C01 | Farit Alejandro Santoyo Espejo | Coordinador Logístico | 00:00:00.000 | 00:03:40.100 |
+| AV2-C02 | Carol Solsol | Coordinador Logístico | 00:03:40.100 | 00:09:21.700 |
+| AV2-L01 | Irma Barreto | Cliente de Carga | 00:09:21.700 | 00:14:26.733 |
+| AV2-L02 | Luis Gustavo Honorio Astudillo | Cliente de Carga | 00:14:26.733 | 00:22:38.867 |
+| AV2-L03 | Jari Hassan Syeda | Cliente de Carga | 00:22:38.867 | 00:31:28.567 |
+
+Las cinco sesiones conservan sus identificadores y fechas originales. El montaje reúne dos participantes de coordinación y tres de consulta de carga. Las fichas individuales y sus resultados se consultan a continuación; la correspondencia editable está en el [índice del consolidado](docs/tb2/validation-consolidation.csv).
+
 #### Entrevista AV2-C01: Farit Alejandro Santoyo Espejo
 
 | Campo | Detalle |

@@ -66,7 +66,7 @@ La sesión registra comprensión y comentarios durante el recorrido guiado. No r
 
 ## Hallazgos y comprobación posterior
 
-Los minutos corresponden al **archivo original individual**, no al futuro montaje consolidado. El [registro de observaciones](validation-observations.csv) y las [referencias de hallazgos](validation-findings.csv) permiten conservar esa correspondencia.
+Las fichas y la tabla de hallazgos conservan los minutos del **archivo original individual**. El [registro de observaciones](validation-observations.csv) y las [referencias de hallazgos](validation-findings.csv) incluyen también las columnas `Consolidated Start` y `Consolidated End`, calculadas con los desplazamientos del índice del montaje.
 
 | Hallazgo | Evidencia temporal | Heurística y severidad | Mejora implementada | Comprobación posterior |
 | --- | --- | --- | --- | --- |
@@ -98,4 +98,14 @@ El [registro de comprobación](../../assets/evidence/tb2-validation-review/techn
 
 ## Correspondencia con el consolidado
 
-El [registro AV2](../av2/validation-records.csv) contiene cinco enlaces individuales. No consta un enlace del consolidado de validaciones TB2. La edición debe mantener para cada fragmento la sesión, el intervalo original y su posición dentro del montaje. Una sesión complementaria debe tener su propio identificador, fecha, perfil y tareas.
+[Ver consolidado de entrevistas de validación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQAvWb7wbvnDT6G3XzyBGpzWAVvLErSmaZ0NLVXBTIr6apQ?e=8yT1x7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). Duración del montaje: **31:28,567**. Los intervalos siguientes corresponden al mapa temporal del montaje compartido por el equipo.
+
+| Sesión | Participante | Segmento | Inicio | Fin |
+| --- | --- | --- | --- | --- |
+| AV2-C01 | Farit Alejandro Santoyo Espejo | Coordinador Logístico | 00:00:00.000 | 00:03:40.100 |
+| AV2-C02 | Carol Solsol | Coordinador Logístico | 00:03:40.100 | 00:09:21.700 |
+| AV2-L01 | Irma Barreto | Cliente de Carga | 00:09:21.700 | 00:14:26.733 |
+| AV2-L02 | Luis Gustavo Honorio Astudillo | Cliente de Carga | 00:14:26.733 | 00:22:38.867 |
+| AV2-L03 | Jari Hassan Syeda | Cliente de Carga | 00:22:38.867 | 00:31:28.567 |
+
+Las cinco sesiones conservan sus identificadores y fechas originales. El montaje reúne dos participantes de coordinación y tres de consulta de carga. Las fichas y las fuentes individuales figuran en el [registro AV2](../av2/validation-records.csv); la correspondencia editable está en el [índice del consolidado](validation-consolidation.csv).
