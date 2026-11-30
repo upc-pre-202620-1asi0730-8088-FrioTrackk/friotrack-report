@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-30T12:56:08.082Z",
+  "reference": "TB2-20261130-mx39l4vc",
+  "origin": "https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/",
+  "endpoint": "https://friotrack-api-bce6db1b.azurewebsites.net/api/commercial-contacts",
+  "httpStatus": 202,
+  "smtpAccepted": true,
+  "explicitConsent": true,
+  "confirmationVisible": true,
+  "mailboxReceiptConfirmed": null
+}

@@ -3834,7 +3834,7 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | TS07 / TS03 | S4-T10 | Completar contratos y baja lógica de recursos | 4 | Alexander Sebastián Atauje Barreto | Done | Contrato OpenAPI |
 | Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador |
 | Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2-quality/deployment.json) |
-| US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | In Process | SMTP configurado y recuperación registrada; falta verificar la entrega comercial. |
+| US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Review | [Solicitud comercial aceptada por SMTP](assets/evidence/tb2-publication-2026-11-30/contact-verification.json). |
 | Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); captura del tablero sin registrar. |
 | Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
 | Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
@@ -3845,12 +3845,12 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-La API 0.4.1 incorpora controllers REST dentro de IAM, Monitoring, Shipment Management, Commercial Contact y Alert and Reporting. Los contratos de comandos y consultas separan modificaciones y lecturas. Se mantienen EF Core/PostgreSQL, los agregados y las 18 tablas existentes. El generador de documentos y el adaptador SMTP implementan puertos de aplicación.
+La API 0.4.2 mantiene controllers REST dentro de IAM, Monitoring, Shipment Management, Commercial Contact y Alert and Reporting. Los contratos de comandos y consultas separan modificaciones y lecturas. Se mantienen EF Core/PostgreSQL, los agregados y las 18 tablas existentes. El generador de documentos y el adaptador SMTP implementan puertos de aplicación.
 
 | Producto | Funciones incorporadas | Fuente |
 | --- | --- | --- |
-| Web Services 0.4.1 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). |
-| SPA 0.4.1 | Analítica y auditoría, acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). |
+| Web Services 0.4.2 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). |
+| SPA 0.4.2 | Analítica y auditoría, alta y acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). |
 | Landing Page | Mantiene los CTA por perfil, los videos publicados y los enlaces de comunidad. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/). |
 
 La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contracts.md) relacionan los conceptos de clase con las implementaciones y detallan los endpoints. La [matriz de cobertura](docs/tb2/requirements-coverage.csv) distingue implementación, dependencia de configuración y alcance posterior.
@@ -3894,9 +3894,13 @@ La disponibilidad del correo se consulta en `/api/capabilities`. Un proveedor si
 
 La revisión publicada el 28/11/2026 corresponde a API `eb895d8`, SPA `cdd32d9` y landing `648c235`. Se verificaron 20 archivos de la SPA y 15 de la landing. La base y su configuración se conservaron; la API se comprobó sobre IIS con rechazo HTTP 413 de solicitudes que superan el límite configurado.
 
+La publicación del 30/11/2026 integra la API y SPA `0.4.2` y la landing `0.2.4` en Azure. El [recibo de publicación](assets/evidence/tb2-publication-2026-11-30/deployment.json) identifica los commits y hashes de 20 archivos de la SPA y 16 de la landing. Las [17 comprobaciones públicas](assets/evidence/tb2-publication-2026-11-30/public-verification.json) verifican ambos perfiles, analítica, alertas, Scalar y los dos alojamientos de la landing. OpenAPI documenta 39 rutas.
+
+El [alta protegida de cuentas](assets/evidence/tb2-publication-2026-11-30/account-verification.json) está disponible: la consulta autorizada devuelve `200` y una solicitud inválida devuelve `400`. El formulario comercial publicado exige consentimiento y [obtuvo una aceptación SMTP `202`](assets/evidence/tb2-publication-2026-11-30/contact-verification.json). Ese resultado acredita la aceptación por el proveedor, sin afirmar la lectura ni la recepción en la bandeja del destinatario. La base y los ajustes SMTP existentes se conservaron.
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-La API y la SPA 0.4.1 están publicadas y se comprobaron con las cuentas de ambos perfiles. El [recibo de despliegue](assets/evidence/tb2-quality/deployment.json) identifica las revisiones y hashes de los artefactos. La [verificación pública](assets/evidence/tb2-quality/public-verification.json) registra 17 comprobaciones de navegación y permisos y 38 rutas OpenAPI y el estado real de las capacidades.
+La API y la SPA 0.4.1 se publicaron el 28/11/2026 y se comprobaron con las cuentas de ambos perfiles. El [recibo de despliegue](assets/evidence/tb2-quality/deployment.json) identifica las revisiones y hashes de los artefactos. La [verificación pública](assets/evidence/tb2-quality/public-verification.json) registra 17 comprobaciones de navegación y permisos y 38 rutas OpenAPI y el estado real de las capacidades de esa revisión.
 
 ![Analítica del coordinador en Azure](assets/evidence/tb2-quality/public-analytics-coordinator-1440.png)
 
@@ -4244,7 +4248,7 @@ Los enlaces identifican el mismo material de presentación en las plataformas co
 
 ## Conclusiones
 
-El Sprint 4 amplía la operación de FríoTrack con comparación mensual y trimestral de rutas, consulta de acciones e informes, gestión de acceso por empresa y recepción atómica de lotes de demostración. Los casos de prueba verifican que el cliente conserve su alcance asignado y que los cambios de acceso y contraseña revoquen sesiones. La recuperación está implementada y su entrega SMTP fue comprobada en el entorno publicado; la recepción comercial permanece pendiente de una prueba autorizada independiente.
+El Sprint 4 amplía la operación de FríoTrack con comparación mensual y trimestral de rutas, consulta de acciones e informes, gestión de acceso por empresa y recepción atómica de lotes de demostración. Los casos de prueba verifican que el cliente conserve su alcance asignado y que los cambios de acceso y contraseña revoquen sesiones. La recuperación está implementada y su entrega SMTP fue comprobada en el entorno publicado; el formulario comercial publicado obtuvo una aceptación SMTP `202` en la prueba autorizada del 30/11/2026.
 
 La arquitectura conserva ASP.NET Core y EF Core/PostgreSQL en los servicios, Vue y PrimeVue en la SPA, y puertos para las integraciones. Los controllers del incremento aplican recursos tipados y contratos separados de comandos y consultas. Los resultados de pruebas son evidencia técnica y se distinguen de la aceptación de los usuarios y de la retrospectiva del equipo.
 

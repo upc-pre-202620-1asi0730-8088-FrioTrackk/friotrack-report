@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "friotrack-platform",
+    "tag": "v0.4.2",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v0.4.2",
+    "sourceSha": "5627773c9523272349a1555c8591cc163bebc23b"
+  },
+  {
+    "repo": "friotrack-webapp",
+    "tag": "v0.4.2",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v0.4.2",
+    "sourceSha": "591568f088420ac27a895dd701209bf7745879b8"
+  },
+  {
+    "repo": "friotrack-website",
+    "tag": "v0.2.4",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v0.2.4",
+    "sourceSha": "9a0a35534cff26ed01c8f3c14a96d83da78aeb7d"
+  }
+]

@@ -1,0 +1,220 @@
+{
+  "checkedAt": "2026-11-30T12:54:28.492Z",
+  "api": {
+    "sourceSha": "5627773c9523272349a1555c8591cc163bebc23b",
+    "artifactSha256": "2e9b9964a994f84a2a21e62c2986c5871104ad3ec985807dc9c097ca85bed892",
+    "previousArtifactSha256": "83365b1b598fb1cec8f86a508d23ed14678050fb74b058f1ffb27c9ba3832c78",
+    "kuduDeploymentId": "62ac2af255a94de48687669e0698f96c",
+    "kuduStatus": 4,
+    "health": {
+      "status": "ok",
+      "service": "FrioTrack",
+      "version": "0.4.2",
+      "persistence": "postgresql",
+      "telemetry": "demonstration"
+    },
+    "scalar": {
+      "url": "https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1",
+      "status": 200
+    },
+    "openApi": {
+      "status": 200,
+      "paths": 39,
+      "version": "0.4.2"
+    }
+  },
+  "databaseChanges": false,
+  "applicationSettingsChanged": false,
+  "frontend": {
+    "sourceSha": "591568f088420ac27a895dd701209bf7745879b8",
+    "url": "https://friotracktb1bce6db1b.z22.web.core.windows.net/",
+    "verifiedFiles": [
+      {
+        "path": "assets/index-C92bTyAp.js",
+        "status": 200,
+        "sha256": "d7b0db40e267f32b32e8a7b00063d19fbdadf5304b7c1d98eed36a19edcfdc63"
+      },
+      {
+        "path": "assets/index-MOOt0NWD.css",
+        "status": 200,
+        "sha256": "574c1590b6088b038afaad88a2c26ae37864fe3fdad75b036c01d9f4df58228f"
+      },
+      {
+        "path": "assets/inter-latin-400-normal-C38fXH4l.woff2",
+        "status": 200,
+        "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+      },
+      {
+        "path": "assets/inter-latin-400-normal-CyCys3Eg.woff",
+        "status": 200,
+        "sha256": "e20fa0b4fd2dd26e4d14b3ac3cc922509c3a63fa5e910e90c614544aa042dd45"
+      },
+      {
+        "path": "assets/inter-latin-500-normal-BL9OpVg8.woff",
+        "status": 200,
+        "sha256": "9b42c108da48b5ed55a3072e815ffee2d271562e6c0dd6998910e8f9c09e0a3d"
+      },
+      {
+        "path": "assets/inter-latin-500-normal-Cerq10X2.woff2",
+        "status": 200,
+        "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f"
+      },
+      {
+        "path": "assets/inter-latin-600-normal-CiBQ2DWP.woff",
+        "status": 200,
+        "sha256": "6a9cb3a509b4eeaf12b7dda6c4aacac3e85d07f4201bf4dd716e332e692b87bd"
+      },
+      {
+        "path": "assets/inter-latin-600-normal-LgqL8muc.woff2",
+        "status": 200,
+        "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a"
+      },
+      {
+        "path": "assets/inter-latin-700-normal-BLAVimhd.woff",
+        "status": 200,
+        "sha256": "7c5ed5655730de337704d3fc94628515cd7e3d8d32368871709bf56ac0397e7a"
+      },
+      {
+        "path": "assets/inter-latin-700-normal-Yt3aPRUw.woff2",
+        "status": 200,
+        "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+      },
+      {
+        "path": "assets/leaflet-src-Byf149Wh.js",
+        "status": 200,
+        "sha256": "b5f6edcb2ae713969e26bdc6412df54067e80f52f4e50be26c51ce331ac54534"
+      },
+      {
+        "path": "assets/primeicons-C6QP2o4f.woff2",
+        "status": 200,
+        "sha256": "9eea6e0bcb974ec568fdcb1eec182d3b5383a3a23899a690140b2c0167886882"
+      },
+      {
+        "path": "assets/primeicons-DMOk5skT.eot",
+        "status": 200,
+        "sha256": "987f23eadfa70c603276a71c3c975c8d0534d9c719d8a6e3d965005e7b93747b"
+      },
+      {
+        "path": "assets/primeicons-Dr5RGzOO.svg",
+        "status": 200,
+        "sha256": "36c54cecfca947a6913c96df884300ce14108c4d8cb1cb241969321342f890c9"
+      },
+      {
+        "path": "assets/primeicons-MpK4pl85.ttf",
+        "status": 200,
+        "sha256": "dc895fee9f3ce1b0eaf16b4b9fab20077fc2981e6c0b332e4c97c176832fc05b"
+      },
+      {
+        "path": "assets/primeicons-WjwUDZjB.woff",
+        "status": 200,
+        "sha256": "f5d1d2195e05b8085953aa7d50b2e77070cd1120e0100a8600771aa5ba11a01e"
+      },
+      {
+        "path": "assets/primevue-CAfbZ3CC.js",
+        "status": 200,
+        "sha256": "74bd7b8824ac70161ab2e247824df983c8a83fedbd6da2d682e458d5961047c2"
+      },
+      {
+        "path": "assets/vue-DVdmsAaB.js",
+        "status": 200,
+        "sha256": "117adc60ad217ce85d2bf054448d39f141e2f0dc4f01892b4f864f37c4a0c5ad"
+      },
+      {
+        "path": "logo.svg",
+        "status": 200,
+        "sha256": "717fd00945521eb5394e102394f37fdc795f9a283f8b8ed5814b5dbd67e0f49a"
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "sha256": "4bf87ca17325157232e698bd556e1f6b62005d375583c650984499f1ceb540d8"
+      }
+    ]
+  },
+  "landing": {
+    "sourceSha": "9a0a35534cff26ed01c8f3c14a96d83da78aeb7d",
+    "url": "https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/",
+    "verifiedFiles": [
+      {
+        "path": "assets/css/styles.css",
+        "status": 200,
+        "sha256": "17e4da1b3a5c14000b4aed253a7cb1aa94e0b37b4777b295ccec353b20178bd2"
+      },
+      {
+        "path": "assets/images/logo.svg",
+        "status": 200,
+        "sha256": "1b9d36305d65732abb80bae0992068bfb7293d4c0372e86dc765dba2ab323c53"
+      },
+      {
+        "path": "assets/images/og-friotrack.png",
+        "status": 200,
+        "sha256": "dc9c88e5e20b9f18d08b2713cc976128959b7f0b415beca7430ab9eb62038e0a"
+      },
+      {
+        "path": "assets/images/team/README.txt",
+        "status": 200,
+        "sha256": "2b006a50ded342707b98c41c3330db826d95c451ce6a73f47b7425a203c12e9c"
+      },
+      {
+        "path": "assets/images/team/u20241f246.png",
+        "status": 200,
+        "sha256": "643db59620fdc1edd50f96b5c6298e3ed3781aea19024b04cbf652e75359d9c7"
+      },
+      {
+        "path": "assets/js/app.js",
+        "status": 200,
+        "sha256": "68203cba2aeececbe44c547cf37f29e58f63e378479125d60672f71fd8119c78"
+      },
+      {
+        "path": "assets/js/config.js",
+        "status": 200,
+        "sha256": "3c2fca3e3969ec52a865e21504bddecb1a0f16f31de9cb39f233c6fed151b6e3"
+      },
+      {
+        "path": "assets/js/hero-sim.js",
+        "status": 200,
+        "sha256": "f918c545a856fb3c8a62e595f24e007a9a39660cd41f5abccac305aa6b8f05ed"
+      },
+      {
+        "path": "assets/js/i18n.js",
+        "status": 200,
+        "sha256": "441cc4be722cfd5c86e126bc64b3997f221037daa28d8e3647943016f8338041"
+      },
+      {
+        "path": "assets/js/public-endpoints.js",
+        "status": 200,
+        "sha256": "d134997d6d420f3168c80fc7c2c50649703f6193c1f8e556e92002f5f75b5742"
+      },
+      {
+        "path": "assets/js/ui.js",
+        "status": 200,
+        "sha256": "372c2ce561f0a07c8dc045ab4278adfbe5dc36681cf8d8ea5b770f4e691805a8"
+      },
+      {
+        "path": "assets/js/videos.js",
+        "status": 200,
+        "sha256": "e6877df44f6a41eadac2d7586a6cc7c553c22ccef5d982341901baa49be43ad4"
+      },
+      {
+        "path": "i18n/en.js",
+        "status": 200,
+        "sha256": "80b62f8c55322ca86957d6897e587e779d6560d807da56002d9a11c187d09d63"
+      },
+      {
+        "path": "i18n/es.js",
+        "status": 200,
+        "sha256": "ca8fbae892a263236b97512500d986828641f022a6362aab5d2674328e234986"
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "sha256": "6889a8d16fc2f451173e8cd75d86b689b98c29fd9ae7b4053cc39ded0f1a4577"
+      },
+      {
+        "path": "Terms-and-Condition.html",
+        "status": 200,
+        "sha256": "5a3a211d0aa7dc8e163d9c310b8a8328343091823001c50e41a8f3890bbed9ee"
+      }
+    ]
+  }
+}

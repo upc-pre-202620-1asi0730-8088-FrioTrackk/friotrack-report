@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-11-30T12:49:39.805Z",
+  "scope": "Isolated local landing with intercepted SMTP responses; no external email sent",
+  "checks": [
+    {
+      "language": "es",
+      "status": 503,
+      "rejectedInvalidAcceptance": true,
+      "draftPreserved": true
+    },
+    {
+      "language": "es",
+      "status": 200,
+      "rejectedInvalidAcceptance": true,
+      "draftPreserved": true
+    },
+    {
+      "language": "es",
+      "status": 202,
+      "rejectedInvalidAcceptance": true,
+      "draftPreserved": true
+    },
+    {
+      "language": "es",
+      "accepted202": true,
+      "anonymousRequests": true,
+      "localizedRequests": true,
+      "consentRequired": true,
+      "keyboardFocus": true
+    },
+    {
+      "language": "en",
+      "status": 503,
+      "rejectedInvalidAcceptance": true,
+      "draftPreserved": true
+    },
+    {
+      "language": "en",
+      "status": 200,
+      "rejectedInvalidAcceptance": true,
+      "draftPreserved": true
+    },
+    {
+      "language": "en",
+      "status": 202,
+      "rejectedInvalidAcceptance": true,
+      "draftPreserved": true
+    },
+    {
+      "language": "en",
+      "accepted202": true,
+      "anonymousRequests": true,
+      "localizedRequests": true,
+      "consentRequired": true,
+      "keyboardFocus": true
+    }
+  ],
+  "status": "passed"
+}

@@ -11,7 +11,7 @@ US21,S4-T09,Integrar recuperación de acceso,Mostrar disponibilidad real del cor
 TS07 / TS03,S4-T10,Completar contratos y baja lógica de recursos,"Mantener Scalar, recursos, respuestas y seguridad de endpoints públicos.",4,Alexander Sebastián Atauje Barreto,Done,Contrato OpenAPI
 Calidad,S4-T11,Verificar reglas y recorrido integrado,"Ejecutar pruebas de dominio, integración, gateway y navegador.",8,Alexander Sebastián Atauje Barreto,Done,"25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador"
 Despliegue,S4-T12,Publicar el incremento,"Conservar datos, comprobar los artefactos y probar ambos perfiles.",8,Alexander Sebastián Atauje Barreto,Done,Publicación y verificación pública del 27/11/2026
-US21 / US25,S4-T13,Conectar proveedor de correo,Configurar remitente y credenciales privadas; comprobar una entrega autorizada.,4,Equipo BlackStartup,In Process,SMTP configurado y recuperación registrada; falta verificar la entrega comercial
+US21 / US25,S4-T13,Conectar proveedor de correo,Configurar remitente y credenciales privadas; comprobar una entrega autorizada.,4,Equipo BlackStartup,To Review,assets/evidence/tb2-publication-2026-11-30/contact-verification.json: aceptación SMTP 202
 Gestión,S4-T14,Actualizar tablero del sprint,Relacionar las tarjetas terminadas con evidencias e incorporar una captura real.,4,Equipo BlackStartup,To Do,assets/evidence/tb2/trello-sprint4.json; captura del tablero pendiente
 Validación,S4-T15,Registrar validación del incremento,Completar participantes y tareas autónomas de ambos segmentos con el perfil correcto.,8,Equipo BlackStartup,To Do,Sesiones y fichas reales
 Comunicación,S4-T16,Publicar About-the-Product final,Integrar demostración y una opinión real de cada segmento.,6,Equipo BlackStartup,To Do,Stream y YouTube

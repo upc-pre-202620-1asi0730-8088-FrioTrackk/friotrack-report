@@ -1,0 +1,117 @@
+{
+  "checkedAt": "2026-11-30T12:56:20.171Z",
+  "scope": "Public Azure release candidate; fresh isolated browser contexts; demonstration accounts",
+  "checks": [
+    {
+      "role": "coordinator",
+      "viewport": 390,
+      "route": "/analytics",
+      "rendered": true
+    },
+    {
+      "role": "coordinator",
+      "viewport": 1440,
+      "route": "/analytics",
+      "rendered": true
+    },
+    {
+      "role": "coordinator",
+      "quarter": "2026-Q4",
+      "quarterlyAnalyticsRendered": true
+    },
+    {
+      "role": "coordinator",
+      "language": "es",
+      "alertGuidanceMatchesRole": true
+    },
+    {
+      "role": "coordinator",
+      "language": "en",
+      "alertGuidanceMatchesRole": true
+    },
+    {
+      "role": "coordinator",
+      "accountAdministrationAllowed": true
+    },
+    {
+      "role": "cargo-client",
+      "viewport": 390,
+      "route": "/analytics",
+      "rendered": true
+    },
+    {
+      "role": "cargo-client",
+      "viewport": 1440,
+      "route": "/analytics",
+      "rendered": true
+    },
+    {
+      "role": "cargo-client",
+      "quarter": "2026-Q4",
+      "quarterlyAnalyticsRendered": true
+    },
+    {
+      "role": "cargo-client",
+      "language": "es",
+      "alertGuidanceMatchesRole": true
+    },
+    {
+      "role": "cargo-client",
+      "language": "en",
+      "alertGuidanceMatchesRole": true
+    },
+    {
+      "role": "cargo-client",
+      "accountAdministrationAllowed": false
+    },
+    {
+      "oversizedRequestStatus": 413,
+      "boundedResponse": true
+    },
+    {
+      "landing": "https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/",
+      "language": "es",
+      "status": 200,
+      "socialTargetAccessible": true,
+      "consentPresent": true
+    },
+    {
+      "landing": "https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/",
+      "language": "en",
+      "status": 200,
+      "socialTargetAccessible": true,
+      "consentPresent": true
+    },
+    {
+      "landing": "https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/",
+      "language": "es",
+      "status": 200,
+      "socialTargetAccessible": true,
+      "consentPresent": true
+    },
+    {
+      "landing": "https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/",
+      "language": "en",
+      "status": 200,
+      "socialTargetAccessible": true,
+      "consentPresent": true
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "service": "FrioTrack",
+    "version": "0.4.2",
+    "persistence": "postgresql",
+    "telemetry": "demonstration"
+  },
+  "openApiPaths": 39,
+  "capabilities": {
+    "passwordRecovery": true,
+    "commercialContact": true,
+    "monthlyPdf": true,
+    "analytics": true,
+    "quarterlyAnalytics": true
+  },
+  "scalarStatus": 200,
+  "status": "passed"
+}
