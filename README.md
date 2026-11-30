@@ -3951,7 +3951,7 @@ El [registro editable de sesiones](docs/av2/validation-records.csv) reúne cinco
 | **Edad** | 28 años. |
 | **Distrito** | San Luis. |
 | **Fecha de entrevista** | 14/11/2026 |
-| **Enlace al video (Microsoft Stream)** | [Entrevista de validación — Farit Santoyo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQArjur2ZtRBSqwIc2ym8oKWAQTSrafIeKnth4eaBjo1C54?e=JRcADt). |
+| **Enlace al video (Microsoft Stream)** | [Entrevista de validación — Farit Santoyo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQArjur2ZtRBSqwIc2ym8oKWAW9frVlVWEE4bP-plcaCjLI?e=LaJWeQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). |
 | **Timing de inicio a fin** | 00:00–03:40 |
 | **User flows evaluados** | • Comprensión de la Landing Page<br>• Identificación y consulta de envíos<br>• Interpretación de temperatura, rango y actualización<br>• Revisión guiada de alertas e historial con perfil Cliente de Carga. |
 | **Evidencia fotográfica** | <img src="assets/images/chapter-05/av2/validation-farit-santoyo.png" width="600" alt="Entrevista de validación de Farit Santoyo durante la consulta guiada de alertas, con la cuenta cliente visible"> |
@@ -3991,7 +3991,7 @@ En la interpretación de las lecturas, considera necesario comparar temperatura,
 | Actividad | Administración y control de despachos en una distribuidora de productos refrigerados; organiza la información con hojas de cálculo (Excel) y reportes por WhatsApp. |
 | Entrevistador(a) | Nayely Macarena Vera Solsol. |
 | Fecha de la grabación | 14/11/2026 |
-| Video en Microsoft Stream | [Entrevista de validación - Carol Solsol](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDD2Tcr5P_BR4fMcv4JirE1ATVguTS1iobPYY6Y60oNqmc?e=UDmzTX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). |
+| Video en Microsoft Stream | [Entrevista de validación - Carol Solsol](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDD2Tcr5P_BR4fMcv4JirE1ATVguTS1iobPYY6Y60oNqmc?e=clv8uq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). |
 | Inicio y duración | Inicio: **00:00:00**. Duración: **00:05:41**. |
 | Entorno observado | Landing en GitHub Pages y aplicación pública en Azure, con el perfil de Coordinador Logístico. |
 | Cuenta mostrada | Coordinador Logístico, perfil de demostración Alex Rivera. |
@@ -4013,7 +4013,7 @@ En la interpretación de las lecturas, considera necesario comparar temperatura,
 | **Edad** | 40 años. |
 | **Distrito** | San Juan de Lurigancho. |
 | **Fecha de entrevista** | 14/11/2026 |
-| **Enlace al video (Microsoft Stream)** | [Entrevista de validación — Irma Barreto](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA73WP5IEN6QqfScDCafccJAbpmZV_QahXVmB4AaHYA7vQ?e=1eaXmu). |
+| **Enlace al video (Microsoft Stream)** | [Entrevista de validación — Irma Barreto](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA73WP5IEN6QqfScDCafccJAdG6mCghLE82iKlJHAI26fc?e=GgNSxo&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). |
 | **Timing de inicio a fin** | 00:00–05:05 |
 | **User flows evaluados** | • Comprensión de la Landing Page<br>• Consulta de pedidos y estados<br>• Interpretación de lecturas, alertas y notificaciones<br>• Revisión guiada del historial y reportes con perfil Cliente de Carga. |
 | **Evidencia fotográfica** | <img src="assets/images/chapter-05/av2/validation-irma-barreto.png" width="600" alt="Entrevista de validación de Irma Barreto durante la revisión de alertas con el perfil Cliente de Carga"> |
@@ -4048,7 +4048,7 @@ Considera que el reporte JSON es técnico y prefiere un resumen fácil de leer y
 | :--- | :--- |
 | **Nombres y Apellidos** | Luis Gustavo Honorio Astudillo |
 | **Fecha de entrevista** | 15/11/2026 |
-| **Enlace al video (Microsoft Stream)** | [Entrevista de validación — Gustavo Honorio](<https://upcedupe-my.sharepoint.com/:v:/g/personal/u202219829_upc_edu_pe/IQBdT5NO3as3Roz6-6ye7p1PAQ23iTPmPhDRtE4fXgXn6nU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Bs0cvt>). |
+| **Enlace al video (Microsoft Stream)** | [Entrevista de validación — Gustavo Honorio](<https://upcedupe-my.sharepoint.com/:v:/g/personal/u202219829_upc_edu_pe/IQBdT5NO3as3Roz6-6ye7p1PAQ23iTPmPhDRtE4fXgXn6nU?e=a8co6M&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>). |
 | **Timing de inicio a fin** | 00:00–08:12 |
 | **User flows evaluados** | • Comprensión de la propuesta en la Landing Page<br>• Reacción verbal sobre seguimiento de envíos y alertas<br>• Sin tareas ejecutadas en la aplicación. |
 | **Evidencia fotográfica** | <img src="assets/images/chapter-05/av2/validation-av2-l02.png" width="600" alt="Captura de la sesión remota de la entrevista AV2-L02"> |
@@ -4077,7 +4077,7 @@ El participante asoció las alertas con los vencimientos del inventario. Convien
 | **Edad** | 25 años |
 | **Distrito** | Santiago de Surco, Lima |
 | **Fecha de entrevista** | 14/11/2026 |
-| **Enlace al video (Microsoft Stream)** | [Ver entrevista de validación — Jari Hassan Syeda](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQBZd7aTK79XTJxMa803EK5iAU_CfNuobggGJf2VWbPrFWo?e=hI8opR) |
+| **Enlace al video (Microsoft Stream)** | [Ver entrevista de validación — Jari Hassan Syeda](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQBZd7aTK79XTJxMa803EK5iAWgeBGCVQDH7KAle3Ht9o84?e=6Nsxa7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | **Timing de inicio a fin** | 00:00–08:50 |
 | **User flows evaluados** | • Presentación de la Landing Page<br>• Recorrido mostrado con perfil Coordinador Logístico<br>• Consulta del resumen y detalle de envíos<br>• Visualización de temperatura, humedad, ruta e historial de acciones<br>• Revisión de alertas, flota, sensores e historial de envíos. |
 | **Evidencia fotográfica** | <img src="assets/images/chapter-05/EntrevistaValidacion_JariHassanSyeda.png" width="600" alt="Jari Hassan Syeda durante la entrevista"> |
