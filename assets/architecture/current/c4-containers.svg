@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1330" viewBox="0 0 1800 1330">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dfdfdf" stroke-width=".7"/></pattern><filter id="paper-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="1" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity=".12"/></filter>
+<marker id="arrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10Z" fill="#444"/></marker><marker id="open" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10" fill="none" stroke="#333"/></marker><marker id="diamond" viewBox="0 0 12 10" refX="1" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0 5 L6 0 L12 5 L6 10Z" fill="#222"/></marker><marker id="triangle" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10Z" fill="white" stroke="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="48.78" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#222">4.6.3 · FríoTrack · C4 nivel 2 · Contenedores</text>
+<text x="35" y="84.775" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#555">Gestión de transporte refrigerado · Arquitectura de la solución</text>
+<rect x="35" y="475" width="1720" height="610" rx="2" fill="none" stroke="#333" stroke-width="1.2"/>
+<rect x="35" y="446" width="190.984375" height="29" rx="1" fill="white" stroke="#333" stroke-width="1.2"/>
+<text x="43" y="467.045" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">FríoTrack · Sistema</text>
+<rect x="110.0" y="140" width="360" height="250" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M110.0 204 L470.0 204" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="246.0" cy="161.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="246.0" y="166.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="268.0" y="169.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">Visitante</text>
+<text x="290.0" y="194.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="123.0" y="228.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">[Persona]</text>
+<text x="123.0" y="250.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Lee la landing y abre el acceso.</text>
+<rect x="790.0" y="140" width="360" height="250" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M790.0 204 L1150.0 204" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="876.5" cy="161.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="876.5" y="166.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="898.5" y="169.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">Usuario autenticado</text>
+<text x="970.0" y="194.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="803.0" y="228.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">[Persona · Coordinador o Cliente de</text>
+<text x="803.0" y="250.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Carga]</text>
+<text x="803.0" y="272.28" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Utiliza las operaciones permitidas por su</text>
+<text x="803.0" y="294.41999999999996" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">cuenta.</text>
+<rect x="110" y="560" width="360" height="210" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M110 624 L470 624" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="213.0078125" cy="581.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="213.0078125" y="586.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="235.0078125" y="589.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">Web Application</text>
+<text x="290.0" y="614.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="123" y="648.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">[Contenedor · Servidor estático]</text>
+<text x="123" y="670.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Entrega landing, index.html y bundle</text>
+<text x="123" y="692.28" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">JS/CSS.</text>
+<text x="123" y="714.42" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">El navegador ejecuta la SPA.</text>
+<rect x="690" y="560" width="360" height="210" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M690 624 L1050 624" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="760.5078125" cy="581.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="760.5078125" y="586.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="782.5078125" y="589.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">Single Page Application</text>
+<text x="870.0" y="614.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="703" y="659.07" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">[Contenedor · Vue 3 / PrimeVue / Leaflet]</text>
+<text x="703" y="692.28" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Se ejecuta en el navegador.</text>
+<text x="703" y="714.42" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Vistas reactivas, rutas y consultas</text>
+<text x="703" y="736.56" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">autorizadas.</text>
+<rect x="1280" y="560" width="360" height="210" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1280 624 L1640 624" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1409.0078125" cy="581.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1409.0078125" y="586.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1431.0078125" y="589.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">REST API</text>
+<text x="1460.0" y="614.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1293" y="648.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">[Contenedor · ASP.NET Core 10 / C#]</text>
+<text x="1293" y="670.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">REST, Scalar, informes PDF y correo</text>
+<text x="1293" y="692.28" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">SMTP.</text>
+<text x="1293" y="714.42" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">EF Core / Npgsql; pagos simulados por</text>
+<text x="1293" y="736.56" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">empresa.</text>
+<rect x="1280" y="900" width="360" height="175" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1280 964 L1640 964" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1348.0" cy="921.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1348.0" y="926.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1370.0" y="929.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">Base de datos operativa</text>
+<text x="1460.0" y="954.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1293" y="987.0" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#222">[Contenedor · PostgreSQL 17]</text>
+<text x="1293" y="1007.91" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#222">19 tablas: operación, identidad y órdenes.</text>
+<text x="1293" y="1028.82" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#222">Acceso exclusivo desde los servicios de la</text>
+<text x="1293" y="1049.73" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#222">API.</text>
+<rect x="110" y="1140" width="360" height="135" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M110 1182 L470 1182" fill="none" stroke="#555" stroke-width="1"/>
+<text x="290.0" y="1169.7" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#222">OpenStreetMap</text>
+<text x="123" y="1206.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">[Sistema externo]</text>
+<text x="123" y="1228.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Teselas para el navegador.</text>
+<polyline points="290.0,390 290.0,560" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="237.0" y="447" width="106.0" height="37.980000000000004" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="290.0" y="463.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">Consulta landing</text>
+<text x="290.0" y="478.99" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">· HTTPS</text>
+<polyline points="970.0,390 970,460 540,460 540,530 290,530 290.0,560" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="625.0" y="432" width="150.0" height="21.990000000000002" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="700.0" y="448.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">Solicita página · HTTPS</text>
+<polyline points="1078.0,390 970,520 870,520 870.0,560" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="996.5" y="487" width="107.0" height="37.980000000000004" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1050.0" y="503.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">Interactúa con la</text>
+<text x="1050.0" y="518.99" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">aplicación</text>
+<polyline points="470,665.0 690,665.0" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="509.5" y="632" width="141.0" height="21.990000000000002" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="580.0" y="648.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">Entrega SPA · HTTPS</text>
+<polyline points="1050,665.0 1280,665.0" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1091.5" y="632" width="147.0" height="21.990000000000002" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1165.0" y="648.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">REST · HTTPS / JSON</text>
+<polyline points="1460.0,770 1460.0,900" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1473.0" y="827" width="74.0" height="21.990000000000002" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1510.0" y="843.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">SQL / TCP</text>
+<polyline points="870.0,770 870,1210 470,1207.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="677.5" y="1127" width="145.0" height="21.990000000000002" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="750.0" y="1143.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">Carga teselas · HTTPS</text>
+<text x="35" y="1310.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#555">Contenedor = aplicación o almacén · La flecha indica uso, entrega o acceso a datos</text>
+</svg>

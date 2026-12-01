@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1780" viewBox="0 0 1900 1780">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dfdfdf" stroke-width=".7"/></pattern><filter id="paper-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="1" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity=".12"/></filter>
+<marker id="arrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10Z" fill="#444"/></marker><marker id="open" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10" fill="none" stroke="#333"/></marker><marker id="diamond" viewBox="0 0 12 10" refX="1" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0 5 L6 0 L12 5 L6 10Z" fill="#222"/></marker><marker id="triangle" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10Z" fill="white" stroke="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="48.78" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#222">4.8.1 · FríoTrack · Modelo relacional</text>
+<text x="35" y="84.775" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#555">19 tablas · 33 claves foráneas · PostgreSQL 17 / EF Core</text>
+<rect x="26" y="140" width="1848" height="1575" rx="2" fill="none" stroke="#333" stroke-width="1.2"/>
+<rect x="26" y="111" width="272.0" height="29" rx="1" fill="white" stroke="#333" stroke-width="1.2"/>
+<text x="34" y="132.04500000000002" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Database · Modelo relacional</text>
+<rect x="45" y="140" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 204 L605 204" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="294.5" cy="161.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="294.5" y="166.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="316.5" y="169.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">alerts</text>
+<text x="325.0" y="194.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="228.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">11 columnas</text>
+<text x="58" y="250.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: sensor_readings, shipments</text>
+<rect x="655" y="140" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M655 204 L1215 204" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="865.0" cy="161.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="865.0" y="166.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="887.0" y="169.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">auth_sessions</text>
+<text x="935.0" y="194.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="668" y="228.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">3 columnas</text>
+<text x="668" y="250.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: users</text>
+<rect x="1265" y="140" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1265 204 L1825 204" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1459.5" cy="161.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1459.5" y="166.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1481.5" y="169.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">corrective_actions</text>
+<text x="1545.0" y="194.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1278" y="228.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">6 columnas</text>
+<text x="1278" y="250.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: alerts, users</text>
+<rect x="45" y="360" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 424 L605 424" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="289.0" cy="381.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="289.0" y="386.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="311.0" y="389.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">drivers</text>
+<text x="325.0" y="414.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="448.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">5 columnas</text>
+<text x="58" y="470.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: organizations</text>
+<rect x="655" y="360" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M655 424 L1215 424" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="858.5" cy="381.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="858.5" y="386.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="880.5" y="389.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">fleet_allocations</text>
+<text x="935.0" y="414.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="668" y="448.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">8 columnas</text>
+<text x="668" y="470.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: drivers, shipments, vehicles</text>
+<rect x="1265" y="360" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1265 424 L1825 424" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1499.5" cy="381.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1499.5" y="386.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1521.5" y="389.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">incidents</text>
+<text x="1545.0" y="414.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1278" y="448.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">5 columnas</text>
+<text x="1278" y="470.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: shipments, users</text>
+<rect x="45" y="580" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 644 L605 644" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="267.0" cy="601.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="267.0" y="606.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="289.0" y="609.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">notifications</text>
+<text x="325.0" y="634.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="668.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">6 columnas</text>
+<text x="58" y="690.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: shipments, users</text>
+<rect x="655" y="580" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M655 644 L1215 644" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="870.0" cy="601.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="870.0" y="606.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="892.0" y="609.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">organizations</text>
+<text x="935.0" y="634.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="668" y="668.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">2 columnas</text>
+<text x="668" y="690.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">Sin dependencias de clave foránea</text>
+<rect x="1265" y="580" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1265 644 L1825 644" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1434.5" cy="601.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1434.5" y="606.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1456.5" y="609.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">password_reset_tokens</text>
+<text x="1545.0" y="634.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1278" y="668.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">5 columnas</text>
+<text x="1278" y="690.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: users</text>
+<rect x="45" y="800" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 864 L605 864" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="249.0" cy="821.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="249.0" y="826.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="271.0" y="829.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">position_reports</text>
+<text x="325.0" y="854.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="888.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">6 columnas</text>
+<text x="58" y="910.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: sensor_readings, shipment_monitorings</text>
+<rect x="655" y="800" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M655 864 L1215 864" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="855.5" cy="821.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="855.5" y="826.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="877.5" y="829.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">sensor_readings</text>
+<text x="935.0" y="854.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="668" y="888.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">7 columnas</text>
+<text x="668" y="910.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: shipment_monitorings</text>
+<rect x="1265" y="800" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1265 864 L1825 864" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1503.5" cy="821.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1503.5" y="826.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1525.5" y="829.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">sensors</text>
+<text x="1545.0" y="854.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1278" y="888.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">5 columnas</text>
+<text x="1278" y="910.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: organizations, vehicles</text>
+<rect x="45" y="1020" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 1084 L605 1084" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="244.5" cy="1041.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="244.5" y="1046.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="266.5" y="1049.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">shipment_history</text>
+<text x="325.0" y="1074.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="1108.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">6 columnas</text>
+<text x="58" y="1130.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: shipments, users</text>
+<rect x="655" y="1020" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M655 1084 L1215 1084" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="833.0" cy="1041.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="833.0" y="1046.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="855.0" y="1049.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">shipment_monitorings</text>
+<text x="935.0" y="1074.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="668" y="1108.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">12 columnas</text>
+<text x="668" y="1130.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: shipments</text>
+<rect x="1265" y="1020" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1265 1084 L1825 1084" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1493.5" cy="1041.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1493.5" y="1046.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1515.5" y="1049.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">shipments</text>
+<text x="1545.0" y="1074.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1278" y="1108.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">19 columnas</text>
+<text x="1278" y="1130.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: drivers, organizations, users, vehicles</text>
+<rect x="45" y="1240" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 1304 L605 1304" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="233.0" cy="1261.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="233.0" y="1266.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="255.0" y="1269.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">subscription_orders</text>
+<text x="325.0" y="1294.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="1328.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">13 columnas</text>
+<text x="58" y="1350.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: organizations, users</text>
+<rect x="655" y="1240" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M655 1304 L1215 1304" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="860.5" cy="1261.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="860.5" y="1266.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="882.5" y="1269.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">thermal_reports</text>
+<text x="935.0" y="1294.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="668" y="1328.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">5 columnas</text>
+<text x="668" y="1350.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: shipments, users</text>
+<rect x="1265" y="1240" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M1265 1304 L1825 1304" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="1514.0" cy="1261.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="1514.0" y="1266.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="1536.0" y="1269.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">users</text>
+<text x="1545.0" y="1294.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="1278" y="1328.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">10 columnas</text>
+<text x="1278" y="1350.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: organizations</text>
+<rect x="45" y="1460" width="560" height="180" rx="2" fill="#f1f1f1" stroke="#555" stroke-width="0.9"/>
+<path d="M45 1524 L605 1524" fill="none" stroke="#555" stroke-width="1"/>
+<ellipse cx="282.5" cy="1481.0" rx="12.0" ry="12.0" fill="#b8dabf" stroke="#555"/>
+<text x="282.5" y="1486.005" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#222">C</text>
+<text x="304.5" y="1489.815" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#222">vehicles</text>
+<text x="325.0" y="1514.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#222">«»</text>
+<text x="58" y="1548.0" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">5 columnas</text>
+<text x="58" y="1570.14" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#222">FK: organizations</text>
+<text x="35" y="1760.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#555">El catálogo de columnas y relaciones conserva tipos, nulabilidad y claves foráneas.</text>
+</svg>

@@ -88,3 +88,7 @@ classDiagram
 | GET | `/api/capabilities` | Disponibilidad de funciones; no contiene secretos de configuración. |
 
 La especificación completa se consulta en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). El equipo registró la configuración del proveedor y el restablecimiento por correo; la prueba de entrega comercial se documenta por separado. La bitácora contiene eventos de los envíos autorizados. El intervalo explícito se expresa con `from` y `to`, por ejemplo desde `2026-10-01T00:00:00Z` hasta `2027-01-01T00:00:00Z`, y se usa cuando están presentes ambos parámetros. El trimestre agrega todas las lecturas registradas y evita promediar promedios mensuales redondeados. El reporte PDF ejecutivo corresponde al mes elegido. Las métricas conservan la procedencia de demostración.
+
+## Cierre del modelo
+
+La migración SubscriptionOrders incorpora la tabla `subscription_orders`, con referencias a la empresa y la cuenta creadora. El esquema actual conserva 19 tablas y 33 claves foráneas. Los importes de las órdenes proceden del catálogo del servidor; los resultados de pago son simulados y los comprobantes PDF lo identifican. Las [vistas vigentes](../../assets/architecture/current/README.md) describen la arquitectura y sus adaptadores.

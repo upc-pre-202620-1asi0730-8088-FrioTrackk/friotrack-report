@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "friotrack-report",
+    "view": "branches",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/branches",
+    "file": "friotrack-report-branches.png",
+    "checkedAt": "2026-12-01T19:54:08.224Z"
+  },
+  {
+    "repo": "friotrack-report",
+    "view": "commits",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/main/",
+    "file": "friotrack-report-commits.png",
+    "checkedAt": "2026-12-01T19:54:11.639Z"
+  },
+  {
+    "repo": "friotrack-platform",
+    "view": "branches",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/branches",
+    "file": "friotrack-platform-branches.png",
+    "checkedAt": "2026-12-01T19:54:13.485Z"
+  },
+  {
+    "repo": "friotrack-platform",
+    "view": "commits",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commits/main/",
+    "file": "friotrack-platform-commits.png",
+    "checkedAt": "2026-12-01T19:54:17.100Z"
+  },
+  {
+    "repo": "friotrack-webapp",
+    "view": "branches",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/branches",
+    "file": "friotrack-webapp-branches.png",
+    "checkedAt": "2026-12-01T19:54:18.929Z"
+  },
+  {
+    "repo": "friotrack-webapp",
+    "view": "commits",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commits/main/",
+    "file": "friotrack-webapp-commits.png",
+    "checkedAt": "2026-12-01T19:54:22.272Z"
+  },
+  {
+    "repo": "friotrack-website",
+    "view": "branches",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/branches",
+    "file": "friotrack-website-branches.png",
+    "checkedAt": "2026-12-01T19:54:24.137Z"
+  },
+  {
+    "repo": "friotrack-website",
+    "view": "commits",
+    "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commits/main/",
+    "file": "friotrack-website-commits.png",
+    "checkedAt": "2026-12-01T19:54:27.431Z"
+  }
+]

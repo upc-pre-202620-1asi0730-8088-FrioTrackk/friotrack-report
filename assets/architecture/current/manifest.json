@@ -1,0 +1,21 @@
+{
+  "diagrams": [
+    {
+      "id": "c4-context",
+      "sha256": "81ba8bc84ae5c92ecfd723b7cd768709ac71533c6808d7d2f0c4b0843655d9de"
+    },
+    {
+      "id": "c4-containers",
+      "sha256": "fdbd5bb68ddee93324a7ff72fb9a63a0064c4bbb7fad3308471cb9344f885632"
+    },
+    {
+      "id": "c4-api-components",
+      "sha256": "adda92b0ebdeadd04c15b88df7a8a73a098e127d190242d49c951d420a855795"
+    }
+  ],
+  "sourceFormats": [
+    "svg",
+    "drawio",
+    "json"
+  ]
+}
