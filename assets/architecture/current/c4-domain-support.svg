@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1090" viewBox="0 0 1800 1090">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dfdfdf" stroke-width=".7"/></pattern><filter id="paper-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="1" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity=".12"/></filter>
+<marker id="arrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10Z" fill="#444"/></marker><marker id="open" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10" fill="none" stroke="#333"/></marker><marker id="diamond" viewBox="0 0 12 10" refX="1" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0 5 L6 0 L12 5 L6 10Z" fill="#222"/></marker><marker id="triangle" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0 0 L12 5 L0 10Z" fill="white" stroke="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="48.78" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#222">4.6.4 · FríoTrack · Componentes · Alertas, suscripciones e identidad</text>
+<text x="35" y="84.775" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#555">Distribución del backend actual · Coordinación compartida mediante RelationalWorkspaceService</text>
+<rect x="35" y="115" width="1730" height="900" rx="0" fill="none" stroke="#1766ae" stroke-width="1.5"/>
+<text x="48" y="143.2" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1766ae">Backend ASP.NET Core / C# · Monolito modular</text>
+<rect x="60" y="160" width="1680" height="250" rx="0" fill="none" stroke="#1766ae" stroke-width="1.5"/>
+<text x="73" y="188.2" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1766ae">Alert and Reporting</text>
+<rect x="60" y="435" width="1680" height="250" rx="0" fill="none" stroke="#1766ae" stroke-width="1.5"/>
+<text x="73" y="463.2" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1766ae">Billing</text>
+<rect x="60" y="710" width="1680" height="250" rx="0" fill="none" stroke="#1766ae" stroke-width="1.5"/>
+<text x="73" y="738.2" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1766ae">IAM y servicios de cuenta</text>
+<rect x="85" y="210" width="260" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="215.0" y="264.76" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Interfaces</text>
+<text x="215.0" y="288.38" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Interfaces]</text>
+<text x="215.0" y="336.315" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="white">ReportsController</text>
+<text x="215.0" y="355.995" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="white">OperationalAnalyticsController</text>
+<rect x="405" y="210" width="290" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="550.0" y="275.83" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Application</text>
+<text x="550.0" y="299.45" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Application]</text>
+<text x="550.0" y="341.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Consultas operativas</text>
+<text x="550.0" y="363.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Atención y generación de PDF</text>
+<rect x="755" y="210" width="450" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="980.0" y="275.83" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Domain</text>
+<text x="980.0" y="299.45" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Domain]</text>
+<text x="980.0" y="341.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Alert · CorrectiveAction</text>
+<text x="980.0" y="363.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Notification · ThermalReport</text>
+<rect x="1325" y="210" width="390" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="1520.0" y="275.83" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Infrastructure</text>
+<text x="1520.0" y="299.45" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Infrastructure]</text>
+<text x="1520.0" y="341.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">ReportPdfRenderer</text>
+<text x="1520.0" y="363.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Repositorios EF</text>
+<rect x="85" y="485" width="260" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="215.0" y="561.9" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Interfaces</text>
+<text x="215.0" y="585.52" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Interfaces]</text>
+<text x="215.0" y="632.995" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">SubscriptionsController</text>
+<rect x="405" y="485" width="290" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="550.0" y="550.8299999999999" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Application</text>
+<text x="550.0" y="574.4499999999999" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Application]</text>
+<text x="550.0" y="616.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">SubscriptionService</text>
+<text x="550.0" y="638.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Planes y órdenes simuladas</text>
+<rect x="755" y="485" width="450" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="980.0" y="550.8299999999999" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Domain</text>
+<text x="980.0" y="574.4499999999999" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Domain]</text>
+<text x="980.0" y="616.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">SubscriptionOrder</text>
+<text x="980.0" y="638.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Estados, importe y vigencia</text>
+<rect x="1325" y="485" width="390" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="1520.0" y="550.8299999999999" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Infrastructure</text>
+<text x="1520.0" y="574.4499999999999" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Infrastructure]</text>
+<text x="1520.0" y="616.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">EF Core / PostgreSQL</text>
+<text x="1520.0" y="638.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Comprobantes PDF</text>
+<rect x="85" y="760" width="260" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="215.0" y="814.76" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Interfaces</text>
+<text x="215.0" y="838.38" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Interfaces]</text>
+<text x="215.0" y="886.545" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="white">OrganizationAccountsController</text>
+<text x="215.0" y="904.995" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="white">AccountRecoveryController</text>
+<rect x="405" y="760" width="290" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="550.0" y="825.8299999999999" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Application</text>
+<text x="550.0" y="849.4499999999999" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Application]</text>
+<text x="550.0" y="891.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">AccountSecurityService</text>
+<text x="550.0" y="913.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">AccountAdministration</text>
+<rect x="755" y="760" width="450" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="980.0" y="825.8299999999999" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Domain</text>
+<text x="980.0" y="849.4499999999999" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Domain]</text>
+<text x="980.0" y="891.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">UserAccount · Organization</text>
+<text x="980.0" y="913.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">PasswordResetToken</text>
+<rect x="1325" y="760" width="390" height="185" rx="0" fill="#5794dd" stroke="#5794dd" stroke-width="1"/>
+<text x="1520.0" y="825.8299999999999" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="white">Infrastructure</text>
+<text x="1520.0" y="849.4499999999999" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="white">[C# / Infrastructure]</text>
+<text x="1520.0" y="891.39" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">Pbkdf2PasswordHasher</text>
+<text x="1520.0" y="913.53" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="white">SmtpRecoveryMail · EF Core</text>
+<polyline points="345,302.5 405,302.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="355.0" y="276.5" width="40.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="375.0" y="293.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">DTO</text>
+<polyline points="695,302.5 755,302.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="707.5" y="276.5" width="35.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="725.0" y="293.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">Usa</text>
+<polyline points="1325,302.5 1205,302.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" marker-end="url(#arrow)"/>
+<rect x="1239.0" y="276.5" width="52.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1265.0" y="293.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">Puerto</text>
+<polyline points="345,577.5 405,577.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="355.0" y="551.5" width="40.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="375.0" y="568.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">DTO</text>
+<polyline points="695,577.5 755,577.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="707.5" y="551.5" width="35.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="725.0" y="568.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">Usa</text>
+<polyline points="1325,577.5 1205,577.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" marker-end="url(#arrow)"/>
+<rect x="1239.0" y="551.5" width="52.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1265.0" y="568.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">Puerto</text>
+<polyline points="345,852.5 405,852.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="355.0" y="826.5" width="40.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="375.0" y="843.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">DTO</text>
+<polyline points="695,852.5 755,852.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="707.5" y="826.5" width="35.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="725.0" y="843.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">Usa</text>
+<polyline points="1325,852.5 1205,852.5" fill="none" stroke="#444" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" marker-end="url(#arrow)"/>
+<rect x="1239.0" y="826.5" width="52.0" height="23.22" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1265.0" y="843.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#222">Puerto</text>
+<text x="35" y="1070.505" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#555">Interfaces → Application → Domain · Infrastructure implementa puertos · Un único despliegue API</text>
+</svg>

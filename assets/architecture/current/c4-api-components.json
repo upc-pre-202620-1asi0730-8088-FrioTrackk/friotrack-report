@@ -2,278 +2,354 @@
   "id": "c4-api-components",
   "section": "4.6.4",
   "title": "FríoTrack · C4 nivel 3 · Componentes de la API",
-  "subtitle": "Gestión de transporte refrigerado · Arquitectura de la solución",
-  "width": 1800,
-  "height": 1310,
-  "legend": "SPA y almacén: contenedores propios fuera del alcance API · Nota gris: composición · Flecha discontinua: inyección",
-  "notes": [
-    "Las lecturas y los pagos son de demostración. El correo utiliza un proveedor SMTP configurado."
-  ],
+  "subtitle": "ASP.NET Core 10 / C# · Monolito modular con persistencia PostgreSQL",
+  "width": 2000,
+  "height": 1530,
+  "legend": "Azul: componentes propios · Gris: integración externa · Flechas: invocación o acceso a datos",
+  "notes": [],
   "nodes": [
     {
       "id": "api-boundary",
-      "kind": "boundary",
-      "label": "REST API · ASP.NET Core 10 / C# · Monolito modular",
+      "label": "REST API · Azure App Service",
       "body": [],
-      "x": 320,
-      "y": 125,
-      "w": 1440,
-      "h": 910
+      "x": 300,
+      "y": 140,
+      "w": 1650,
+      "h": 1140,
+      "kind": "boundary"
     },
     {
       "id": "spa",
-      "kind": "container",
-      "label": "SPA",
+      "label": "Aplicación web",
       "body": [
-        "[Contenedor fuera del alcance API]",
-        "Vue 3 / fetch",
-        "Utiliza el contrato REST."
+        "[Contenedor externo al alcance]",
+        "Vue 3 / PrimeVue",
+        "Consume recursos autorizados."
       ],
-      "x": 40,
-      "y": 225,
-      "w": 220,
-      "h": 180
+      "x": 25,
+      "y": 205,
+      "w": 230,
+      "h": 230,
+      "kind": "container"
     },
     {
       "id": "http",
-      "kind": "component",
-      "label": "RestResourceEndpoints y Controllers",
+      "label": "Recursos REST y Controllers",
       "body": [
         "[Interfaces · ASP.NET Core]",
-        "Recursos de envíos, identidad, informes y pagos.",
-        "Contratos documentados en Scalar / OpenAPI."
+        "RestResourceEndpoints",
+        "Queries, Reports, Accounts, Billing.",
+        "Contratos Scalar / OpenAPI."
       ],
-      "x": 375,
-      "y": 220,
-      "w": 350,
-      "h": 170
-    },
-    {
-      "id": "errors",
-      "kind": "component",
-      "label": "ApiErrorMiddleware",
-      "body": [
-        "[Componente · ASP.NET Core]",
-        "Errores de dominio y concurrencia → HTTP.",
-        "Mensajes en español e inglés."
-      ],
-      "x": 375,
-      "y": 460,
-      "w": 350,
-      "h": 160
-    },
-    {
-      "id": "program",
-      "kind": "note",
-      "label": "Composición · Program.cs",
-      "body": [
-        "Inyección, CORS y rate limit.",
-        "DatabaseInitializer: migración y seed sólo por configuración explícita."
-      ],
-      "x": 375,
-      "y": 735,
-      "w": 350,
-      "h": 160
+      "x": 370,
+      "y": 205,
+      "w": 360,
+      "h": 220,
+      "kind": "component"
     },
     {
       "id": "service",
-      "kind": "component",
-      "label": "RelationalWorkspaceService",
+      "label": "Servicios de aplicación",
       "body": [
         "[Application · C#]",
-        "Servicios de operación, cuentas e informes.",
-        "SubscriptionService: órdenes por organización."
+        "RelationalWorkspaceService",
+        "AccountSecurityService y consultas.",
+        "Autorización por cuenta y empresa."
       ],
-      "x": 825,
-      "y": 220,
-      "w": 380,
-      "h": 170
-    },
-    {
-      "id": "commands",
-      "kind": "component",
-      "label": "Modelo de dominio tipado",
-      "body": [
-        "[Domain · C#]",
-        "Shipment, Monitoring, Alert y FleetAllocation.",
-        "SubscriptionOrder: precio, estado y vigencia."
-      ],
-      "x": 825,
-      "y": 500,
-      "w": 380,
-      "h": 170
+      "x": 875,
+      "y": 205,
+      "w": 430,
+      "h": 220,
+      "kind": "component"
     },
     {
       "id": "persistence",
-      "kind": "component",
       "label": "FrioTrackDbContext",
       "body": [
         "[Infrastructure · EF Core / Npgsql]",
-        "19 tablas y migraciones incrementales.",
-        "Concurrencia optimista y restricciones."
+        "19 tablas y 33 claves foráneas.",
+        "Migraciones incrementales,",
+        "transacciones y concurrencia."
       ],
-      "x": 1320,
-      "y": 220,
-      "w": 380,
-      "h": 190
+      "x": 1510,
+      "y": 205,
+      "w": 365,
+      "h": 220,
+      "kind": "component"
+    },
+    {
+      "id": "errors",
+      "label": "ApiErrorMiddleware",
+      "body": [
+        "[Interfaces · ASP.NET Core]",
+        "Traduce errores de dominio",
+        "a respuestas HTTP consistentes."
+      ],
+      "x": 370,
+      "y": 540,
+      "w": 360,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "domain",
+      "label": "Modelo de dominio",
+      "body": [
+        "[Domain · C#]",
+        "Shipment, ThermalRange, Monitoring,",
+        "Alert, FleetAllocation y Accounts.",
+        "Reglas de rangos, estados y reservas."
+      ],
+      "x": 875,
+      "y": 540,
+      "w": 430,
+      "h": 220,
+      "kind": "component"
     },
     {
       "id": "hasher",
-      "kind": "component",
       "label": "Pbkdf2PasswordHasher",
       "body": [
-        "[Adaptador · C# / criptografía]",
-        "Implementa IPasswordHasher.",
-        "PBKDF2-SHA256 con salt individual."
+        "[Infrastructure · C#]",
+        "PBKDF2-SHA256 con salt individual.",
+        "Puerto IPasswordHasher."
       ],
-      "x": 1320,
-      "y": 630,
-      "w": 380,
-      "h": 165
+      "x": 1510,
+      "y": 540,
+      "w": 365,
+      "h": 185,
+      "kind": "component"
     },
     {
-      "id": "store",
-      "kind": "datastore",
-      "label": "PostgreSQL 17",
+      "id": "composition",
+      "label": "Program.cs",
       "body": [
-        "[Contenedor de datos externo a la API]",
-        "Datos de negocio y sesiones persistidas."
+        "[Composición]",
+        "Inyección de dependencias, CORS,",
+        "límites y configuración segura.",
+        "DatabaseInitializer explícito."
       ],
-      "x": 1320,
-      "y": 1070,
-      "w": 380,
-      "h": 145
+      "x": 370,
+      "y": 895,
+      "w": 360,
+      "h": 220,
+      "kind": "note"
+    },
+    {
+      "id": "billing",
+      "label": "SubscriptionService",
+      "body": [
+        "[Application y Domain]",
+        "SubscriptionOrder por organización.",
+        "Catálogo del servidor y resultados",
+        "simulados idempotentes."
+      ],
+      "x": 875,
+      "y": 895,
+      "w": 430,
+      "h": 220,
+      "kind": "component"
+    },
+    {
+      "id": "pdf",
+      "label": "Renderizadores PDF y correo",
+      "body": [
+        "[Infrastructure]",
+        "ReportPdfRenderer, comprobantes",
+        "y términos ES/EN versionados.",
+        "SmtpRecoveryMail y contacto."
+      ],
+      "x": 1510,
+      "y": 895,
+      "w": 365,
+      "h": 220,
+      "kind": "component"
+    },
+    {
+      "id": "mail",
+      "label": "Proveedor SMTP",
+      "body": [
+        "[Sistema externo]",
+        "Recuperación y contacto comercial."
+      ],
+      "x": 875,
+      "y": 1330,
+      "w": 430,
+      "h": 130,
+      "kind": "external"
+    },
+    {
+      "id": "db",
+      "label": "PostgreSQL 17 · Neon",
+      "body": [
+        "[Contenedor de datos]",
+        "Operación, identidad y órdenes."
+      ],
+      "x": 1510,
+      "y": 1330,
+      "w": 365,
+      "h": 130,
+      "kind": "datastore"
     }
   ],
   "edges": [
     {
       "source": "spa",
       "target": "http",
-      "label": "HTTPS/JSON · Bearer opaco",
+      "label": "HTTPS / JSON\nBearer opaco",
       "sourcePort": "right",
-      "targetPort": "left",
-      "points": [],
-      "dashed": false,
-      "endArrow": "classic",
-      "labelX": 320,
-      "labelY": 205
-    },
-    {
-      "source": "errors",
-      "target": "http",
-      "label": "Envuelve ejecución HTTP",
-      "sourcePort": "top",
-      "targetPort": "bottom",
-      "points": [],
-      "dashed": false,
-      "endArrow": "classic",
-      "labelX": 555,
-      "labelY": 435
+      "targetPort": "left"
     },
     {
       "source": "http",
       "target": "service",
       "label": "Invoca casos de uso",
       "sourcePort": "right",
-      "targetPort": "left",
-      "points": [],
-      "dashed": false,
-      "endArrow": "classic",
-      "labelX": 775,
-      "labelY": 200
-    },
-    {
-      "source": "service",
-      "target": "commands",
-      "label": "Invoca reglas e invariantes",
-      "sourcePort": "bottom",
-      "targetPort": "top",
-      "points": [],
-      "dashed": false,
-      "endArrow": "classic",
-      "labelX": 1080,
-      "labelY": 450
+      "targetPort": "left"
     },
     {
       "source": "service",
       "target": "persistence",
       "label": "EF Core",
       "sourcePort": "right",
-      "targetPort": "left",
-      "points": [],
-      "dashed": false,
-      "endArrow": "classic",
-      "labelX": 1260,
-      "labelY": 280
+      "targetPort": "left"
+    },
+    {
+      "source": "service",
+      "target": "domain",
+      "label": "Aplica invariantes",
+      "sourcePort": "bottom",
+      "targetPort": "top"
     },
     {
       "source": "service",
       "target": "hasher",
-      "label": "Hash / Matches",
-      "sourcePort": "right",
-      "targetPort": "top",
-      "points": [
-        [
-          1240,
-          360
-        ],
-        [
-          1240,
-          595
-        ],
-        [
-          1510,
-          595
-        ]
-      ],
-      "dashed": false,
-      "endArrow": "classic",
-      "sourceOffset": 0.82,
-      "labelX": 1375,
-      "labelY": 575
-    },
-    {
-      "source": "persistence",
-      "target": "store",
-      "label": "SQL · conexión Npgsql",
-      "sourcePort": "right",
-      "targetPort": "right",
-      "points": [
-        [
-          1730,
-          315
-        ],
-        [
-          1730,
-          1127
-        ]
-      ],
-      "dashed": false,
-      "endArrow": "classic",
-      "labelX": 1585,
-      "labelY": 1000
-    },
-    {
-      "source": "program",
-      "target": "service",
-      "label": "Inyecta puertos y adaptadores",
+      "label": "Hash / verify",
       "sourcePort": "right",
       "targetPort": "left",
       "points": [
         [
-          775,
+          1400,
+          315
+        ],
+        [
+          1400,
+          632
+        ]
+      ],
+      "labelX": 1400,
+      "labelY": 495
+    },
+    {
+      "source": "errors",
+      "target": "http",
+      "label": "Envuelve HTTP",
+      "sourcePort": "top",
+      "targetPort": "bottom"
+    },
+    {
+      "source": "http",
+      "target": "billing",
+      "label": "Órdenes y planes",
+      "sourcePort": "right",
+      "targetPort": "left",
+      "points": [
+        [
+          800,
+          315
+        ],
+        [
+          800,
+          1005
+        ]
+      ],
+      "labelX": 800,
+      "labelY": 810
+    },
+    {
+      "source": "service",
+      "target": "pdf",
+      "label": "Documentos y correo",
+      "sourcePort": "right",
+      "targetPort": "left",
+      "points": [
+        [
+          1370,
+          315
+        ],
+        [
+          1370,
+          1005
+        ]
+      ],
+      "labelX": 1370,
+      "labelY": 825
+    },
+    {
+      "source": "persistence",
+      "target": "db",
+      "label": "SQL / TLS",
+      "sourcePort": "right",
+      "targetPort": "right",
+      "points": [
+        [
+          1910,
+          315
+        ],
+        [
+          1910,
+          1395
+        ]
+      ],
+      "labelX": 1910,
+      "labelY": 1220
+    },
+    {
+      "source": "pdf",
+      "target": "mail",
+      "label": "SMTP/TLS",
+      "sourcePort": "bottom",
+      "targetPort": "right",
+      "points": [
+        [
+          1692,
+          1235
+        ],
+        [
+          1365,
+          1235
+        ],
+        [
+          1365,
+          1395
+        ]
+      ],
+      "labelX": 1375,
+      "labelY": 1235
+    },
+    {
+      "source": "composition",
+      "target": "service",
+      "label": "Inyecta dependencias",
+      "sourcePort": "top",
+      "targetPort": "left",
+      "points": [
+        [
+          550,
           815
         ],
         [
-          775,
-          365
+          830,
+          815
+        ],
+        [
+          830,
+          315
         ]
       ],
       "dashed": true,
-      "endArrow": "classic",
-      "targetOffset": 0.85,
-      "labelX": 770,
-      "labelY": 710
+      "labelX": 690,
+      "labelY": 815
     }
   ]
 }

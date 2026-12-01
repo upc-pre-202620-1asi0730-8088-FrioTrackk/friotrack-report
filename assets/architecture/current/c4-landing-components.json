@@ -1,0 +1,197 @@
+{
+  "id": "c4-landing-components",
+  "section": "4.6.4",
+  "title": "FríoTrack · C4 nivel 3 · Landing Page",
+  "subtitle": "Sitio estático HTML/CSS/JavaScript · GitHub Pages y Azure Storage",
+  "width": 1800,
+  "height": 1370,
+  "legend": "Azul: componentes propios · Gris: servicios externos · Las suscripciones enlazan al checkout simulado",
+  "notes": [],
+  "nodes": [
+    {
+      "id": "visitor",
+      "label": "Visitante",
+      "body": [
+        "[Persona]",
+        "Consulta la propuesta y elige acceso."
+      ],
+      "x": 700,
+      "y": 115,
+      "w": 360,
+      "h": 235,
+      "kind": "actor"
+    },
+    {
+      "id": "site",
+      "label": "Landing Page estática",
+      "body": [],
+      "x": 35,
+      "y": 430,
+      "w": 1730,
+      "h": 565,
+      "kind": "boundary"
+    },
+    {
+      "id": "content",
+      "label": "index.html y app.js",
+      "body": [
+        "[Contenido y navegación]",
+        "Propósito, beneficios, corredores,",
+        "planes y acceso por segmento."
+      ],
+      "x": 700,
+      "y": 485,
+      "w": 390,
+      "h": 170,
+      "kind": "component"
+    },
+    {
+      "id": "ui",
+      "label": "ui.js e i18n.js",
+      "body": [
+        "[Presentación]",
+        "Navegación responsive, ES/EN",
+        "y estados del formulario."
+      ],
+      "x": 100,
+      "y": 755,
+      "w": 360,
+      "h": 180,
+      "kind": "component"
+    },
+    {
+      "id": "contact",
+      "label": "public-endpoints.js",
+      "body": [
+        "[Contacto comercial]",
+        "Validación y envío a la API.",
+        "Respuesta de entrega del servicio."
+      ],
+      "x": 700,
+      "y": 755,
+      "w": 390,
+      "h": 180,
+      "kind": "component"
+    },
+    {
+      "id": "videos",
+      "label": "videos.js y config.js",
+      "body": [
+        "[Multimedia y configuración]",
+        "About the Product y Team.",
+        "Reproductores y enlaces publicados."
+      ],
+      "x": 1300,
+      "y": 755,
+      "w": 360,
+      "h": 180,
+      "kind": "component"
+    },
+    {
+      "id": "webapp",
+      "label": "Aplicación FríoTrack",
+      "body": [
+        "[Contenedor externo]",
+        "Login por perfil, planes y términos."
+      ],
+      "x": 100,
+      "y": 1110,
+      "w": 360,
+      "h": 170,
+      "kind": "external"
+    },
+    {
+      "id": "api",
+      "label": "API · Contacto comercial",
+      "body": [
+        "[Contenedor externo]",
+        "Entrega por SMTP configurado."
+      ],
+      "x": 700,
+      "y": 1110,
+      "w": 390,
+      "h": 170,
+      "kind": "external"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube / Microsoft Stream",
+      "body": [
+        "[Sistemas externos]",
+        "Videos de producto y equipo."
+      ],
+      "x": 1300,
+      "y": 1110,
+      "w": 360,
+      "h": 170,
+      "kind": "external"
+    }
+  ],
+  "edges": [
+    {
+      "source": "visitor",
+      "target": "content",
+      "label": "Consulta HTTPS",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "content",
+      "target": "ui",
+      "label": "Presenta secciones",
+      "sourcePort": "left",
+      "targetPort": "top",
+      "points": [
+        [
+          280,
+          570
+        ]
+      ],
+      "labelX": 440,
+      "labelY": 570
+    },
+    {
+      "source": "content",
+      "target": "contact",
+      "label": "Contacto",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "content",
+      "target": "videos",
+      "label": "Carga medios",
+      "sourcePort": "right",
+      "targetPort": "top",
+      "points": [
+        [
+          1480,
+          570
+        ]
+      ],
+      "labelX": 1240,
+      "labelY": 570
+    },
+    {
+      "source": "ui",
+      "target": "webapp",
+      "label": "Acceso por perfil",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "contact",
+      "target": "api",
+      "label": "POST / HTTP JSON",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "videos",
+      "target": "youtube",
+      "label": "Embed y enlaces HTTPS",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    }
+  ]
+}
