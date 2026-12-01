@@ -4338,5 +4338,5 @@ Los documentos corresponden al cierre TB2, Sprint 4.
 | Presentación para consulta | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pdf) |
 | Evaluación de participación editable | [DOCX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) |
 | Evaluación de participación | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
-| Exposición grupal | [MP4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-expo-tb2.mp4) |
+| Exposición grupal | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCQUzInrkySTYOUexZT21yTAX5eSvBjSvcwTCkmiOS-VYg?e=TWgQmn). El MP4 se adjunta por separado en el aula virtual. |
 | Archivos complementarios y proyectos | [ZIP](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-artifacts-tb2.zip) |
