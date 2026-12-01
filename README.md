@@ -74,6 +74,7 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | Preparación TB2 · Sprint 4 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
 | Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
 | Evidencia TB2 · SMTP y Trello | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
+| Cierre del proyecto · 0.5.0 | 01/12/2026 | Atauje Barreto, Alexander Sebastián | Publicación de planes y pagos simulados, comprobantes y términos PDF; actualización de C4, esquema relacional, videos, Student Outcome, evaluación y anexos. |
 
 <div style="page-break-after: always;"></div>
 
@@ -4165,7 +4166,7 @@ La validación distingue las necesidades de transporte refrigerado y consulta de
 
 Mantener una verificación del entorno público antes de las sesiones de revisión y conservar los recibos de fuente, artefacto y migración. Comprobar el acceso por perfil, los conflictos de reserva y la persistencia después de cada cambio de versión. Integrar dispositivos después de validar su identidad, marcas de tiempo y recepción de lecturas; conservar la identificación de los datos de demostración mientras no exista telemetría real.
 
-Evaluar la incorporación de un receptor para el formulario comercial y ampliar la revisión de accesibilidad de controles y mensajes en ambos idiomas y en distintos tamaños de pantalla.
+Supervisar la recepción de los contactos comerciales y ampliar la revisión de accesibilidad de controles y mensajes en ambos idiomas y en distintos tamaños de pantalla.
 
 Conservar las actas de planificación, review y retrospectiva del sprint junto con las evidencias del equipo. Verificar que los enlaces institucionales del Anexo E permitan el acceso del docente.
 
@@ -4370,4 +4371,5 @@ Los archivos de la entrega anterior se conservan con su identificación históri
 | Publicación anterior | [Recibo del 30 de noviembre](assets/evidence/tb2-publication-2026-11-30/deployment.json) |
 | Validaciones y mejoras | [Observaciones y hallazgos](docs/tb2/validation-review.md) |
 | Arquitectura editable | [Fuentes y manifiesto](assets/architecture/current/README.md) |
+| PDF legales publicados | [Verificación de ambos idiomas](assets/evidence/final/legal-publication.json) |
 | Historial de releases | [Informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases) · [Landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases) · [SPA](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases) · [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases) |
