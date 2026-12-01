@@ -3357,7 +3357,7 @@ La nueva landing y la primera aplicación frontend se publicaron en Azure. La pu
 
 El [registro estático](assets/evidence/azure-deployment.json), el [registro API](assets/evidence/azure-api-deployment.json) y la [comparación de archivos](assets/evidence/azure-file-verification.json) documentan los recursos, la fecha y los resultados. **34 archivos** de la publicación conjunta frontend/landing coincidieron con sus hashes locales; una ruta inexistente respondió HTTP 404. La validación posterior del repositorio frontend confirmó los **20 archivos** correspondientes a su propio build. El recibo conjunto identifica los archivos desplegados en octubre. La sincronización posterior del repositorio independiente de landing está publicada como `0.1.0` en [`1de2988`](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/1de2988d4f2f7b829d99f0d3a3649ca36bac8adb); ese cambio de fuentes no constituye un nuevo recibo Azure.
 
-Las capturas 5.6–5.9 muestran la ejecución sobre las URLs públicas. La [guía de despliegue](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/blob/main/docs/azure-deployment.md) contiene los comandos de compilación, publicación y verificación. El sitio publica términos en el footer de ambas interfaces. Los correos iniciales son `coordinador@friotrack.app` y `cliente@friotrack.app`; sus contraseñas se entregan por separado y no se incorporan al informe público.
+Las capturas 5.6–5.9 muestran la ejecución sobre las URLs públicas. La [guía de despliegue](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/blob/main/docs/azure-deployment.md) contiene los comandos de compilación, publicación y verificación. El sitio publica términos en el footer de ambas interfaces. Los correos iniciales son `coordinador@friotrack.app` y `cliente@friotrack.app`; las credenciales de revisión se consignan en el Anexo I.
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
@@ -4321,8 +4321,8 @@ Los archivos de la entrega anterior se conservan con su identificación históri
 
 | Segmento | Perfil | Username | Password | Acceso |
 | --- | --- | --- | --- | --- |
-| 1 | Coordinador Logístico | `coordinador.demo@friotrack.example` | `pepi123` | [Entrar como coordinador](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
-| 2 | Cliente de Carga | `cliente.demo@friotrack.example` | `123pepi` | [Entrar como cliente](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
+| 1 | Coordinador Logístico | `coordinador@friotrack.app` | `FtC!FGU_rstFbdoj9A` | [Entrar como coordinador](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
+| 2 | Cliente de Carga | `cliente@friotrack.app` | `FtL!UWWXKP6LBfsMQA` | [Entrar como cliente](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
 
 Las cuentas se utilizan exclusivamente con datos de demostración. El servidor determina el perfil y sus permisos. El flujo de planes permite simular tarjeta, Yape o transferencia; no realiza cargos y los comprobantes no tienen valor fiscal.
 
