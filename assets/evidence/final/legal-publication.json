@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-01T20:08:33.868Z",
+  "files": [
+    {
+      "language": "es",
+      "status": 200,
+      "sha256": "fdb952def934b7a7458bfbf623c8ab9ea517b5de668265f3a58237687656e97e",
+      "contentType": "application/pdf"
+    },
+    {
+      "language": "en",
+      "status": 200,
+      "sha256": "9695d88be032d3e237b57093b5f5b8ce624bd6eb61e31aa159197d837f3c071c",
+      "contentType": "application/pdf"
+    }
+  ]
+}

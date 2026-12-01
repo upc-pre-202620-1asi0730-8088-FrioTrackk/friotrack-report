@@ -74,6 +74,7 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | Preparación TB2 · Sprint 4 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
 | Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
 | Evidencia TB2 · SMTP y Trello | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
+| Cierre del proyecto · 0.5.0 | 01/12/2026 | Atauje Barreto, Alexander Sebastián | Publicación de planes y pagos simulados, comprobantes y términos PDF; actualización de C4, esquema relacional, videos, Student Outcome, evaluación y anexos. |
 
 <div style="page-break-after: always;"></div>
 
@@ -382,9 +383,10 @@ En su etapa inicial, FríoTrack enfoca sus operaciones en el mercado peruano. El
 |:---:|:---|
 | <img src="assets/images/chapter-01/u20241f246.png" alt="Alexander Atauje" width="120"> | **Atauje Barreto, Alexander Sebastián — u20241f246**<br>Estudiante de la carrera de Ingeniería de Software. Posee conocimientos en desarrollo web frontend con HTML, CSS y JavaScript, así como en el diseño de interfaces de usuario. Aporta al equipo habilidades en prototipado, organización de tareas y aplicación del marco de trabajo Scrum. |
 | <img src="assets/images/chapter-01/u202421137.png" alt="Benjamin Bardales" width="120"> | **Bardales Rodriguez, Benjamin Elias — u202421137 (retirado en TB1)**<br>Estudiante de la carrera de Ingeniería de Software. Cuenta con experiencia en lógica de programación con C++ y Python, además de gestión de bases de datos relacionales. Sus contribuciones de AV1 se enfocaron en el diseño y la arquitectura de software. Se retiró antes de TB1 y no tiene responsabilidades asignadas en Sprint 2. |
-| <img src="assets/images/chapter-01/u202219829.png" alt="Joaquín Daga" width="120"> | **Daga Chávez, Joaquín Leonardo — u202219829**<br>Estudiante de la carrera de Ingeniería de Software. Especializado en el análisis de requisitos y documentación técnica de proyectos. Domina herramientas de control de versiones con Git y GitHub, aportando rigor en la gestión del repositorio y el aseguramiento de la calidad de la documentación. |
 | <img src="assets/images/chapter-01/u20241D811.png" alt="Rodrigo Saavedra" width="120"> | **Saavedra Flores, Rodrigo Andree — u20241D811**<br>Estudiante de la carrera de Ingeniería de Software. Tiene fortalezas en el diseño UX/UI con Figma y modelado de procesos. Aporta al equipo capacidad analítica para la investigación de mercado, definición de segmentos objetivo y experiencia de usuario. |
-| <img src="assets/images/chapter-01/u20231h171.png" alt="Nayely Vera" width="120"> | **Vera Solsol, Nayely Macarena — u20231H17**<br>Mi nombre es Nayely Macarena Vera Solsol, tengo 20 años y estoy cursando el 5to ciclo de la carrera de Ingeniería de Software. Me apasiona el proceso de aprendizaje continuo y el trabajo colaborativo, aportando compromiso, adaptabilidad y buena comunicación al equipo. Cuento con conocimientos en C++ y actualmente me encuentro reforzando mi nivel de inglés para ampliar mis oportunidades profesionales y responder de manera efectiva a los retos tecnológicos actuales. Me comprometo a aportar de forma activa, responsable y dedicado al desarrollo del proyecto para lograr resultados de calidad. |
+| <img src="assets/images/chapter-01/u20231h171.png" alt="Nayely Vera" width="120"> | **Vera Solsol, Nayely Macarena — u20231h171**<br>Mi nombre es Nayely Macarena Vera Solsol, tengo 20 años y estoy cursando el 5to ciclo de la carrera de Ingeniería de Software. Me apasiona el proceso de aprendizaje continuo y el trabajo colaborativo, aportando compromiso, adaptabilidad y buena comunicación al equipo. Cuento con conocimientos en C++ y actualmente me encuentro reforzando mi nivel de inglés para ampliar mis oportunidades profesionales y responder de manera efectiva a los retos tecnológicos actuales. Me comprometo a aportar de forma activa, responsable y dedicado al desarrollo del proyecto para lograr resultados de calidad. |
+
+
 
 ## 1.2. Solution Profile
 
@@ -3745,6 +3747,12 @@ La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contrac
 
 Las capturas corresponden a pruebas técnicas con datos de demostración. La evaluación con participantes se documenta mediante sus sesiones y fichas de validación.
 
+La publicación de cierre incorpora planes mensuales y pagos de demostración. El coordinador selecciona un plan y un medio, registra la orden y simula su resultado; el historial y el comprobante PDF conservan la operación por empresa. El cliente no puede administrar suscripciones. Los términos públicos se descargan en PDF.
+
+![Planes y pago simulado en la aplicación publicada](assets/evidence/final/billing-public.png)
+
+La [verificación pública](assets/evidence/final/public-verification.json) comprueba acceso por perfil, aprobación simulada, descarga de comprobante, términos en ambos idiomas y reproductores vigentes. El [recibo de publicación](assets/evidence/final/deployment.json) identifica las fuentes y los hashes de los archivos publicados.
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 La documentación interactiva se consulta en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). El [contrato del incremento](docs/tb2/architecture-and-contracts.md#contratos-incorporados) describe los recursos, los permisos y el significado de cada periodo. Los endpoints de recuperación son públicos en OpenAPI; las consultas de información, los informes y la administración de cuentas requieren una sesión autorizada.
@@ -4158,7 +4166,7 @@ La validación distingue las necesidades de transporte refrigerado y consulta de
 
 Mantener una verificación del entorno público antes de las sesiones de revisión y conservar los recibos de fuente, artefacto y migración. Comprobar el acceso por perfil, los conflictos de reserva y la persistencia después de cada cambio de versión. Integrar dispositivos después de validar su identidad, marcas de tiempo y recepción de lecturas; conservar la identificación de los datos de demostración mientras no exista telemetría real.
 
-Evaluar la incorporación de un receptor para el formulario comercial y ampliar la revisión de accesibilidad de controles y mensajes en ambos idiomas y en distintos tamaños de pantalla.
+Supervisar la recepción de los contactos comerciales y ampliar la revisión de accesibilidad de controles y mensajes en ambos idiomas y en distintos tamaños de pantalla.
 
 Conservar las actas de planificación, review y retrospectiva del sprint junto con las evidencias del equipo. Verificar que los enlaces institucionales del Anexo E permitan el acceso del docente.
 
@@ -4358,7 +4366,10 @@ Los archivos de la entrega anterior se conservan con su identificación históri
 | Alcance | Evidencia |
 | --- | --- |
 | Pruebas de la API y PostgreSQL | [Resultados del cierre](assets/evidence/final/technical-verification.json) |
+| Publicación del cierre | [Recibo y hashes](assets/evidence/final/deployment.json) |
+| Comprobación del entorno público | [Accesos, pagos y PDF](assets/evidence/final/public-verification.json) |
 | Publicación anterior | [Recibo del 30 de noviembre](assets/evidence/tb2-publication-2026-11-30/deployment.json) |
 | Validaciones y mejoras | [Observaciones y hallazgos](docs/tb2/validation-review.md) |
 | Arquitectura editable | [Fuentes y manifiesto](assets/architecture/current/README.md) |
+| PDF legales publicados | [Verificación de ambos idiomas](assets/evidence/final/legal-publication.json) |
 | Historial de releases | [Informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases) · [Landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases) · [SPA](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases) · [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases) |

@@ -1,6 +1,6 @@
 # TB2 — Sprint 4
 
-El [informe principal](../../README.md#524-sprint-4--tb2) documenta el objetivo del sprint, el backlog, los productos, las pruebas y la revisión del incremento 0.4.2.
+El [informe principal](../../README.md#524-sprint-4--tb2) documenta el objetivo del sprint, el backlog, los productos, las pruebas y la revisión del incremento 0.5.0.
 
 - [Arquitectura y contratos](architecture-and-contracts.md).
 - [Cobertura de requisitos](requirements-coverage.csv).
@@ -24,3 +24,5 @@ El incremento reutiliza las 18 tablas y los datos existentes. El equipo registr�
 
 - [Consolidado de validaciones: participantes e intervalos](validation-consolidation.csv).
 - [Videos publicados de TB2](video-resources.md).
+
+El cierre publica suscripciones simuladas y descarga PDF de términos. La [prueba pública](../../assets/evidence/final/public-verification.json) verifica ambos perfiles y el recorrido de pago; el [recibo de publicación](../../assets/evidence/final/deployment.json) identifica los archivos publicados.
