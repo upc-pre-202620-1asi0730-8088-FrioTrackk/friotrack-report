@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-01T20:04:16.918Z",
+  "version": "0.5.0",
+  "checks": [
+    {
+      "check": "demo-access",
+      "role": "coordinator",
+      "status": 200
+    },
+    {
+      "check": "demo-access",
+      "role": "cargo-client",
+      "status": 200
+    },
+    {
+      "check": "payment-simulation",
+      "method": "yape",
+      "status": "approved",
+      "amount": 79,
+      "currency": "PEN",
+      "receiptStatus": 200,
+      "clientBillingStatus": 403
+    },
+    {
+      "check": "terms-pdf",
+      "language": "es",
+      "status": 200
+    },
+    {
+      "check": "terms-pdf",
+      "language": "en",
+      "status": 200
+    },
+    {
+      "check": "public-browser",
+      "billingVisible": true,
+      "plansLoaded": true,
+      "checkoutApproved": true,
+      "receiptDownloaded": true,
+      "termsDownloaded": true
+    }
+  ]
+}
