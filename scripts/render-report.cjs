@@ -43,6 +43,7 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
   }
   for(const t of document.querySelectorAll('table')){
    const title=t.querySelector('thead')?.innerText||'';
+   if(title.includes('Criterio específico'))t.classList.add('outcome-table');
    if(title.includes('Task Id') && title.includes('Task Description')) {
     t.classList.add('backlog');
     t.classList.add(t.querySelectorAll('thead th').length===8?'backlog-eight':'backlog-nine');
@@ -99,11 +100,11 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
    let node=heading;while(node){const next=node.nextElementSibling;group.append(node);if(!next||/^H[12]$/.test(next.tagName))break;node=next;}
   }
   // PDF references must remain usable after downloading the report.
-  const publicRepo='https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/report-friotrack/';
+  const publicRepo='https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/';
   for(const link of document.querySelectorAll('a[href]')){
    const target=link.getAttribute('href');
    if(!target||target.startsWith('#')||/^[a-z][a-z0-9+.-]*:/i.test(target))continue;
-   link.href=publicRepo+'blob/v3.0.0/'+target.replace(/^\.\//,'');
+   link.href=publicRepo+'blob/v4.0.1/'+target.replace(/^\.\//,'');
   }
   return {broken,images:document.images.length,tables:document.querySelectorAll('table').length};
  });
