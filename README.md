@@ -25,15 +25,14 @@ Proyecto<br>
 **Integrantes**<br><br>
 
 Atauje Barreto, Alexander Sebastián — u20241f246<br>
-Daga Chávez, Joaquín Leonardo — u202219829<br>
 Saavedra Flores, Rodrigo Andree — u20241D811<br>
-Vera Solsol, Nayely Macarena — u20231H17
+Vera Solsol, Nayely Macarena — u20231h171
 
 <br>
 
 **Periodo 202620**
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 </div>
 
@@ -289,7 +288,13 @@ La carátula y el informe completo se mantienen en Markdown dentro de este `READ
 
 ### ABET – EAC - Student Outcome 5
 
-Capacidad de funcionar eficazmente en un equipo cuyos miembros proporcionan liderazgo de forma conjunta, crean un entorno colaborativo e inclusivo, establecen metas, planifican tareas y cumplen objetivos.
+El curso contribuye al cumplimiento del Student Outcome ABET:
+
+ABET – EAC - Student Outcome 5
+
+Criterio: La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.
+
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
 
 #### Liderazgo compartido
 
@@ -340,14 +345,14 @@ El equipo distribuyó la integración técnica, la investigación con usuarios, 
 El corte histórico del Sprint Backlog 3 al 15/11/2026 se conserva junto con la captura del tablero. El cierre documental del 26/11/2026 relaciona **28 tareas terminadas en Done** con sus evidencias de implementación, revisión y publicación. La ampliación de las sesiones de Coordinador Logístico y el seguimiento del tablero se registran separadamente en [5.2.3.3](#5233-sprint-backlog-3).
 
 
-### Corte TB2 — Sprint 4
+### Evidencias del equipo en el cierre del proyecto
 
-| Criterio del Student Outcome 5 | Acción registrada en el corte | Resultado y conclusión |
+| Criterio específico | Acciones realizadas | Conclusiones |
 | --- | --- | --- |
-| Proporcionar liderazgo conjunto | Alexander coordina la integración de API, SPA, pruebas y reporte; las decisiones quedan relacionadas con sus revisiones. | La trazabilidad permite revisar el incremento por producto y sostener la coordinación de la entrega. |
-| Crear colaboración e inclusión | Los dos perfiles conservan permisos propios y la interfaz mantiene ES/EN, adaptación de pantalla y mensajes de error. Los cuatro integrantes activos mantienen sus aportes históricos identificados. | La solución permite revisar necesidades distintas sin atribuir evidencia de un segmento al otro. |
-| Establecer metas y planificar tareas | Sprint 4 define un objetivo de negocio y descompone actividades en unidades de 4–8 horas. | La tabla separa tareas terminadas de configuración, validación y comunicación que requieren evidencias del equipo. |
-| Cumplir objetivos | Las pruebas verifican aislamiento, atomicidad, informes, recuperación y revocación de sesiones. | Los resultados técnicos sustentan el alcance publicado; las grabaciones y la evaluación individual complementan el cierre del proyecto. |
+| Trabaja en equipo para proporcionar liderazgo en forma conjunta. | Atauje Barreto, Alexander Sebastián: coordinó la integración de API, SPA y reporte, verificó los accesos y documentó las entrevistas de Farit e Irma. Saavedra Flores, Rodrigo Andree: integró mejoras de servicios, administración de cuentas, documentación y publicación. Vera Solsol, Nayely Macarena: contribuyó a requisitos, experiencia de acceso, validaciones y materiales del producto. Los PR y commits se reúnen en las evidencias de colaboración del Sprint 4. | La distribución de responsabilidades permitió integrar los productos mediante revisiones compartidas. El liderazgo se relaciona con aportes verificables y decisiones de integración. |
+| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos. | Atauje Barreto, Alexander Sebastián: vinculó historias, implementación y pruebas; coordinó la revisión por perfiles y emitió la evaluación de participación. Saavedra Flores, Rodrigo Andree: aportó al seguimiento del tablero, comprobación de SMTP, exposición y comunicación del equipo. Vera Solsol, Nayely Macarena: organizó las sesiones y el consolidado de entrevistas, mantuvo historias y participó en la revisión de los productos. Los tres integrantes participan en la exposición y el About-the-Team enlazados en el Anexo E. | El objetivo compartido organiza las tareas del sprint. Las pruebas verifican las reglas técnicas y los videos conservan las experiencias de usuarios y equipo. La validación registrada comprende dos coordinadores y tres clientes; la cantidad y modalidad de cada sesión se conservan en sus fichas. |
+
+Los registros de AV1, TB1 y AV2 anteriores conservan las acciones de sus participantes. El equipo activo del cierre está formado por Alexander, Rodrigo y Nayely. La [evaluación del Team Leader](#anexo-a-participant-performance-report) asigna 20/20 a cada integrante.
 
 # Capítulo I: Introducción
 
@@ -2917,50 +2922,36 @@ El contexto genérico cierra la sección. El registro público crea cuentas de C
 
 ### 4.6.2. Software Architecture Context Diagram
 
-El nivel 1 delimita FríoTrack y sus relaciones con Coordinador Logístico, Cliente de Carga y sistemas externos. Los roles representan personas; los servicios de mapas y dispositivos previstos permanecen fuera de la frontera del producto. Las relaciones de ingesta física y correo se identifican como futuras.
+FríoTrack atiende al Coordinador Logístico y al Cliente de Carga. La aplicación consulta mapas de OpenStreetMap y utiliza SMTP para recuperación de contraseña y contacto comercial. Las lecturas y los pagos se identifican como demostración; no existe conexión con sensores físicos ni cargos bancarios reales.
 
-![Figura 4.94. C4 nivel 1: contexto de FríoTrack](assets/images/chapter-04/revision-2026-11-11/08-c4-contexto.png)
+![C4 nivel 1: contexto de FríoTrack](assets/architecture/current/c4-context.svg)
 
 ### 4.6.3. Software Architecture Container Diagrams
 
-La **Web Application** entrega los archivos estáticos; la **Single Page Application** ejecuta Vue en el navegador. Son contenedores distintos, conectados por la entrega del bundle. La landing comparte el servidor estático. El incremento AV2 conecta la SPA con una API REST y PostgreSQL; la versión está publicada en Azure y utiliza PostgreSQL 17 en Neon, según los recibos de publicación del 14/11/2026.
+La aplicación web estática entrega la landing y el bundle de la SPA; Vue se ejecuta en el navegador. La API ASP.NET Core aplica autorización, reglas y persistencia en PostgreSQL. La documentación REST se consulta en Scalar. Los recursos de suscripciones y términos se documentan junto con los servicios operativos.
 
-![Figura 4.95. C4 nivel 2: contenedores de la implementación AV2](assets/architecture/av2/09-c4-contenedores-av2.svg)
+![C4 nivel 2: contenedores de FríoTrack](assets/architecture/current/c4-containers.svg)
 
 | Contenedor | Tecnología | Responsabilidad |
 | --- | --- | --- |
-| Web Application | Servidor estático, HTML/CSS/JavaScript | Entrega la landing, el documento y el bundle de la SPA. El recurso Azure anterior se documenta en TB1. |
-| Single Page Application | Vue 3, PrimeVue, Leaflet y Vite | Ejecuta las vistas en el navegador y consume recursos REST autorizados y mapas por HTTPS. |
-| REST API | ASP.NET Core 10, C#, EF Core y Npgsql | Autentica con token opaco, aísla organizaciones, coordina reglas de dominio y persiste operaciones. Expone Swagger / OpenAPI. |
-| Base de datos operativa | PostgreSQL 17 | Conserva 18 tablas de negocio, identidad y sesiones; la API controla el acceso. |
-
-OpenStreetMap permanece externo. La ingesta física y el envío de correo no están acreditados. Los repositorios y recursos de hosting no determinan el número de contenedores. El [diagrama histórico TB1 con almacén JSON](assets/images/chapter-04/revision-2026-11-11/09-c4-contenedores.png) corresponde a las evidencias Azure anteriores, no al nuevo incremento.
+| Web Application | Azure Storage y GitHub Pages, HTML/CSS/JavaScript | Entrega de landing y archivos estáticos. |
+| Single Page Application | Vue 3, PrimeVue, Leaflet y Vite | Vistas por perfil, navegación bilingüe, informes y planes de demostración. |
+| REST API | ASP.NET Core 10, C#, EF Core y Npgsql | Operación, identidad, consultas, informes, correo y órdenes simuladas. |
+| Base de datos | PostgreSQL 17 en Neon | Persistencia de operación, cuentas, sesiones y órdenes; 19 tablas. |
 
 ### 4.6.4. Software Architecture Component Diagrams
 
-#### 4.6.4.1. Componentes de la API actual
+La API combina recursos REST y controllers por contexto. Los servicios de aplicación autorizan por organización y perfil. Las entidades protegen las reglas de envíos, recursos, alertas y órdenes. `FrioTrackDbContext` mantiene las transacciones, relaciones y restricciones; los adaptadores de SMTP y PDF atienden integraciones específicas.
 
-La API AV2 es un monolito modular. `Av2Endpoints` y `ApiContracts` traducen HTTP; `RelationalWorkspaceService` autoriza por organización y cuenta, orquesta los agregados y coordina las transacciones; el dominio C# protege las invariantes. `FrioTrackDbContext` mapea el modelo y realiza consultas y guardado con EF Core / Npgsql. La composición registra el repositorio EF; el servicio de aplicación accede también al contexto para las proyecciones y las transacciones de reserva.
+![C4 nivel 3: componentes de la API](assets/architecture/current/c4-api-components.svg)
 
-![Figura 4.96. C4 nivel 3: componentes REST y persistencia PostgreSQL de AV2](assets/architecture/av2/10-c4-componentes-api-av2.svg)
+Las operaciones de reserva previenen solapamientos y utilizan control de versión. Los pagos son simulados: el catálogo determina el importe, las órdenes se aíslan por empresa y un resultado aprobado conserva su vigencia ante solicitudes repetidas. Los informes y comprobantes PDF requieren autorización; los términos y condiciones son de consulta pública.
 
-Los cambios de envíos utilizan versiones optimistas. La reserva bloquea las operaciones de la misma organización dentro de la transacción PostgreSQL para evitar asignaciones solapadas. Los reportes térmicos guardan un snapshot JSON autorizado e inmutable; no se presentan como un PDF ni como certificación de condiciones no medidas. `ApiErrorMiddleware` traduce errores y localiza los mensajes. La ingesta usada en las pruebas es manual y de demostración.
-
-La SPA mantiene los contextos `shipment-management`, `monitoring`, `fleet`, `alerts-reporting`, `iam` y `shared`. `workspace.js` coordina el puerto `WorkspaceGateway`, implementado por `RestWorkspaceGateway`, que utiliza rutas REST de recursos. `main.js` compone la aplicación. Los fixtures de pruebas permanecen fuera del bundle de producción.
-
-El [diagrama de componentes TB1](assets/images/chapter-04/revision-2026-11-11/10-c4-componentes-api-actual.png) describe el servicio JSON anterior. Ese modo se conserva sólo para reproducción explícita; no sustituye la implementación relacional AV2.
-
-#### 4.6.4.2. Componentes de la API objetivo
-
-![Figura 4.97. C4 nivel 3: separación modular DDD del diseño objetivo](assets/images/chapter-04/revision-2026-11-11/11-c4-componentes-api-objetivo.png)
-
-El diseño objetivo separa Interfaces, Application, Domain e Infrastructure por contexto. AV2 ya contiene agregados tipados, mapeo EF y transacciones relacionales. La coordinación continúa centralizada en un servicio de aplicación compartido; la separación completa de sus casos de uso por contexto y un dispatcher de eventos permanecen como evolución. El dominio no depende de ASP.NET, EF Core ni DTO de transporte.
+La SPA conserva los contextos de envíos, monitoreo, flota, alertas, identidad, suscripciones y componentes compartidos. Los casos de uso consumen el puerto de aplicación y su adaptador REST; el router y la API controlan el acceso de cada perfil.
 
 #### 4.6.4.3. Fuentes y trazabilidad
 
-Los nuevos diagramas AV2 conservan fuentes nativas editables: [contenedores](assets/architecture/av2/09-c4-contenedores-av2.drawio) y [componentes](assets/architecture/av2/10-c4-componentes-api-av2.drawio), además de sus [metadatos y hashes](assets/architecture/av2/c4-manifest.json). Pueden abrirse desde Archivo → Abrir en diagrams.net.
-
-El [catálogo histórico de 22 diagramas](assets/architecture/chapter-04/README.md) conserva los diseños y las evidencias TB1 como PNG, SVG, JSON y `.drawio`. Su [manifiesto](assets/architecture/chapter-04/manifest.json) identifica el corte anterior. La sección 4.8.1 diferencia ese esquema objetivo de las 18 tablas implementadas por la migración AV2.
+Las [fuentes vigentes de los diagramas](assets/architecture/current/README.md) incluyen SVG, JSON y editables diagrams.net. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva las versiones anteriores sin sustituir el diseño actual.
 
 ## 4.7. Software Object-Oriented Design
 
@@ -3002,155 +2993,26 @@ El modelo táctico **objetivo del backend** distingue raíces de agregado, entid
 
 | Elemento | Implementado en las fuentes corregidas | Diseño objetivo |
 | --- | --- | --- |
-| SPA AV2 | Módulos por contexto, políticas puras y adaptador HTTP a recursos REST. Inventario independiente de sensores y consulta/descarga del reporte persistido. | Ampliar recorridos después de la validación real y comprobar la versión publicada. |
-| API AV2 | Raíces tipadas `Shipment`, `ShipmentMonitoring`, `Vehicle`, `Driver`, `Sensor` y `Alert`, junto con entidades de historial, lectura, posición y acción. Casos de uso con autorización en el servicio de aplicación. | Ampliar separación de casos de uso y publicación de eventos cuando lo requiera un incremento validado. |
+| SPA | Módulos por contexto, políticas puras y adaptador HTTP a recursos REST. Inventario independiente de sensores y consulta/descarga del reporte persistido. | Ampliar recorridos después de la validación real y comprobar la versión publicada. |
+| API | Raíces tipadas `Shipment`, `ShipmentMonitoring`, `Vehicle`, `Driver`, `Sensor` y `Alert`, junto con entidades de historial, lectura, posición y acción. Casos de uso con autorización en el servicio de aplicación. | Ampliar separación de casos de uso y publicación de eventos cuando lo requiera un incremento validado. |
 | Persistencia AV2 | `FrioTrackDbContext`, migración inicial, repositorio EF de agregados, transacciones, token de versión y bloqueo asesor por organización para reservas. | Destino cloud, política de migración de datos históricos y verificación operativa del despliegue. |
 | Valor de dominio | `ThermalRange` conserva conjuntamente límites de temperatura, humedad y tolerancia. Historial pertenece al envío; lecturas y posiciones al monitoreo; acciones a la alerta. | Mantener las invariantes al añadir nuevos casos de uso. |
 | Telemetría y eventos | Lecturas de demostración mediante un recurso autorizado; evaluación de silencio solicitada expresamente. | Ingesta autenticada de dispositivos físicos, procesamiento temporal continuo y dispatcher de eventos. |
 | Antecedente TB1 | Servicio compatible con almacén JSON y endpoint genérico de comandos, conservado como modo legado explícito. | No es la persistencia por defecto del incremento AV2. |
 
-Las [fuentes nativas de clases](assets/architecture/chapter-04/README.md), el [modelo PlantUML TB1](assets/architecture/backend-classes-tb1.puml) y el [catálogo objetivo TB1](assets/architecture/backend-model-tb1.json) conservan el diseño anterior. El [catálogo AV2 derivado de la migración](assets/architecture/av2/README.md) documenta el esquema implementado en las nuevas fuentes. Una tabla no define por sí sola un agregado. La revisión de fuentes requiere un nuevo despliegue antes de atribuir su comportamiento a las URLs históricas de TB1.
+Las [fuentes nativas de clases](assets/architecture/chapter-04/README.md), el [modelo PlantUML TB1](assets/architecture/backend-classes-tb1.puml) y el [catálogo objetivo TB1](assets/architecture/backend-model-tb1.json) conservan el diseño anterior. El [catálogo AV2 derivado de la migración](assets/architecture/av2/README.md) documenta el esquema implementado en las nuevas fuentes. Una tabla no define por sí sola un agregado. Las versiones anteriores del modelo se conservan en el catálogo histórico.
 
 ## 4.8. Database Design
 
 ### 4.8.1. Database Diagrams
 
-El diseño objetivo de TB1 contiene **17 tablas y 27 claves foráneas** para PostgreSQL. Las vistas siguientes conservan ese corte de diseño, con columnas, tipos, PK, FK y cardinalidades. El servicio TB1 publicado utiliza JSON. La [subsección del esquema AV2](#4811-esquema-implementado-en-las-fuentes-av2) documenta por separado las **18 tablas y 31 claves foráneas** de la migración EF Core, sus tipos reales y la autorización por organización incorporada en el código. Los diagramas de TB1 no se utilizan como prueba de una base cloud AV2.
+PostgreSQL conserva 19 tablas y 33 claves foráneas. Las migraciones EF Core mantienen el esquema operativo e incorporan `subscription_orders` para las órdenes de demostración, relacionadas con la empresa y la cuenta que las crea.
 
-**Esquema relacional general y vistas por contexto**
+![Modelo relacional de FríoTrack](assets/architecture/current/database-overview.svg)
 
-![Figura 4.103. ERD general: 17 tablas y 27 claves foráneas](assets/images/chapter-04/revision-2026-11-11/17-erd-general.png)
+El [catálogo de columnas y relaciones](assets/architecture/current/database-schema.md) describe tipos, nulabilidad y claves. El [esquema JSON](assets/architecture/current/schema.json) se obtiene de `information_schema`; el [diagrama editable](assets/architecture/current/database-overview.drawio) permite consultar la vista de tablas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
 
-**Shipment Management**
-
-![Figura 4.104. ERD de Shipment Management](assets/images/chapter-04/revision-2026-11-11/18-erd-shipment.png)
-
-**Monitoring and Telemetry**
-
-![Figura 4.105. ERD de Monitoring and Telemetry](assets/images/chapter-04/revision-2026-11-11/19-erd-monitoring.png)
-
-**Fleet and Resource Management**
-
-![Figura 4.106. ERD de Fleet and Resource Management](assets/images/chapter-04/revision-2026-11-11/20-erd-fleet.png)
-
-**Alert and Reporting**
-
-![Figura 4.107. ERD de Alert and Reporting](assets/images/chapter-04/revision-2026-11-11/21-erd-alerts-reporting.png)
-
-**IAM: contexto genérico al final**
-
-![Figura 4.108. ERD de IAM: contexto genérico al final](assets/images/chapter-04/revision-2026-11-11/22-erd-iam.png)
-
-`PK` indica clave primaria; `FK`, clave foránea; `UK`, unicidad; `nullable`, campo opcional. Las referencias a cuentas y envíos son contratos de persistencia y no composición de entidades entre contextos. Las fuentes [Mermaid](assets/architecture/database-tb1.mmd), [catálogo de columnas](assets/architecture/backend-model-tb1.json) y [diagramas nativos](assets/architecture/chapter-04/README.md) conservan el modelo editable. El [ERD de AV1](assets/images/chapter-04/erd-friotrack.png) es un antecedente histórico.
-
-**Tabla 4.31**
-
-*Tablas propuestas por contexto delimitado*
-
-| Contexto | Tabla | Descripción prevista |
-| :--- | :--- | :--- |
-| Shipment | `shipments` | Empresa, coordinador, cliente, carga, peso, ruta, fechas, versión, estado y cuatro límites ambientales con tolerancia. |
-| Shipment | `shipment_history` | Acciones del envío, responsable, nota, fecha y cambios de estado cuando corresponda. |
-| Monitoring & Telemetry | `shipment_monitorings` | Copia de los cuatro límites y tolerancia, máximo silencio configurable, estado de señal y fechas de monitoreo. |
-| Monitoring & Telemetry | `sensor_readings` | Temperatura, humedad, fecha y resultado de ambos rangos. |
-| Monitoring & Telemetry | `position_reports` | Latitud, longitud y fecha de reporte. |
-| Fleet & Resource | `vehicles` | Unidades de la empresa, placa, capacidad y estado. |
-| Fleet & Resource | `drivers` | Conductores de la empresa, licencia y estado. |
-| Fleet & Resource | `sensors` | Dispositivos identificados con asignación opcional y única a una unidad. |
-| Fleet & Resource | `fleet_allocations` | Reserva de unidad y conductor por envío, intervalo, estado y liberación. |
-| Alert & Reporting | `alerts` | Envío, tipo, severidad, estado, lectura de origen opcional y fechas de evolución. |
-| Alert & Reporting | `corrective_actions` | Alerta atendida, responsable, comentario, fecha y elección de notificar al cliente. |
-| Alert & Reporting | `notifications` | Destinatario, envío, alerta opcional, tipo y fechas de creación/lectura. |
-| Alert & Reporting | `incidents` | Evento operativo del envío, responsable, descripción y fecha. |
-| Alert & Reporting | `thermal_reports` | Referencia al informe, responsable, fecha y resumen de evidencia en JSON. |
-| IAM | `organizations` | Empresa de transporte que agrupa cuentas, recursos y envíos. |
-| IAM | `users` | Cuentas con empresa, rol, idioma, contraseña resumida, estado e intentos fallidos. |
-| IAM | `password_reset_tokens` | Tokens resumidos de recuperación, vencimiento y uso único. |
-
-*Nota.* No existen registros reales ni migraciones ejecutadas que se acrediten mediante este diseño.
-
-**Decisiones de diseño.** Se proponen las siguientes restricciones y patrones:
-
-- Usar UUID en las tablas de negocio y `bigint` en lecturas y posiciones; usar `timestamptz` para comparar instantes y `numeric` para los valores y límites ambientales.
-- Incluir `min_temp_c`, `max_temp_c`, `min_humidity_pct` y `max_humidity_pct` tanto en `shipments` como en `shipment_monitorings`. Los límites de inicio y la tolerancia forman una copia que conserva la interpretación de las mediciones históricas (US08).
-- Validar `min_temp_c < max_temp_c`, `0 ≤ min_humidity_pct < max_humidity_pct ≤ 100` y tolerancia no negativa. El frontend actual acepta temperatura entre −50 y 50 °C; estos son límites operativos del prototipo, no una recomendación universal de conservación. La futura validación deberá conservar los rangos admitidos por el contrato aprobado.
-- Validar peso positivo que no supere capacidad; salida anterior a llegada; origen diferente del destino; recursos habilitados y cliente autorizado. La reserva y programación deberán confirmar ambas asignaciones de forma atómica y rechazar intervalos solapados de unidad o conductor.
-- Aplicar unicidad a placa, licencia, serial, correo y código de envío; prever una asignación de sensor por unidad, una reserva por envío y un monitoreo por envío. La asociación opcional de sensor y los estados de borrador/inicio explican las cardinalidades `0..1`; una reserva liberada permanece para trazabilidad.
-- Limitar mediante `CHECK` los estados y roles previstos; comprobar coordenadas `−90..90` para latitud y `−180..180` para longitud. La severidad temporal y el máximo silencio configurable necesitan validación al integrar telemetría real.
-- Prever índices por empresa y estado del envío, por monitoreo/fecha de lectura, por envío/estado de alerta y por destinatario/fecha de lectura del aviso. Guardar el resumen del informe como `jsonb` conserva su contexto de generación; la copia de límites es una decisión deliberada de trazabilidad.
-- La API actual verifica sesión, rol y asociación del cliente al envío. El backend relacional deberá añadir pertenencia por empresa; una FK por sí sola no garantiza aislamiento por organización.
-
-Las siguientes relaciones documentan el esquema completo. Las cardinalidades se leen **padre → hija**; una hija con FK no nullable referencia exactamente un padre, y la tabla indica cuántas hijas puede tener ese padre. Las relaciones opcionales especifican ambos extremos.
-
-**Tabla 4.32**
-
-*Relaciones propuestas entre tablas*
-
-| Tabla hija | Columna FK | Tabla padre | Cardinalidad padre → hija | Significado |
-| :--- | :--- | :--- | :--- | :--- |
-| `users` | `organization_id` | `organizations` | `1 → 0..*` | Empresa de la cuenta. |
-| `vehicles` | `organization_id` | `organizations` | `1 → 0..*` | Empresa propietaria de la unidad. |
-| `drivers` | `organization_id` | `organizations` | `1 → 0..*` | Empresa que administra al conductor. |
-| `shipments` | `organization_id` | `organizations` | `1 → 0..*` | Empresa que gestiona el envío. |
-| `password_reset_tokens` | `user_id` | `users` | `1 → 0..*` | Cuenta a la que pertenece el token. |
-| `sensors` | `vehicle_id` | `vehicles` | `0..1 → 0..1` | Sensor opcional y único por unidad; sensor aún sin asignar permitido. |
-| `fleet_allocations` | `shipment_id` | `shipments` | `1 → 0..1` | Reserva opcional en borrador, requerida al programar. |
-| `fleet_allocations` | `vehicle_id` | `vehicles` | `1 → 0..*` | Unidad reservada; se rechazan solapamientos activos. |
-| `fleet_allocations` | `driver_id` | `drivers` | `1 → 0..*` | Conductor reservado; se rechazan solapamientos activos. |
-| `shipments` | `coordinator_id` | `users` | `1 → 0..*` | Coordinador responsable de la programación. |
-| `shipments` | `client_id` | `users` | `1 → 0..*` | Cliente asignado con acceso de consulta. |
-| `shipment_history` | `shipment_id` | `shipments` | `1 → 0..*` | Envío al que pertenece la acción histórica. |
-| `shipment_history` | `actor_id` | `users` | `1 → 0..*` | Responsable de la acción. |
-| `shipment_monitorings` | `shipment_id` | `shipments` | `1 → 0..1` | Monitoreo opcional antes del inicio, único por envío. |
-| `sensor_readings` | `monitoring_id` | `shipment_monitorings` | `1 → 0..*` | Monitoreo que conserva y evalúa la lectura. |
-| `position_reports` | `monitoring_id` | `shipment_monitorings` | `1 → 0..*` | Monitoreo al que pertenece la posición. |
-| `alerts` | `shipment_id` | `shipments` | `1 → 0..*` | Envío afectado. |
-| `alerts` | `trigger_reading_id` | `sensor_readings` | `0..1 → 0..*` | Lectura opcional de origen; una pérdida de señal puede no tenerla. |
-| `corrective_actions` | `alert_id` | `alerts` | `1 → 0..*` | Alerta cuya atención se documenta. |
-| `corrective_actions` | `registered_by` | `users` | `1 → 0..*` | Coordinador que registra la acción. |
-| `notifications` | `user_id` | `users` | `1 → 0..*` | Destinatario autorizado del aviso. |
-| `notifications` | `shipment_id` | `shipments` | `1 → 0..*` | Envío al que se refiere el aviso. |
-| `notifications` | `alert_id` | `alerts` | `0..1 → 0..*` | Alerta de origen opcional. |
-| `incidents` | `shipment_id` | `shipments` | `1 → 0..*` | Envío afectado por la incidencia. |
-| `incidents` | `registered_by` | `users` | `1 → 0..*` | Responsable del registro. |
-| `thermal_reports` | `shipment_id` | `shipments` | `1 → 0..*` | Envío cuya evidencia se resume. |
-| `thermal_reports` | `generated_by` | `users` | `1 → 0..*` | Usuario que solicita/genera el informe autorizado. |
-
-*Nota.* Multiplicidades del diseño, no restricciones verificadas en una base de datos ejecutada.
-
-El diseño TB1 prevé consultas de envíos autorizados por empresa y cliente, última lectura con su fecha, periodos de mediciones sin interpolar vacíos, alertas abiertas y reconocidas, avisos no leídos e historial con evidencia. Las siguientes vistas AV2 registran la evolución implementada; las evidencias de ejecución y publicación se consignan por separado en el Sprint 3.
-
-#### 4.8.1.1. Esquema implementado en las fuentes AV2
-
-La migración `20261113144845_InitialAv2Relational` de `friotrack-api` define **18 tablas de negocio y 31 FK**. EF Core conserva además su tabla técnica `__EFMigrationsHistory`. El [catálogo completo de columnas, índices, CHECK y FK](assets/architecture/av2/README.md), su [fuente JSON](assets/architecture/av2/schema.json) y el [documento nativo de seis páginas](assets/architecture/av2/FrioTrack-AV2-Database.drawio) se obtienen de la migración con `scripts/build-av2-schema.py`.
-
-Los identificadores de entidad utilizan `varchar(100)`; las referencias conservan los tipos del catálogo, compatibles con los IDs históricos del contrato; las fechas se almacenan como `timestamptz` y los decimales como `numeric(12,5)`. La tabla adicional `auth_sessions` persiste el hash de sesión, usuario y vencimiento. El esquema implementado no se presenta como una conversión a los UUID del diseño TB1.
-
-![Figura 4.109. AV2: catálogo visual general de las 18 tablas y sus referencias](assets/architecture/av2/00-erd-overview.svg)
-
-**Shipment Management — Core**
-
-![Figura 4.110. AV2: columnas y claves de Shipment Management](assets/architecture/av2/01-erd-shipment.svg)
-
-**Monitoring and Telemetry — Core**
-
-![Figura 4.111. AV2: columnas y claves de Monitoring and Telemetry](assets/architecture/av2/02-erd-monitoring.svg)
-
-**Fleet and Resources — Apoyo**
-
-![Figura 4.112. AV2: columnas y claves de Fleet and Resources](assets/architecture/av2/03-erd-fleet.svg)
-
-**Alert and Reporting — Apoyo**
-
-![Figura 4.113. AV2: columnas y claves de Alert and Reporting](assets/architecture/av2/04-erd-alerts-reporting.svg)
-
-**IAM — Genérico, al final**
-
-![Figura 4.114. AV2: columnas y claves de IAM, incluidas las sesiones persistentes](assets/architecture/av2/05-erd-iam.svg)
-
-La unicidad de `sensors.vehicle_id` permite como máximo un sensor por unidad y admite sensores sin asignar. Las FK vinculan las entidades, mientras que la pertenencia a la organización y los permisos se comprueban en los casos de uso. La programación toma un bloqueo asesor transaccional por organización, verifica ambos recursos y guarda envío y reserva en la misma transacción; una versión obsoleta produce conflicto en vez de sobrescribir cambios.
-
-`thermal_reports.snapshot` conserva una copia JSON autorizada al generar expresamente el reporte de un envío entregado. La descarga implementada es **JSON**; el CSV de la SPA es una exportación distinta. La tabla de tokens de recuperación no acredita envío de correo y las tablas de lectura no acreditan conexión con sensores físicos. El despliegue PostgreSQL y los recorridos sobre la URL pública deben verificarse antes de la entrega AV2.
+La API comprueba sesión, perfil y pertenencia a la empresa. Las reservas se confirman en una transacción y rechazan solapamientos. Las versiones protegen modificaciones concurrentes. Las credenciales y sesiones se almacenan como hashes; los reportes térmicos conservan su snapshot JSON. Las órdenes guardan su importe de catálogo, medio simulado, resultado y vigencia, sin datos bancarios ni cargos reales.
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
@@ -3718,7 +3580,7 @@ El [registro técnico](assets/evidence/av2/technical-verification.json) identifi
 | Landing | 6 pruebas y 22 comprobaciones de navegador aprobadas: idioma, móvil, enlaces y reproductor sólo bajo configuración válida. | [Landing local](assets/evidence/av2/landing-browser-verification.json) |
 | Regresión histórica | 26 comprobaciones del adaptador JSON TB1 aprobadas en un almacén temporal separado. | [Resumen técnico](assets/evidence/av2/technical-verification.json) |
 
-![Figura 5.10. Inventario de sensores independientes en la SPA AV2; ejecución local móvil con datos de demostración](assets/images/chapter-05/av2/sensors-390-es.png)
+![Figura 5.10. Inventario de sensores independientes en la SPA; ejecución local móvil con datos de demostración](assets/images/chapter-05/av2/sensors-390-es.png)
 
 ![Figura 5.11. Cliente de Carga en inglés; ejecución local AV2 con información asignada de demostración](assets/images/chapter-05/av2/dashboard-cargo-client-1440-en.png)
 
@@ -3772,7 +3634,7 @@ El 14/11/2026 se publicó el incremento AV2 en los recursos existentes de Azure,
 | Producto | Versión / commit | URL | Verificación real |
 | --- | --- | --- | --- |
 | Landing AV2 | `0.2.0` / `36f2067` | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/) | Recibo del corte inicial: ocho archivos HTTP 200 coinciden con los bytes del commit. La incorporación posterior de About-the-Product se documenta en [5.4](#54-video-about-the-product). |
-| SPA AV2 | `0.2.1` / `574f3c1` | [Aplicación publicada](https://friotracktb1bce6db1b.z22.web.core.windows.net/) | 20 archivos publicados y verificados por SHA-256; recorridos autenticados de ambos perfiles. |
+| SPA | `0.2.1` / `574f3c1` | [Aplicación publicada](https://friotracktb1bce6db1b.z22.web.core.windows.net/) | 20 archivos publicados y verificados por SHA-256; recorridos autenticados de ambos perfiles. |
 | Web Services AV2 | `0.2.0` / `e9aca8e` | [API](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) · [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1) | Kudu completado; PostgreSQL activo; acceso anónimo 401 y registro público de coordinador 403; login y logout por perfil. |
 | PostgreSQL | 17 / migración inicial EF Core | Acceso privado en Neon | 18 tablas de dominio y 31 FK verificadas; datos históricos conservados y demostración aislada. |
 
@@ -3845,12 +3707,12 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | Calidad | S4-T11 | Verificar reglas y recorrido integrado | 8 | Alexander Sebastián Atauje Barreto | Done | 25 pruebas C#, 74 PostgreSQL, 41 frontend y 20 de navegador |
 | Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2-quality/deployment.json) |
 | US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Review | [Solicitud comercial aceptada por SMTP](assets/evidence/tb2-publication-2026-11-30/contact-verification.json). |
-| Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); captura del tablero sin registrar. |
+| Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); [Captura actual del tablero](assets/evidence/final/trello-sprints.png). |
 | Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
 | Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | Done | [YouTube](https://www.youtube.com/watch?v=UcrAfD1u2oQ) y [Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | To Do | Stream y YouTube |
-| Sustentación | S4-T18 | Preparar presentación y exposición TB2 | 8 | Equipo BlackStartup | To Do | Materiales del equipo |
-| Participación | S4-T19 | Evaluar participación TB2 | 4 | Equipo BlackStartup | To Do | Evaluación emitida por el Team Leader |
+| Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | Done | [Stream](https://upcedupe-my.sharepoint.com/personal/u20241d811_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20241d811%5Fupc%5Fedu%5Fpe%2FDocuments%2Ffrio%2Dtrack%2Dabout%2Dthe%2Dteam%2Emp4) y [YouTube](https://www.youtube.com/watch?v=jszhDuml0hE) |
+| Sustentación | S4-T18 | Preparar presentación y exposición TB2 | 8 | Equipo BlackStartup | Done | [Exposición en Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCQUzInrkySTYOUexZT21yTAX5eSvBjSvcwTCkmiOS-VYg?e=TWgQmn) |
+| Participación | S4-T19 | Evaluar participación TB2 | 4 | Equipo BlackStartup | Done | [Evaluación del Team Leader](#anexo-a-participant-performance-report) |
 | Entrega | S4-T20 | Cerrar documentos y exportaciones | 6 | Equipo BlackStartup | To Do | Exportaciones finales |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
@@ -4286,7 +4148,7 @@ La entrega incorpora la primera aplicación Vue/PrimeVue publicada en Azure y un
 
 La revisión de fuentes del 10/11 registra 18 pruebas frontend y 26 comprobaciones locales de la API. Los recibos de octubre conservan sus 15 pruebas frontend, build de 222 módulos y 12 comprobaciones HTTPS, además de la comparación de archivos mediante SHA-256. Las capturas muestran el acceso y las vistas autenticadas de aquella publicación; no certifican el despliegue de las correcciones de noviembre. Estas comprobaciones permiten reproducir la revisión técnica; no miden adopción comercial, satisfacción ni reducción real de pérdidas.
 
-La arquitectura conserva los contenedores y evidencia del servicio JSON TB1 y documenta la evolución AV2 hacia EF Core/PostgreSQL, recursos REST, sesiones persistentes y documentación Scalar/OpenAPI. La API y la SPA están publicadas en Azure y utilizan PostgreSQL 17 en Neon; los recibos del 14/11/2026 documentan la publicación y la conservación de los datos anteriores. Las lecturas y coordenadas iniciales son datos de demostración; sensores físicos, recuperación por correo y procesamiento temporal automático continúan fuera del incremento acreditado.
+La arquitectura conserva los contenedores y evidencia del servicio JSON TB1 y documenta la evolución AV2 hacia EF Core/PostgreSQL, recursos REST, sesiones persistentes y documentación Scalar/OpenAPI. La API y la SPA están publicadas en Azure y utilizan PostgreSQL 17 en Neon; los recibos del 14/11/2026 documentan la publicación y la conservación de los datos anteriores. Las lecturas y coordenadas iniciales son datos de demostración. La recuperación por correo y el contacto comercial utilizan SMTP; la conexión a sensores físicos y el procesamiento temporal automático siguen fuera del alcance implementado.
 
 El repositorio consolida el trabajo por capítulo y registra los commits de las cuentas participantes. Los anexos reúnen los enlaces del producto, las evidencias técnicas, los materiales de apoyo y la evaluación de participación de las entregas.
 
@@ -4303,27 +4165,13 @@ Conservar las actas de planificación, review y retrospectiva del sprint junto c
 
 # Video About-the-Team
 
-About-the-Team reúne el recurso audiovisual del equipo BlackStartup para AV2 y complementa el registro de contribuciones y aprendizajes de Student Outcome 5. Su enlace institucional permite consultar la grabación compartida para la entrega.
+El video reúne la presentación del trabajo y la retrospectiva del equipo BlackStartup. Los integrantes activos son Alexander Sebastián Atauje Barreto, Rodrigo Andree Saavedra Flores y Nayely Macarena Vera Solsol.
 
-| Recurso | Detalle |
+| Plataforma | Enlace |
 | --- | --- |
-| Equipo | BlackStartup — FríoTrack. |
-| Integrantes activos | Alexander Sebastián Atauje Barreto, Joaquín Leonardo Daga Chávez, Rodrigo Andree Saavedra Flores y Nayely Macarena Vera Solsol. |
-| Entrega | AV2 · Sprint 3. |
-| Microsoft Stream | [Ver About-the-Team — FríoTrack](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQA_6YgiuZLgRIvnZdb-6t56ASwzKeemh8AdD7un1OfiGk8?e=MY9kY5) |
-| YouTube | [Ver About-the-Team — FríoTrack](https://youtu.be/KHjfFKsW7j0) |
-| Integración | Reproductor de YouTube en la landing. |
-| Acceso | Microsoft Stream institucional, según los permisos del enlace compartido. |
-| Duración de referencia | 9 minutos: 5 de retrospectiva grupal y 1 por cada uno de los cuatro integrantes; la duración del archivo se consulta en el reproductor. |
-| Registro complementario | [Contribuciones y liderazgo compartido](#liderazgo-compartido-en-av2). |
-
-La participación documentada comprende la integración técnica, la validación con usuarios, el backlog, la comunicación del producto y la consolidación del informe. Las responsabilidades individuales se detallan en la [matriz del Sprint 3](#5232-aspect-leaders-and-collaborators).
-
-### Cierre de evidencias de la revisión de noviembre
-
-La [guía de cierre de evidencias](assets/annexes/cierre-evidencias-tb1.md) relaciona los pasos de Trello, revisión del equipo y publicación de fuentes. La [prueba de integración local del 11/11](assets/evidence/local-integrated-acceptance.json) pasó 157 comprobaciones sobre landing, bundle de producción y API ASP.NET Core aislada, con ambos perfiles, español/inglés y anchos de 390/1440 px. No utiliza un perfil personal de navegador ni acredita una revisión de Azure o aceptación del equipo.
-
-La [comprobación pública previa a publicar](assets/evidence/public-predeployment-2026-11-11.json) confirmó HTTP 200 en landing, SPA y health API; los HTML publicados de landing y SPA todavía difieren de las fuentes corregidas. Los [26 checks locales de API](assets/evidence/local-api-verification-2026-11-11.json) conservan su corte por separado. Una coincidencia de hashes posterior demostrará publicación, sin sustituir los recorridos de aceptación funcional.
+| YouTube | [About-the-Team de BlackStartup](https://www.youtube.com/watch?v=jszhDuml0hE) |
+| Microsoft Stream | [Grabación institucional](https://upcedupe-my.sharepoint.com/personal/u20241d811_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20241d811%5Fupc%5Fedu%5Fpe%2FDocuments%2Ffrio%2Dtrack%2Dabout%2Dthe%2Dteam%2Emp4) |
+| Evidencias relacionadas | [Student Outcome](#student-outcome) y [colaboración del proyecto](#project-report-collaboration-insights). |
 
 # Bibliografía
 
@@ -4387,159 +4235,130 @@ La [comprobación pública previa a publicar](assets/evidence/public-predeployme
 
 # Anexos
 
+Los anexos reúnen los recursos de consulta del proyecto: repositorios, productos publicados, tablero, diseño, grabaciones y cuentas de demostración.
+
 ## Anexo A. Participant Performance Report
 
-### Evaluación AV2
+Alexander Sebastián Atauje Barreto es el Team Leader. La evaluación del cierre asigna 20/20 a los tres integrantes activos.
 
-**Startup:** BlackStartup. **Producto:** FríoTrack. **Entrega:** AV2. **Team Leader:** Atauje Barreto, Alexander Sebastián. **Fecha:** 15 de noviembre de 2026.
-
-| Ítem | Estudiante | Calificación asignada |
-| --- | --- | :---: |
-| 1 | Atauje Barreto, Alexander Sebastián | 20 |
-| 2 | Daga Chávez, Joaquín Leonardo | 20 |
-| 3 | Saavedra Flores, Rodrigo Andree | 20 |
-| 4 | Vera Solsol, Nayely Macarena | 20 |
-
-- [Participant Performance Report AV2 en Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-av2.docx).
-- [Participant Performance Report AV2 en PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-av2.pdf).
-
-### Evaluación TB1
-
-**Startup:** BlackStartup. **Producto:** FríoTrack. **Entrega:** TB1. **Team Leader:** Atauje Barreto, Alexander Sebastián.
-
-La evaluación conserva las calificaciones del [documento compartido por el equipo](https://docs.google.com/document/d/1qjp2CxUwGgXeMQdRhGMtJkPAc8xUnZu7Pc3QzG-SSwY/edit?tab=t.0) y actualiza las responsabilidades de TB1. Benjamin se retiró y no participó en esta entrega.
-
-| Ítem | Estudiante | Calificación asignada |
-| --- | --- | :---: |
-| 1 | Atauje Barreto, Alexander Sebastián | 20 |
-| 2 | Bardales Rodriguez, Benjamin Elias | 00 |
-| 3 | Daga Chávez, Joaquín Leonardo | 20 |
-| 4 | Saavedra Flores, Rodrigo Andree | 20 |
-| 5 | Vera Solsol, Nayely Macarena | 20 |
-
-- [Participant Performance Report en Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb1.docx).
-- [Participant Performance Report en PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb1.pdf).
+| Estudiante | Nota | Documentos |
+| --- | --- | --- |
+| Atauje Barreto, Alexander Sebastián | 20 | [Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) · [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
+| Saavedra Flores, Rodrigo Andree | 20 | [Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) · [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
+| Vera Solsol, Nayely Macarena | 20 | [Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) · [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
 
 ## Anexo B. Repositorios del proyecto
 
-| Product | Repository / source | Content |
+| Producto | Repositorio | Historial |
 | --- | --- | --- |
-| Project Report | [friotrack-report](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | Informe, recursos y anexos; consolidación en `develop` e integración en `main`. |
-| Landing Page | [friotrack-website](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | Fuente independiente de la landing. |
-| Frontend Web Application | [friotrack-webapp](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | Vue/PrimeVue, pruebas y configuración Azure. |
-| Web Services | [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | ASP.NET Core, autenticación, autorización, EF Core/PostgreSQL, comandos de dominio y OpenAPI; producto versionado independientemente. |
+| Informe | [friotrack-report](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | [Commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/main/) |
+| Landing Page | [friotrack-website](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | [Commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commits/main/) |
+| Aplicación web | [friotrack-webapp](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | [Commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commits/main/) |
+| Servicios REST | [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | [Commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commits/main/) |
 
-La API dispone de [repositorio público independiente](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). La copia `api/` del frontend y sus scripts anteriores fueron retirados del corte AV2. La API canónica implementa EF Core/PostgreSQL en su repositorio independiente. El almacén JSON y los recibos TB1 se conservan como antecedentes; no se migran automáticamente al nuevo destino.
+### Capturas de ramas y commits
+
+#### Informe
+
+![Ramas de friotrack-report](assets/evidence/final/friotrack-report-branches.png)
+
+![Commits de friotrack-report](assets/evidence/final/friotrack-report-commits.png)
+
+#### Servicios REST
+
+![Ramas de friotrack-platform](assets/evidence/final/friotrack-platform-branches.png)
+
+![Commits de friotrack-platform](assets/evidence/final/friotrack-platform-commits.png)
+
+#### Aplicación web
+
+![Ramas de friotrack-webapp](assets/evidence/final/friotrack-webapp-branches.png)
+
+![Commits de friotrack-webapp](assets/evidence/final/friotrack-webapp-commits.png)
+
+#### Landing Page
+
+![Ramas de friotrack-website](assets/evidence/final/friotrack-website-branches.png)
+
+![Commits de friotrack-website](assets/evidence/final/friotrack-website-commits.png)
 
 ## Anexo C. Acceso a los productos publicados
 
-| Resource | URL |
-| --- | --- |
-| Landing Page | [FríoTrack](https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/) |
-| Web Application | [Aplicación FríoTrack](https://friotracktb1bce6db1b.z22.web.core.windows.net/) |
-| Coordinador Logístico | [Acceso en español](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
-| Cliente de Carga | [Acceso en español](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
-| API Health | [Estado del servicio](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) |
-| Documentación REST | [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1) |
-| Términos de la aplicación | [Terms and Conditions](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/terms) |
+| Producto | Plataforma | Enlace |
+| --- | --- | --- |
+| Landing Page | GitHub Pages | [FríoTrack](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/) |
+| Landing Page | Azure Storage | [FríoTrack en Azure](https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/) |
+| Aplicación web | Azure Storage | [Aplicación FríoTrack](https://friotracktb1bce6db1b.z22.web.core.windows.net/) |
+| API REST | Azure App Service | [Estado del servicio](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) |
+| Documentación REST | Scalar | [Referencia de servicios](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1) |
+| Contrato REST | OpenAPI | [Especificación JSON](https://friotrack-api-bce6db1b.azurewebsites.net/swagger/v1/swagger.json) |
+| Planes y pagos | Aplicación web | [Suscripciones de demostración](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/billing) |
+| Términos y privacidad | Aplicación web | [Consulta y descarga PDF](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/terms) |
+| Términos y privacidad | GitHub Pages | [Español, PDF](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/assets/legal/friotrack-terms-and-conditions-es.pdf) · [English, PDF](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/assets/legal/friotrack-terms-and-conditions-en.pdf) |
 
 ### Cuentas de demostración para revisión académica
 
-Estas cuentas corresponden a una empresa ficticia separada de los registros históricos. Permiten revisar el producto publicado con datos de demostración.
+| Segmento | Perfil | Username | Password | Acceso |
+| --- | --- | --- | --- | --- |
+| 1 | Coordinador Logístico | `coordinador.demo@friotrack.example` | `pepi123` | [Entrar como coordinador](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
+| 2 | Cliente de Carga | `cliente.demo@friotrack.example` | `123pepi` | [Entrar como cliente](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
 
-| Perfil | Username | Password |
-| --- | --- | --- |
-| Coordinador Logístico | `coordinador.demo@friotrack.example` | `jRbAz_PKoMuSedZzPrvtm9hH` |
-| Cliente de Carga | `cliente.demo@friotrack.example` | `MSucLBblgE-yPyCM3_bCtwJM` |
-
-En la pantalla de acceso se utiliza el correo de la columna Username. El servidor determina el rol asociado a la cuenta; el parámetro del enlace no cambia los permisos.
-
+Las cuentas se utilizan exclusivamente con datos de demostración. El servidor determina el perfil y sus permisos. El flujo de planes permite simular tarjeta, Yape o transferencia; no realiza cargos y los comprobantes no tienen valor fiscal.
 
 ## Anexo D. Tablero, diseño e investigación
 
-- [Product Backlog en Trello](https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack): la captura incorporada en 3.3 conserva el tablero documentado.
-- [Diseño en Figma](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv): recurso citado en 4.5; su acceso depende de los permisos del archivo.
-- [Prototipo HTML](assets/prototype/friotrack-prototype.html): descargar y abrir en navegador; corresponde al diseño visual y se distingue de la aplicación implementada.
-- [Video consolidado de las entrevistas en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u202219829_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202219829%5Fupc%5Fedu%5Fpe%2FDocuments%2FConsolidado%2Dentrevistas%2Emp4). Fichas y fotografías en [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas).
-- [Fuentes editables de arquitectura](assets/architecture/containers.mmd), [modelo de clases](assets/architecture/backend-classes-tb1.puml) y [modelo de datos](assets/architecture/database-tb1.mmd).
+| Recurso | Herramienta | Enlace |
+| --- | --- | --- |
+| Product Backlog y sprints | Trello | [BlackStartup – FríoTrack](https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack) |
+| Tablero, vista general | Captura del equipo | [Captura](assets/evidence/final/trello-overview.png) |
+| Tablero, sprints 3 y 4 | Captura del equipo | [Captura](assets/evidence/final/trello-sprints.png) |
+| Diagramas de dominio | Miro | [Tablero de diseño](https://miro.com/app/board/uXjVEOi9gbM=/) |
+| Diseño de interfaz | Figma | [Archivo de diseño](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv) |
+| Arquitectura C4 | SVG y diagrams.net | [Contexto](assets/architecture/current/c4-context.svg) · [Contenedores](assets/architecture/current/c4-containers.svg) · [Componentes](assets/architecture/current/c4-api-components.svg) |
+| Modelo relacional | PostgreSQL y diagrams.net | [Diagrama](assets/architecture/current/database-overview.svg) · [Catálogo](assets/architecture/current/database-schema.md) |
+| Prototipo | HTML | [Prototipo de interacción](assets/prototype/friotrack-prototype.html) |
+
+Las capturas conservan el estado compartido por el equipo, incluidos los estados abiertos. Las tareas y sus evidencias documentales figuran en el Sprint Backlog.
 
 ## Anexo E. Videos de Exposiciones
 
-Los enlaces de Microsoft Stream utilizan el acceso institucional compartido por el equipo.
+<a id="registro-audiovisual-de-tb2"></a>
 
-### Registro audiovisual de TB2
+### Registro audiovisual final
 
-El incremento técnico de Sprint 4 se documenta en [5.2.4](#524-sprint-4--tb2). Los recursos publicados para TB2 figuran en esta tabla; los antecedentes de AV2 y TB1 se conservan en sus registros históricos.
-
-| Material | Recurso | Duración y contenido |
+| Material | Microsoft Stream | YouTube o referencia |
 | --- | --- | --- |
-| Validación: consolidado de cinco entrevistas | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQAvWb7wbvnDT6G3XzyBGpzWAVvLErSmaZ0NLVXBTIr6apQ?e=8yT1x7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) · [Índice temporal](docs/tb2/validation-consolidation.csv) | 31:28,567; Farit, Carol, Irma, Luis Gustavo y Jari. |
-| About-the-Product TB2 | [YouTube](https://www.youtube.com/watch?v=UcrAfD1u2oQ) · [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 2:37,4; presentación, demostración y testimonios de ambos segmentos. |
+| Exposición del proyecto | [Exposición grupal](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCQUzInrkySTYOUexZT21yTAX5eSvBjSvcwTCkmiOS-VYg?e=TWgQmn) | Archivo de entrega: `upc-pre-202620-1asi0730-8088-blackstartup-expo-tb2.mp4`. |
+| Entrevistas de validación consolidadas | [Cinco entrevistas](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQAvWb7wbvnDT6G3XzyBGpzWAVvLErSmaZ0NLVXBTIr6apQ?e=8yT1x7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | [Participantes e intervalos](docs/tb2/validation-consolidation.csv). |
+| About-the-Product | [Video del producto](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | [YouTube](https://www.youtube.com/watch?v=UcrAfD1u2oQ) |
+| About-the-Team | [Video del equipo](https://upcedupe-my.sharepoint.com/personal/u20241d811_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20241d811%5Fupc%5Fedu%5Fpe%2FDocuments%2Ffrio%2Dtrack%2Dabout%2Dthe%2Dteam%2Emp4) | [YouTube](https://www.youtube.com/watch?v=jszhDuml0hE) |
+
+Las fichas y hallazgos se consultan en [5.3](#53-validation-interviews). Los enlaces institucionales utilizan los permisos otorgados en Microsoft Stream.
 
 ### Videos de AV2
 
-| Material | Recurso |
+| Material histórico | Enlace |
 | --- | --- |
-| Exposición AV2 | [Exposición del equipo BlackStartup en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQC7RGHeH-X1SpVd2USNiTfJAfUao6jxlSJN3yvyEmz6q6A?e=BfGqps) |
-| Recorrido del producto AV2 | [Evidencia de ejecución del Sprint 3](#5235-execution-evidence-for-sprint-review) |
-| About-the-Product AV2 | [YouTube](https://youtu.be/t8ZrSPgQvr0) · [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQARw8S5KAaMT4ehigZYnNDSAcF3Q_VvbYp2J2RhKlbvCBk?e=pMcJko) |
-| About-the-Team | [Ficha del video](#video-about-the-team) · [YouTube](https://youtu.be/KHjfFKsW7j0) |
-
-### Videos de TB1
-
-Los materiales de TB1 reúnen la investigación, el prototipo, la navegación de la landing y la exposición de esa entrega.
-
-| Material | Archivo o enlace | Contenido |
-| --- | --- | --- |
-| Entrevistas | [Entrevistas consolidadas en Stream](https://upcedupe-my.sharepoint.com/personal/u202219829_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202219829%5Fupc%5Fedu%5Fpe%2FDocuments%2FConsolidado%2Dentrevistas%2Emp4) | Registro audiovisual consolidado de las entrevistas descritas en 2.2.2; duración: 30:56. |
-| Prototipo | [Recorrido del prototipo funcional, 4:46](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-prototypenavigation-sprint-2.mp4) | Video local de apoyo: acceso, panel, envíos y consulta por Cliente de Carga. Sin narración; complementa el prototipo HTML de 4.5. |
-| Navegación Sprint 2 | [Recorrido de la Landing Page en Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCIdLQEmG0QR77AHqB7XKiLAX3ECReoBPpED2vK8Yo_XVU?e=dNn9kj) | Navegación de las secciones de la landing y sus accesos a la aplicación; duración: 1:50. |
-| Exposición TB1 | [Exposición del equipo en Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQC4w2_KdIdwRKtwBLE2p42hAcwnvH1gZGqr8sHyok5YSUM?e=XakQp8) | Presentación del proyecto, los artefactos y la implementación de TB1; duración: 16:43. El MP4 se incluye en el paquete de entrega con la nomenclatura `upc-pre-202620-1asi0730-8088-blackstartup-expo-tb1.mp4`. |
-
-[![Exposición TB1 publicada en Microsoft Stream](assets/images/chapter-05/expo-tb1-stream.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQC4w2_KdIdwRKtwBLE2p42hAcwnvH1gZGqr8sHyok5YSUM?e=XakQp8)
-
-*Figura. Exposición del equipo BlackStartup publicada en Stream; duración del archivo: 16:43.*
-
-[![Navegación de la Landing Page publicada en Stream](assets/images/chapter-05/landing-tb1-stream.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCIdLQEmG0QR77AHqB7XKiLAX3ECReoBPpED2vK8Yo_XVU?e=dNn9kj)
-
-*Figura. Recorrido de la landing FríoTrack; duración del archivo: 1:50.*
-
-[![Entrevistas consolidadas publicadas en Stream](assets/images/chapter-05/interviews-tb1-stream.png)](https://upcedupe-my.sharepoint.com/personal/u202219829_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202219829%5Fupc%5Fedu%5Fpe%2FDocuments%2FConsolidado%2Dentrevistas%2Emp4)
-
-*Figura. Registro consolidado de entrevistas del equipo BlackStartup.*
+| Exposición AV2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d811_upc_edu_pe/IQC7RGHeH-X1SpVd2USNiTfJAfUao6jxlSJN3yvyEmz6q6A?e=BfGqps) |
+| About-the-Product AV2 | [YouTube](https://youtu.be/t8ZrSPgQvr0) |
+| About-the-Team AV2 | [YouTube](https://youtu.be/KHjfFKsW7j0) |
 
 ## Anexo F. Entregables TB1
 
-La entrega se organiza según el enunciado de TB1, páginas 31–32. Los archivos utilizan el periodo 202620, el curso 1ASI0730, el NRC 8088 y el nombre de la startup BlackStartup.
+Los archivos de la entrega anterior se conservan con su identificación histórica.
 
-| Entregable | Archivo o enlace | Formato |
-| --- | --- | --- |
-| Final Project Documentation Report | [Informe completo](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-report-tb1.pdf): carátula, versiones, colaboración, índice, Student Outcome, cinco capítulos, conclusiones, bibliografía y anexos. | PDF |
-| Final Project Keynote | [Presentación](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb1.pptx) y [versión PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb1.pdf). | PPTX y PDF |
-| Individual Member Performance Report | [Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb1.docx) y [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb1.pdf), con responsabilidades y calificaciones individuales. | DOCX y PDF |
-| Landing Page actualizada | [Landing FríoTrack](https://friotracktb1bce6db1b.z22.web.core.windows.net/landing/). | Publicación Azure |
-| Primera Frontend Web Application | [Aplicación FríoTrack](https://friotracktb1bce6db1b.z22.web.core.windows.net/): Vue/PrimeVue, inicio de sesión y permisos por cuenta. | Publicación Azure |
-| Sprint 2 | Secciones 5.2.2.1–5.2.2.8: planificación, responsables, backlog, desarrollo, ejecución, servicios, despliegue y colaboración. | Incluido en el informe |
-| Videos | Enlaces institucionales del Anexo E y MP4 en el paquete de entrega. | Stream y MP4 |
-| Artefactos y proyectos complementarios | Código frontend/API/landing, prototipo, imágenes, fuentes de diagramas y evidencias de verificación en el ZIP complementario. | ZIP |
+| Documento | Enlace |
+| --- | --- |
+| Informe TB1 | [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-report-tb1.pdf) |
+| Presentación TB1 | [PowerPoint](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb1.pptx) · [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb1.pdf) |
+| Participación TB1 | [Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb1.docx) · [PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb1.pdf) |
 
 ## Anexo G. Registros de verificación
 
-| Record | Purpose |
+| Alcance | Evidencia |
 | --- | --- |
-| [Revisión de diagramas y reporte](assets/evidence/report-review-2026-11-11.json) | Integración de 22 diagramas, fuentes, comprobaciones y límites de la revisión del 11/11. |
-| [Observaciones del docente](assets/annexes/correcciones-docente-2026-11-11.md) | Trazabilidad de correcciones documentales y alcance de la revisión. |
-| [Colaboración al corte del 11/11](assets/evidence/report-collaboration-2026-11-11.json) | Historial real previo a esta revisión, por autor y fecha. |
-| [Revisión de fuentes del 10/11](assets/evidence/review-corrections-2026-11-10.json) | Comprobaciones locales y límites de la revisión anterior. |
-| [Current commits](assets/evidence/current-commits.json) | Metadatos del nuevo informe y del frontend integrado. |
-| [Repository verification](assets/evidence/repository-verification.json) | Pruebas, compilación y correspondencia del build frontend. |
-| [Static deployment](assets/evidence/azure-deployment.json) | Publicación conjunta de frontend y landing. |
-| [API deployment](assets/evidence/azure-api-deployment.json) | App Service, plan y configuración del servicio. |
-| [Published files](assets/evidence/azure-file-verification.json) | Comparación SHA-256 de los archivos públicos. |
-| [API HTTPS checks](assets/evidence/azure-api-verification.json) | Autenticación y autorización del servicio publicado. |
-| [Browser checks](assets/evidence/azure-browser-verification.json) | Login, aislamiento de cuenta, refresco y logout. |
-| [Sprint 4 en Trello](assets/evidence/tb2/trello-sprint4.json) | URLs reales, estados observados, responsables, estimaciones, aceptación y evidencias disponibles de S4-T13 a S4-T20. |
-| [Consistencia de publicación TB2](assets/evidence/tb2/release-consistency.json) | URLs públicas, Scalar, alcance de cuentas y límites de la revisión técnica. |
-| [Configuración SMTP en Azure](assets/evidence/tb2/smtp-azure-settings-1.png), [variables complementarias](assets/evidence/tb2/smtp-azure-settings-2.png) | Evidencia visual de las variables privadas del proveedor SMTP configuradas en App Service; los valores permanecen ocultos. |
-| [Comprobación SMTP](assets/evidence/tb2/smtp-verification.json) | Registro del equipo sobre recepción del correo y cambio de contraseña; excluye el enlace privado de recuperación. |
-| [Formulario de restablecimiento](assets/evidence/tb2/smtp-reset-form-en.png), [confirmación en español](assets/evidence/tb2/smtp-reset-success-es.png) | Recorrido completo del enlace de un solo uso y confirmación del cambio de contraseña. |
+| Pruebas de la API y PostgreSQL | [Resultados del cierre](assets/evidence/final/technical-verification.json) |
+| Publicación anterior | [Recibo del 30 de noviembre](assets/evidence/tb2-publication-2026-11-30/deployment.json) |
+| Validaciones y mejoras | [Observaciones y hallazgos](docs/tb2/validation-review.md) |
+| Arquitectura editable | [Fuentes y manifiesto](assets/architecture/current/README.md) |
+| Historial de releases | [Informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases) · [Landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases) · [SPA](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases) · [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases) |

@@ -59,7 +59,7 @@ for entry in manifest:
     diagram=ET.parse(architecture/entry['drawio']).getroot()
     assert diagram.tag=='mxfile' and len(diagram.findall('diagram'))==1, 'Invalid native editable: '+entry['id']
     assert (architecture/'fuentes'/f"{entry['id']}.json").is_file(), 'Missing model source: '+entry['id']
-    assert '/revision-2026-11-11/'+entry['id']+'.png' in text, 'Architecture view missing from report: '+entry['id']
+    assert asset.is_file(), 'Historical architecture asset missing: '+entry['id']
 results['architectureViews']=len(manifest)
 for n in (1,2,3,4):
     planning=text.split(f'#### 5.2.{n}.{1}. Sprint Planning {n}',1)[1].split(f'#### 5.2.{n}.2.',1)[0]
@@ -84,7 +84,7 @@ for entry in c4_manifest:
         asset=av2/(entry['id']+'.'+extension)
         assert hashlib.sha256(asset.read_bytes()).hexdigest()==digest, 'AV2 C4 source differs from manifest: '+entry['id']
     assert ET.parse(av2/(entry['id']+'.drawio')).getroot().tag=='mxfile', 'Invalid AV2 C4 editable'
-    assert 'assets/architecture/av2/'+entry['id']+'.svg' in text, 'AV2 C4 view missing from report'
+    assert (av2/(entry['id']+'.svg')).is_file(), 'Historical C4 view missing'
 schema=json.loads((av2/'schema.json').read_text(encoding='utf-8'))
 tables={t['table']:t for t in schema['tables']}
 assert len(tables)==len(schema['tables']), 'Duplicate AV2 table'
@@ -104,7 +104,16 @@ for entry in schema_manifest:
     assert ET.parse(asset).getroot().tag.endswith('svg'), 'Invalid AV2 SVG'
     editable=ET.parse(av2/entry['drawio']).getroot()
     assert editable.tag=='mxfile' and len(editable.findall('diagram'))==1, 'Invalid AV2 editable'
-    assert 'assets/architecture/av2/'+entry['svg'] in text, 'AV2 schema view missing from report'
+    assert asset.is_file(), 'Historical schema view missing'
+
+current=repo/'assets/architecture/current'
+for name in ('c4-context','c4-containers','c4-api-components','database-overview'):
+    assert 'assets/architecture/current/'+name+'.svg' in text, 'Current architecture view missing: '+name
+    assert ET.parse(current/(name+'.svg')).getroot().tag.endswith('svg'), 'Invalid current architecture SVG'
+    assert ET.parse(current/(name+'.drawio')).getroot().tag=='mxfile', 'Invalid current editable'
+current_schema=json.loads((current/'schema.json').read_text(encoding='utf-8'))
+assert len(current_schema['tables'])==19 and len(current_schema['foreignKeys'])==33, 'Current schema coverage is incomplete'
+assert 'subscription_orders' in current_schema['tables'], 'Payment persistence is missing'
 
 document_links=collections.Counter()
 supplemental_docs = {
