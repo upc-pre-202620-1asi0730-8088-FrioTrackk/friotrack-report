@@ -80,96 +80,55 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 
 ## Project Report Collaboration Insights
 
-### Entrega AV1
+La elaboración de FríoTrack reúne la investigación, el diseño, el desarrollo, la validación y la documentación realizados por el equipo. Los repositorios conservan los aportes originales, las revisiones y la integración de cada producto.
 
-El equipo distribuyó las actividades de investigación, requisitos, diseño e implementación. El registro de versiones conserva las responsabilidades de AV1; la incorporación posterior de los archivos al nuevo repositorio mantiene esa atribución.
-
-| Integrante | Responsabilidad registrada en AV1 |
+| Integrante actual | User Name |
 | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Startup Profile, Solution Profile, Lean UX, organización del informe y secciones de la landing. |
-| Bardales Rodriguez, Benjamin Elias | Arquitectura, diagramas, base de datos y mayor parte de la landing. |
-| Daga Chávez, Joaquín Leonardo | Historias y criterios de aceptación en Gherkin. |
-| Saavedra Flores, Rodrigo Andree | Capítulo V y apoyo al despliegue de la landing. |
-| Vera Solsol, Nayely Macarena | Impact Mapping, User Stories, Product Backlog y Trello. |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 |
+| Saavedra Flores, Rodrigo Andree | rodrigoxd67 |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 |
 
-### Entrega TB1
+| Integrante | Actividades y responsabilidades |
+| --- | --- |
+| Atauje Barreto, Alexander Sebastián | AV1: Startup Profile, Solution Profile, Lean UX y organización del informe. TB1: integración del Capítulo I, navegación y documentación del Sprint 2. AV2: integración de API relacional y SPA, pruebas, publicación y entrevistas de Farit e Irma. TB2: coordinación como Team Leader, revisión de los productos, planes y pagos simulados, términos PDF, arquitectura, evidencias técnicas y evaluación de participación. |
+| Saavedra Flores, Rodrigo Andree | AV1: configuración del desarrollo y apoyo al despliegue. TB1: Student Outcome, integración del Capítulo IV, acceso y API del frontend. AV2: fichas de validación y entrevista de Jari. TB2: mejoras de servicios y cuentas, documentación, revisión de SMTP, arquitectura, exposición y comunicación del equipo. |
+| Vera Solsol, Nayely Macarena | AV1: Impact Mapping, User Stories, Product Backlog y Trello. TB1: revisión de requisitos e índice del Capítulo III. AV2: Sprint Backlog 3, entrevista de Carol y publicación de About the Product. TB2: experiencia de acceso, revisión de productos, historias, consolidado de entrevistas y materiales audiovisuales. |
 
-El equipo activo está conformado por Alexander, Joaquín, Rodrigo y Nayely. Benjamin se retiró antes de esta entrega. La tabla refleja el corte de `main` de la captura de Contributors: **35 commits sin merges**, hasta la integración de `v2.0.0` (`fdd34cb`). Las correcciones posteriores de esta entrega se consultan en el historial de `develop` y `main`.
+Los aportes históricos de Benjamin Bardales y Joaquín Daga permanecen en el control de versiones y en las evidencias de las entregas en que participaron. El equipo activo del cierre está integrado por Alexander, Rodrigo y Nayely.
 
-| Integrante | Usuario de GitHub | Commits del informe (sin merges) | Evidencia |
-| --- | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c). |
-| Bardales Rodriguez, Benjamin Elias | Benja72312 | 0 | Retirado del equipo en TB1; sin participación en esta entrega. Se conservan sus aportes históricos de AV1. |
-| Daga Chávez, Joaquín Leonardo | Eshnikeee | 8 | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/369cc991c51dd2424aded38766728918bf27de71). |
-| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 13 | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d525d9e34c6469488dca96042e610adbd6739b6d). |
-| Vera Solsol, Nayely Macarena | Macaxprogram29 | 4 | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e). |
+| Producto | Repositorio | Registro de contribuciones |
+| --- | --- | --- |
+| Informe | [friotrack-report](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report) | [Contributors](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/graphs/contributors) |
+| Aplicación web | [friotrack-webapp](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp) | [Contributors](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/graphs/contributors) |
+| Landing Page | [friotrack-website](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website) | [Contributors](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/graphs/contributors) |
+| Servicios REST | [friotrack-platform](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform) | [Contributors](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/graphs/contributors) |
 
-La captura de GitHub Contributors y los metadatos del mismo corte se presentan en 5.2.2.8.
+### Entregas y sprints
 
-Los registros completos y sus fechas están en [current-commits.json](assets/evidence/current-commits.json). La integración de autenticación, API y configuración Azure se registra además en el [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). La evaluación individual corresponde al Team Leader y no se deduce de la cantidad de commits.
+| Sprint | Entrega | Alcance |
+| --- | --- | --- |
+| 1 | AV1 | Investigación, requisitos, diseño y primera landing. |
+| 2 | TB1, parcial | Primera aplicación web e integración de los flujos operativos. |
+| 3 | AV2 | Servicios REST, persistencia relacional, integración y validación. |
+| 4 | TB2, final | Ampliación funcional, calidad, publicación y comunicación del proyecto. |
 
-### Entrega AV2
+### Contribuciones del informe
 
-El equipo activo está conformado por Alexander, Joaquín, Rodrigo y Nayely. El corte de integración AV2 del **15/11/2026**, revisión `79146efe3777`, reúne **75 commits sin merges**, desde el **12/11/2026 a las 00:00 (hora de Perú)**. El [registro de colaboración](assets/evidence/av2/report-collaboration-integration-2026-11-15.json) conserva cada SHA, autor, fecha y asunto del corte. Las revisiones documentales posteriores se consultan en el historial. AV1 y TB1 mantienen sus cortes históricos.
+![GitHub Contributors de friotrack-report](assets/evidence/final/friotrack-report-contributors.png)
 
-| Integrante | Usuario de GitHub | Commits del informe (sin merges) | Evidencia |
-| --- | --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | 10 | Documentación de arquitectura relacional e integración del Sprint 3, evidencias de pruebas y despliegue, presentación base y entrevistas de Farit Santoyo e Irma Barreto. [f155aba](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/f155aba22acdcac35619b71eec3a5c4c4b3c6349), [1302fe8](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/1302fe84b55c663c7141ff0f4b1b44c6f52aeb82), [d94d6b2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d94d6b2d40ad222c7ed2b48b3a4824e341de629e) y [5e1b01f](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/5e1b01f02486babe7bf0f6157841252e63208f4b). |
-| Bardales Rodriguez, Benjamin Elias | Benja72312 | 0 | Retirado del equipo; sin participación registrada en AV2. Se conservan sus aportes históricos de AV1. |
-| Daga Chávez, Joaquín Leonardo | Eshnikeee | 16 | Entrevista de validación de Gustavo Honorio y 13 actualizaciones del Sprint 3: objetivo, alcance, aceptación, matriz, evidencias, videos e índice. [bdcdb8d](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/bdcdb8daf430f537f88c197cf22a71b0a2edd306), [0ce82e4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0ce82e43f328d011ebf5b91472341037fada465b) y [cbe1271](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/cbe1271dfe4f18a97e7e08d28a704ef17a4598e2). |
-| Saavedra Flores, Rodrigo Andree | rodrigoxd67 | 14 | Estandarización de fichas de validación, entrevista de Jari Hassan Syeda y 13 commits de revisión del informe: carátula, planificación, objetivos en español, matrices, backlogs, videos y registro de colaboración. [75b182b](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/75b182b2ce15bc9724b895666f9ad3f82f032cb9). |
-| Vera Solsol, Nayely Macarena | Macaxprogram29 | 35 | Incorporación de enlaces de About-the-Product, captura de Trello y actualización de tareas, estados, responsables y evidencias del Sprint Backlog 3; integración del backlog en el informe. [52a38f4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/52a38f43104b66ee7ffa36a8f7f599d888d406e8), [1e299b3](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/1e299b35314c6e1bd233ae23028b6e61493814da) y [6060878](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/60608781ab84deaf60fa7aca22abf596a221b270). |
+### Contribuciones de la aplicación web
 
-El [historial de develop](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/develop/) permite consultar autores, fechas y cambios. El conteo excluye merges y se limita al repositorio del informe. Las tareas de implementación conservan la atribución indicada en sus evidencias.
+![GitHub Contributors de friotrack-webapp](assets/evidence/final/friotrack-webapp-contributors.png)
 
-La implementación relacional y sus pruebas se registran en la [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf), la integración REST en el [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) y la preparación de reproductores en la [landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/36f206712d0952b41ad6b3e6893645d9a0fcc682), con autor registrado Alexander1Alexander2. Nayely realizó el video About-the-Product y su [configuración publicada en la landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/6f8e6a090ba20c3b4195d6acb598d2b46bb837fe). El conteo de la tabla comprende únicamente el repositorio del informe.
+### Contribuciones de la landing
 
-Los materiales complementarios del curso registran las lecciones [1 y 2 de Rodrigo](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/f16dd22e352c00c63a59d233447ec485d67266a1), [3 y 4 de Alexander](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/3f444b8412cb9a85cdc65a8aa5bc40c27b0ee90b), [5 y 6 de Nayely](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/45eca287f0a20839300a11967c5d4372612aea1a) y [7 y 8 de Joaquín](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/c2617b4f22c07bb8c098de7dae5489296bf9d1ef). Sus commits pertenecen al repositorio del curso y se consultan por separado.
+![GitHub Contributors de friotrack-website](assets/evidence/final/friotrack-website-contributors.png)
 
-El avance de las 30 tareas se presenta en [Sprint Backlog 3](#5233-sprint-backlog-3), las entrevistas en [5.3.2](#532-registro-de-entrevistas) y el video de producto en [5.4](#54-video-about-the-product). La evaluación individual corresponde al Team Leader y considera las responsabilidades y resultados de cada integrante.
+### Contribuciones de los servicios
 
-![Contribuciones del informe AV2 por integrante](assets/images/chapter-05/av2/report-collaboration-integration-2026-11-15.png)
+![GitHub Contributors de friotrack-platform](assets/evidence/final/friotrack-platform-contributors.png)
 
-*Gráfico del corte de integración `79146efe3777`: Alexander 10, Joaquín 16, Rodrigo 14 y Nayely 35. Fuente: historial Git del informe, excluidos merges.*
-
-### Corte técnico de TB2
-
-![Contribuciones al informe en el corte técnico de TB2](assets/evidence/tb2/report-collaboration.svg)
-
-El [registro por autor](assets/evidence/tb2/report-collaboration.json) identifica la revisión analizada y el conteo reproducible de commits sin merges. Incluye aportes históricos del informe. Los cambios del incremento se relacionan con sus productos en [Sprint 4](#524-sprint-4--tb2).
-
-### Colaboración en la revisión TB2 del 28 de noviembre
-
-![Contribuciones al informe en la revisión TB2](assets/evidence/tb2-quality/report-collaboration.svg)
-
-El [conteo reproducible por autor](assets/evidence/tb2-quality/report-collaboration.json) identifica la revisión fuente y conserva las contribuciones históricas. Los cambios de esta revisión se atribuyen mediante sus commits y PR; no se reasignan aportes entre integrantes.
-
-### Gráficos de colaboración del informe
-
-![Distribución de commits del informe FríoTrack al corte de TB1](assets/images/chapter-05/report-collaboration-corrected.png)
-
-El gráfico resume los **35 commits sin merges** del snapshot de `main` con corte `2026-10-08T23:20:54-05:00`, revisión `fdd34cb`: Alexander 10, Joaquín 8, Rodrigo 13 y Nayely 4. La fuente reproducible es [current-commits.json](assets/evidence/current-commits.json). Benjamin está retirado y no se incluye en la comparación del equipo activo. El gráfico no representa commits nuevos ni acredita una distribución equivalente entre productos.
-
-![Captura original de GitHub Contributors para report-friotrack](assets/images/chapter-05/github-contributors-tb1.png)
-
-*Captura histórica entregada por el equipo. [GitHub Contributors del informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/graphs/contributors). La colaboración de la siguiente iteración requiere aportes reales en cada repositorio.*
-
-### Corte de revisión del 11 de noviembre de 2026
-
-![Commits del reporte por autor y fecha al corte previo a esta revisión](assets/images/chapter-05/report-collaboration-2026-11-11.png)
-
-El corte reproducible anterior a esta revisión es `02022660eb5954dd0ead0ef5f33d39c1db45b02e`: **43 commits sin merges**, con Alexander 16, Rodrigo 15, Joaquín 8 y Nayely 4. El [registro por autor y fecha](assets/evidence/report-collaboration-2026-11-11.json) permite contrastar el gráfico. Este corte incluye correcciones posteriores a TB1; no se mezcla con el snapshot histórico de 35 commits ni acredita aportes equivalentes entre productos. Los commits de la presente revisión se consultan en el historial posterior a ese corte.
-
-El [seguimiento de observaciones del docente](assets/annexes/correcciones-docente-2026-11-11.md) relaciona cada corrección con su sección y presenta las evidencias y el alcance de cada revisión.
-
-### Organización del informe
-
-La carátula y el informe completo se mantienen en Markdown dentro de este `README.md`. Los capítulos, imágenes y anexos se integran sobre la rama existente `develop`; `main` contiene la versión publicada. El índice usa anclas internas y funciona en ambas ramas y en la etiqueta de entrega.
-
-- [Organización FríoTrack](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk)
-- [Informe en develop](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/tree/develop)
-- [Informe en main](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/tree/main)
-- [Historial del informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/develop/)
+Las cuatro capturas corresponden al corte acumulado compartido por el equipo para el cierre. Cada gráfico pertenece al repositorio indicado; sus conteos no representan aportes exclusivos de un sprint. Los [commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/main/) y los [Pull Requests](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/pulls?q=is%3Apr+is%3Amerged) permiten consultar los cambios y sus autores. Las capturas de ramas y commits de los cuatro productos se reúnen en el Anexo B.
 
 ## Contenido
 
@@ -287,6 +246,8 @@ La carátula y el informe completo se mantienen en Markdown dentro de este `READ
 
 ## Student Outcome
 
+<a id="liderazgo-compartido-en-av2"></a>
+
 ### ABET – EAC - Student Outcome 5
 
 El curso contribuye al cumplimiento del Student Outcome ABET:
@@ -295,65 +256,14 @@ ABET – EAC - Student Outcome 5
 
 Criterio: La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.
 
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
-
-#### Liderazgo compartido
-
-| Integrante | AV1: responsabilidades registradas | TB1: acciones y evidencia |
-| --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Startup Profile, Lean UX y coordinación del informe. | Capítulo I, navegación e integración del Capítulo V. [5875269](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/58752691c08a90ce27e2d2cf3c8ca0cb5b10565c) |
-| Bardales Rodriguez, Benjamin Elias | Arquitectura, diseño y desarrollo de landing. | Retirado del equipo en TB1; sus aportes de AV1 permanecen en el registro histórico. |
-| Daga Chávez, Joaquín Leonardo | Especificación de historias y Gherkin. | Capítulo II, entrevistas, fotografías y enlaces de video. [369cc99](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/369cc991c51dd2424aded38766728918bf27de71) |
-| Saavedra Flores, Rodrigo Andree | Configuración de desarrollo y despliegue de landing. | Portada, Student Outcome e incorporación del Capítulo IV; integración de acceso/API en frontend. [d525d9e](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/d525d9e34c6469488dca96042e610adbd6739b6d) |
-| Vera Solsol, Nayely Macarena | Impact Mapping, historias, backlog y Trello. | User Stories, Impact Mapping, Product Backlog e índice del Capítulo III. [3cc5e02](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/3cc5e023893f00728f4a7d80ea836a7c0451247e) |
-
-La distribución por capítulos mantiene el liderazgo por especialidad. La integración enlaza la investigación y los requisitos con el diseño y con una versión publicada de la aplicación. El historial distingue la elaboración inicial de los artefactos y su incorporación al nuevo informe.
-
-#### Colaboración, metas y cumplimiento de objetivos
-
-| Integrante | Aporte al objetivo de TB1 | Resultado documentado |
-| --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Consolidar propuesta, alcance y estructura del trabajo. | Capítulo I e integración de la documentación del Sprint 2. |
-| Bardales Rodriguez, Benjamin Elias | Sin asignación en TB1 por retiro del integrante. | Retirado en TB1, sin actividades asignadas en Sprint 2. Evaluación individual: 00. |
-| Daga Chávez, Joaquín Leonardo | Mantener la investigación y sus fuentes en el informe. | Capítulo II, nuevas fotografías y actualización de enlaces de entrevistas. |
-| Saavedra Flores, Rodrigo Andree | Integrar el producto y sus evidencias de ejecución. | Autenticación, API, despliegue Azure y documentación de validación en el repositorio frontend. |
-| Vera Solsol, Nayely Macarena | Relacionar necesidades, historias y prioridades. | Capítulo III con Impact Mapping y Product Backlog. |
-
-La entrega técnica ofrece una aplicación accesible desde Azure, el informe consolidado y la exposición del equipo. El Participant Performance Report del Anexo A registra las responsabilidades y calificaciones individuales. Las reuniones del sprint se describen en 5.2.2.1; sus actas formales no están adjuntas.
-
-#### Liderazgo compartido en AV2
-
-| Integrante | AV2: responsabilidades registradas | AV2: acciones y evidencia |
-| --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Integración técnica de API, persistencia relacional, SPA y documentación del incremento. | Implementó los flujos relacionales, integró el contrato REST y documentó pruebas, despliegue y entrevistas. [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/commit/8c31d6284ef94c4b857b97392cf25eb744b0e4bf), [frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) e [informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/f155aba22acdcac35619b71eec3a5c4c4b3c6349). |
-| Bardales Rodriguez, Benjamin Elias | Sin asignación en AV2 por retiro del integrante. | Sus aportes de AV1 permanecen en el registro histórico; no se le atribuyen actividades del Sprint 3. |
-| Daga Chávez, Joaquín Leonardo | Validación con un participante del segmento Cliente de Carga y preparación de las lecciones 7 y 8. | Documentó la entrevista de Gustavo Honorio, la captura, la autorización y el enlace de la grabación. [0ce82e4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0ce82e43f328d011ebf5b91472341037fada465b). |
-| Saavedra Flores, Rodrigo Andree | Organización de registros de validación, documentación de una entrevista y preparación de las lecciones 1 y 2. | Estandarizó las fichas e incorporó la entrevista de Jari Hassan Syeda con su evidencia fotográfica. [75b182b](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/75b182b2ce15bc9724b895666f9ad3f82f032cb9). |
-| Vera Solsol, Nayely Macarena | Revisión de historias y backlog, organización de Trello, validación, lecciones 5 y 6 y comunicación del producto. | Actualizó el Sprint Backlog 3, incorporó su captura y evidencias, registró la entrevista de Carol Solsol, realizó About-the-Product y publicó sus enlaces en el informe y la landing. [Backlog](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/60608781ab84deaf60fa7aca22abf596a221b270), [video](#54-video-about-the-product) y [landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/6f8e6a090ba20c3b4195d6acb598d2b46bb837fe). |
-
-El equipo distribuyó la integración técnica, la investigación con usuarios, la documentación y la presentación del producto. Las fichas de validación conservan los comentarios de los participantes y su alcance. Las asignaciones pendientes del Sprint 3 se distinguen de los aportes ya documentados.
-
-#### Colaboración, metas y cumplimiento de objetivos en AV2
-
-| Integrante | Aporte al objetivo de AV2 | Resultado documentado |
-| --- | --- | --- |
-| Atauje Barreto, Alexander Sebastián | Integrar los recorridos de envíos con persistencia y acceso por perfil, y preparar una versión para validación. | API con EF Core/PostgreSQL, SPA integrada, evidencias de pruebas y publicación, y entrevistas de Farit Santoyo e Irma Barreto. Secciones 5.2.3.4–5.2.3.7 y 5.3.2. |
-| Bardales Rodriguez, Benjamin Elias | Sin actividades asignadas en AV2 por retiro del integrante. | Sin resultados de AV2 atribuidos; se mantiene su participación histórica de AV1. |
-| Daga Chávez, Joaquín Leonardo | Recoger la perspectiva de una bodega receptora sobre la propuesta de FríoTrack. | Entrevista AV2-L02 con opiniones sobre seguimiento, alertas y recepción de productos. El registro distingue la reacción verbal a la landing de una prueba de tareas en la aplicación. |
-| Saavedra Flores, Rodrigo Andree | Facilitar la revisión conjunta de las entrevistas y recoger oportunidades de mejora. | Fichas de validación uniformes y entrevista AV2-L03 de Jari Hassan Syeda, con comentarios sobre claridad de botones y consulta de información. |
-| Vera Solsol, Nayely Macarena | Relacionar historias, tareas y estados del sprint, y comunicar el funcionamiento del producto. | Registro histórico de 30 tareas y captura de Trello en 5.2.3.3; [entrevista de Carol Solsol](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commit/0f7c77ecaa913d249fba7e01fa78cda9c792d024); [materiales y prácticas de las lecciones 5 y 6](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/html-css-course-blackstartup/commit/45eca287f0a20839300a11967c5d4372612aea1a); About-the-Product en 5.4 e integración en la landing. |
-
-El corte histórico del Sprint Backlog 3 al 15/11/2026 se conserva junto con la captura del tablero. El cierre documental del 26/11/2026 relaciona **28 tareas terminadas en Done** con sus evidencias de implementación, revisión y publicación. La ampliación de las sesiones de Coordinador Logístico y el seguimiento del tablero se registran separadamente en [5.2.3.3](#5233-sprint-backlog-3).
-
-
-### Evidencias del equipo en el cierre del proyecto
+En el siguiente cuadro se describen las acciones realizadas por cada integrante y las conclusiones del grupo que sustentan el logro del Student Outcome 5.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | --- | --- | --- |
-| Trabaja en equipo para proporcionar liderazgo en forma conjunta. | Atauje Barreto, Alexander Sebastián: coordinó la integración de API, SPA y reporte, verificó los accesos y documentó las entrevistas de Farit e Irma. Saavedra Flores, Rodrigo Andree: integró mejoras de servicios, administración de cuentas, documentación y publicación. Vera Solsol, Nayely Macarena: contribuyó a requisitos, experiencia de acceso, validaciones y materiales del producto. Los PR y commits se reúnen en las evidencias de colaboración del Sprint 4. | La distribución de responsabilidades permitió integrar los productos mediante revisiones compartidas. El liderazgo se relaciona con aportes verificables y decisiones de integración. |
-| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos. | Atauje Barreto, Alexander Sebastián: vinculó historias, implementación y pruebas; coordinó la revisión por perfiles y emitió la evaluación de participación. Saavedra Flores, Rodrigo Andree: aportó al seguimiento del tablero, comprobación de SMTP, exposición y comunicación del equipo. Vera Solsol, Nayely Macarena: organizó las sesiones y el consolidado de entrevistas, mantuvo historias y participó en la revisión de los productos. Los tres integrantes participan en la exposición y el About-the-Team enlazados en el Anexo E. | El objetivo compartido organiza las tareas del sprint. Las pruebas verifican las reglas técnicas y los videos conservan las experiencias de usuarios y equipo. La validación registrada comprende dos coordinadores y tres clientes; la cantidad y modalidad de cada sesión se conservan en sus fichas. |
+| Trabaja en equipo para proporcionar liderazgo en forma conjunta. | Atauje Barreto, Alexander Sebastián<br>AV1: orientó la definición de la startup, problemática y Lean UX y coordinó la estructura del informe.<br>TB1: integró la propuesta y el Capítulo V con los recorridos de la aplicación.<br>AV2: coordinó la integración de API, PostgreSQL y SPA y documentó pruebas y publicación.<br>TB2: asumió la coordinación de la entrega, integró la revisión técnica y los planes de demostración y preparó las evidencias de arquitectura y calidad.<br><br>Saavedra Flores, Rodrigo Andree<br>AV1: apoyó la configuración del desarrollo y la publicación de la landing.<br>TB1: aportó al Student Outcome, diseño y conexión de acceso y API.<br>AV2: organizó las fichas de validación e incorporó la entrevista de Jari.<br>TB2: contribuyó a servicios y administración de cuentas, revisó contratos y publicación y participó en la presentación del equipo.<br><br>Vera Solsol, Nayely Macarena<br>AV1: organizó Impact Mapping, historias y prioridades del backlog.<br>TB1: mantuvo los requisitos y la estructura del Capítulo III.<br>AV2: gestionó el Sprint Backlog 3 y los materiales del producto y registró la entrevista de Carol.<br>TB2: aportó a la experiencia de acceso y revisión de los productos, organizó el consolidado y participó en la comunicación del proyecto. | AV1: la distribución por áreas permitió relacionar necesidades, requisitos y diseño.<br><br>TB1: el trabajo por responsabilidades conectó la documentación con la primera aplicación publicada.<br><br>AV2: la coordinación articuló los servicios con la SPA y la persistencia relacional.<br><br>TB2: los aportes de los tres integrantes se integraron mediante ramas, commits y Pull Requests. El liderazgo compartido se refleja en la responsabilidad sobre los productos y en la revisión del objetivo común. [Evidencias de colaboración](#project-report-collaboration-insights). |
+| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos. | Atauje Barreto, Alexander Sebastián<br>AV1: compartió los artefactos de Lean UX para orientar el alcance.<br>TB1: integró las secciones del informe y sus enlaces de ejecución.<br>AV2: preparó los recorridos por perfil y registró las entrevistas de Farit e Irma.<br>TB2: relacionó historias, tareas, pruebas y despliegue, actualizó el seguimiento del tablero y emitió la evaluación individual como Team Leader.<br><br>Saavedra Flores, Rodrigo Andree<br>AV1: colaboró en la preparación del entorno de trabajo.<br>TB1: coordinó la conexión del frontend y la documentación de sus evidencias.<br>AV2: uniformó fichas y compartió las observaciones de validación.<br>TB2: contribuyó a la revisión de los servicios, correo y documentación y participó en la exposición y el About the Team.<br><br>Vera Solsol, Nayely Macarena<br>AV1: ayudó a establecer objetivos y prioridades mediante historias y Trello.<br>TB1: mantuvo la trazabilidad entre necesidades y requisitos.<br>AV2: actualizó tareas, estados y evidencias del sprint y publicó los materiales del producto.<br>TB2: consolidó las cinco entrevistas, mantuvo las historias y participó en la revisión y comunicación de los productos. | AV1: los resultados de investigación sirvieron de entrada al diseño.<br><br>TB1: las metas y responsabilidades facilitaron la integración de la aplicación y sus evidencias.<br><br>AV2: las pruebas y los registros de validación permitieron identificar mejoras de interfaz y reporte.<br><br>TB2: el tablero organiza el trabajo por sprint y conserva estados y responsables. Los videos, hallazgos y pruebas permiten contrastar los resultados. Las cinco sesiones registradas comprenden dos coordinadores y tres clientes; el estudio conserva el perfil y la modalidad observados. [Sprint 4](#524-sprint-4--tb2), [validaciones](#53-validation-interviews) y [evaluación](#anexo-a-participant-performance-report). |
 
-Los registros de AV1, TB1 y AV2 anteriores conservan las acciones de sus participantes. El equipo activo del cierre está formado por Alexander, Rodrigo y Nayely. La [evaluación del Team Leader](#anexo-a-participant-performance-report) asigna 20/20 a cada integrante.
+El equipo activo del cierre está formado por Alexander, Rodrigo y Nayely. Las acciones de integrantes de entregas anteriores se conservan en sus registros históricos.
 
 # Capítulo I: Introducción
 
@@ -1309,7 +1219,7 @@ El orden prioriza la operación del envío y su cadena de frío, continúa con a
 
 ## Referencia y Enlace Público
 - **Herramienta de gestión:** Trello
-- **URL Pública del Product Backlog:** https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack
+- **URL Pública del Product Backlog:** https://trello.com/b/6qrvOukt/blackstartup-friotrack
 
 ## Captura de pantalla
 <div align="center">
@@ -2943,23 +2853,49 @@ La aplicación web estática entrega la landing y el bundle de la SPA; Vue se ej
 
 ### 4.6.4. Software Architecture Component Diagrams
 
-La API combina recursos REST y controllers por contexto. Los servicios de aplicación autorizan por organización y perfil. Las entidades protegen las reglas de envíos, recursos, alertas y órdenes. `FrioTrackDbContext` mantiene las transacciones, relaciones y restricciones; los adaptadores de SMTP y PDF atienden integraciones específicas.
+#### 4.6.4.1. Componentes de la API REST
 
-![C4 nivel 3: componentes de la API](assets/architecture/current/c4-api-components.svg)
+La API ASP.NET Core combina recursos REST y controllers por contexto. Los servicios de aplicación autorizan por empresa y perfil. Las entidades protegen las reglas de envíos, recursos, alertas y órdenes. FrioTrackDbContext mantiene las transacciones, relaciones y restricciones; los adaptadores SMTP y PDF implementan puertos de aplicación.
 
-Las operaciones de reserva previenen solapamientos y utilizan control de versión. Los pagos son simulados: el catálogo determina el importe, las órdenes se aíslan por empresa y un resultado aprobado conserva su vigencia ante solicitudes repetidas. Los informes y comprobantes PDF requieren autorización; los términos y condiciones son de consulta pública.
+![C4 nivel 3: componentes de la API REST](assets/architecture/current/c4-api-components.svg)
 
-La SPA conserva los contextos de envíos, monitoreo, flota, alertas, identidad, suscripciones y componentes compartidos. Los casos de uso consumen el puerto de aplicación y su adaptador REST; el router y la API controlan el acceso de cada perfil.
+Las reservas previenen solapamientos y utilizan control de versión. SubscriptionService determina los importes del catálogo y conserva las órdenes por empresa; la aprobación simulada es idempotente. Los informes y comprobantes PDF requieren autorización. Los términos y condiciones son públicos.
 
-#### 4.6.4.3. Fuentes y trazabilidad
+#### 4.6.4.2. Distribución por contextos y capas
 
-Las [fuentes vigentes de los diagramas](assets/architecture/current/README.md) incluyen SVG, JSON y editables diagrams.net. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva las versiones anteriores sin sustituir el diseño actual.
+Shipment Management, Monitoring, Fleet, Alert and Reporting, Billing e IAM pertenecen a un único despliegue. RelationalWorkspaceService coordina las operaciones que relacionan varios agregados. El diagrama muestra la distribución actual y las dependencias entre interfaces, aplicación, dominio e infraestructura.
+
+![Componentes del backend organizados por contexto y capa](assets/architecture/current/c4-domain-layers.svg)
+
+Detalle de los contextos operativos.
+
+![Detalle de componentes de envíos, monitoreo y flota](assets/architecture/current/c4-domain-core.svg)
+
+Detalle de alertas, suscripciones e identidad.
+
+![Detalle de componentes de alertas, suscripciones e identidad](assets/architecture/current/c4-domain-support.svg)
+
+#### 4.6.4.3. Componentes de la aplicación web
+
+App.vue y el router organizan los recorridos por perfil. Las vistas Vue consumen los casos de uso y el estado de workspace mediante su puerto de aplicación. RestWorkspaceGateway implementa el acceso HTTP, incorpora la sesión y gestiona respuestas y descargas. MapPanel consulta teselas de OpenStreetMap.
+
+![C4 nivel 3: componentes de la aplicación Vue](assets/architecture/current/c4-spa-components.svg)
+
+#### 4.6.4.4. Componentes de la Landing Page
+
+El sitio estático presenta la propuesta, beneficios, corredores y planes. Los módulos JavaScript implementan navegación, idioma, videos y contacto. El formulario utiliza el recurso comercial de la API, mientras los enlaces por perfil abren la aplicación y sus planes de demostración.
+
+![C4 nivel 3: componentes de la Landing Page](assets/architecture/current/c4-landing-components.svg)
+
+#### 4.6.4.5. Fuentes y trazabilidad
+
+Las [fuentes vigentes](assets/architecture/current/README.md) incluyen SVG, JSON y editables diagrams.net. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva los diagramas de diseño anteriores.
 
 ## 4.7. Software Object-Oriented Design
 
 ### 4.7.1. Class Diagrams
 
-El modelo táctico **objetivo del backend** distingue raíces de agregado, entidades, objetos de valor, repositorios y eventos. Cada raíz protege sus invariantes y controla sus entidades internas. Las referencias entre agregados se mantienen por ID; los repositorios corresponden a raíces y no a cada tabla. El modelo no describe clases tipadas ya implementadas en la API JSON.
+El modelo táctico **objetivo del backend** distingue raíces de agregado, entidades, objetos de valor, repositorios y eventos. Cada raíz protege sus invariantes y controla sus entidades internas. Las referencias entre agregados se mantienen por ID; los repositorios corresponden a raíces y no a cada tabla. El modelo táctico se contrasta con las clases C# de la implementación actual; los eventos y adaptadores físicos previstos se identifican como evolución del diseño.
 
 #### 4.7.1.1. Shipment Management
 
@@ -2989,7 +2925,7 @@ El modelo táctico **objetivo del backend** distingue raíces de agregado, entid
 
 ![Figura 4.102. Modelo DDD del contexto genérico IAM, presentado al final](assets/images/chapter-04/revision-2026-11-11/16-uml-iam.png)
 
-`UserAccount` administra `PasswordResetToken`; `Organization` es otra raíz. Los demás contextos reciben identificadores y permisos mediante contratos. Recuperación con token de uso único, bloqueo por cuenta y aislamiento por empresa pertenecen al diseño previsto. La API TB1 mantiene sesiones con token opaco y no acredita recuperación por correo.
+`UserAccount` administra `PasswordResetToken`; `Organization` es otra raíz. Los demás contextos reciben identificadores y permisos mediante contratos. La implementación actual utiliza sesiones con token opaco, aislamiento por empresa y recuperación por SMTP mediante un token de un uso y vencimiento de 15 minutos. El almacén JSON de TB1 se conserva como antecedente explícito.
 
 #### 4.7.1.6. Correspondencia con el código y los datos
 
@@ -3150,7 +3086,7 @@ Alexander aportó la propuesta y la estructura del informe; Benjamin, arquitectu
 
 #### 5.2.1.3. Sprint Backlog 1
 
-El Sprint 1 se concentra en la propuesta, los corredores propuestos, el contacto y las preguntas frecuentes de la landing. El objetivo incluye criterios de revisión de contenido, idiomas y contacto; el receptor comercial no está configurado en este corte. La captura del tablero disponible es el antecedente del [Product Backlog en Trello](https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack), no una validación actual de los estados regularizados.
+El Sprint 1 se concentra en la propuesta, los corredores propuestos, el contacto y las preguntas frecuentes de la landing. El objetivo incluye criterios de revisión de contenido, idiomas y contacto; el receptor comercial no está configurado en este corte. La captura del tablero disponible es el antecedente del [Product Backlog en Trello](https://trello.com/b/6qrvOukt/blackstartup-friotrack), no una validación actual de los estados regularizados.
 
 ![Tablero disponible como antecedente del Sprint 1](assets/images/chapter-03/cap_trello.png)
 
@@ -3251,7 +3187,7 @@ Alexander coordina la integración del informe; Joaquín mantiene la investigaci
 
 El Sprint 2 vincula las historias del catálogo con tareas de implementación y revisión separadas. Los 75 SP de las 20 historias de la aplicación se contabilizan una sola vez; US31 aporta 2 SP de la actualización de landing y US25 conserva 3 SP sin aceptación registrada. Las tareas de soporte no agregan SP. La descomposición en tareas no aumenta los puntos de una historia.
 
-El [tablero público en Trello](https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack) y la captura siguiente son la evidencia disponible. Se requiere una captura específica y actual del Sprint 2 para confirmar los estados de esta regularización.
+El [tablero público en Trello](https://trello.com/b/6qrvOukt/blackstartup-friotrack) y la captura siguiente son la evidencia disponible. Se requiere una captura específica y actual del Sprint 2 para confirmar los estados de esta regularización.
 
 ![Tablero disponible como antecedente; no certifica los estados regularizados de Sprint 2](assets/images/chapter-03/cap_trello.png)
 
@@ -3510,7 +3446,7 @@ La lámina 13 de la presentación AV2 atribuye a Rodrigo un aporte al tablero de
 
 El Sprint 3 permitió programar y supervisar envíos refrigerados y consultar las entregas asignadas a cada cliente. El cierre documental del 26/11/2026 relaciona las tareas terminadas con sus entregables y pruebas. Las estimaciones corresponden a unidades de trabajo de entre 4 y 8 horas.
 
-**Tablero:** [BlackStartup – FríoTrack en Trello](https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack).
+**Tablero:** [BlackStartup – FríoTrack en Trello](https://trello.com/b/6qrvOukt/blackstartup-friotrack).
 
 ![Tablero de trabajo del Sprint 3 al 15 de noviembre de 2026](assets/images/chapter-05/Tablero-Trello-Sprint-3.png)
 
@@ -3537,6 +3473,7 @@ El Sprint 3 permitió programar y supervisar envíos refrigerados y consultar la
 | US26 / US30 | US26: Casos de éxito y testimonios; US30: Gestión de multi-idioma (i18n) | S3-T17 | Preparar landing y videos publicados | Ajustar el idioma inicial y preparar los reproductores opcionales. La publicación de cada video se registra por separado. | 6 | Alexander Sebastián Atauje Barreto | Done | [Videos integrados en la landing](#54-video-about-the-product) |
 | Soporte | Despliegue de servicios | S3-T18 | Publicar API y base relacional | Aplicar migraciones y publicar servicio en recursos autorizados preservando datos. | 8 | Alexander Sebastián Atauje Barreto | Done | [Publicación de servicios](#5237-software-deployment-evidence-for-sprint-review) |
 | US31 / Soporte | US31: Planes y acceso desde la Landing | S3-T19 | Publicar frontend y landing | Actualizar archivos públicos y verificar hashes y recorridos de entrada. | 4 | Alexander Sebastián Atauje Barreto | Done | [Frontend y landing públicos](#5237-software-deployment-evidence-for-sprint-review) |
+| Soporte | Seguimiento del tablero | S3-T20 | Organizar tablero y trazabilidad | Alinear tarjetas, estados, estimaciones y evidencias con el cierre del sprint. | 4 | Alexander Sebastián Atauje Barreto | Done | [Captura actual](assets/evidence/final/trello-sprint3-current.jpg) |
 | Soporte | Preparación de validación | S3-T21 | Preparar sesiones de validación | Preparar tareas y cuentas de demostración, identificar la versión y coordinar las sesiones con los segmentos. | 4 | Alexander Sebastián Atauje Barreto | Done | [Protocolo y sesiones documentadas](#53-validation-interviews) |
 | Soporte | Validación del cliente | S3-T23 | Registrar validación del cliente | Registrar las tres sesiones disponibles del segmento Cliente de Carga y sus enlaces de evidencia. | 8 | Joaquín Leonardo Daga Chávez | Done | [Tres sesiones de Cliente de Carga](#532-registro-de-entrevistas) |
 | Soporte | Evaluación de usabilidad | S3-T24 | Evaluar hallazgos y priorizar mejoras | Aplicar el Anexo D a las sesiones; registrar hallazgo, severidad, principio, captura y recomendación. | 8 | Rodrigo Andree Saavedra Flores | Done | [Hallazgos de usabilidad](#533-evaluaciones-según-heurísticas) |
@@ -3547,7 +3484,7 @@ El Sprint 3 permitió programar y supervisar envíos refrigerados y consultar la
 | Soporte | Documentación de entrega | S3-T29 | Integrar reporte y presentación AV2 | Integrar el informe acumulativo y la presentación AV2 con las evidencias de la entrega. | 8 | Alexander Sebastián Atauje Barreto | Done | [Entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0-av2.5) |
 | Soporte | Preparación de entrega | S3-T30 | Revisar y empaquetar la entrega | Publicar el PDF del informe y el archivo complementario de la entrega AV2 con nomenclatura uniforme. | 6 | Alexander Sebastián Atauje Barreto | Done | [Archivos de la entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0-av2.5) |
 
-El registro S3-T22 conserva las dos sesiones de Coordinador Logístico en [5.3.2](#532-registro-de-entrevistas); la ampliación a un tercer participante se incorpora al siguiente ciclo de validación. El registro S3-T20 conserva el seguimiento del tablero histórico. La publicación de un video y la ejecución de una entrevista se distinguen de su evaluación de contenido en las secciones 5.3, 5.4 y 5.5.
+El registro S3-T22 conserva las dos sesiones de Coordinador Logístico en [5.3.2](#532-registro-de-entrevistas); la ampliación a un tercer participante se incorpora al siguiente ciclo de validación. S3-T20 se cerró con la actualización efectiva del tablero del 01/12/2026; Sprint 3 presenta 29 tareas en Done y S3-T22 continúa en In Process. La publicación de un video y la ejecución de una entrevista se distinguen de su evaluación de contenido en las secciones 5.3, 5.4 y 5.5.
 
 **Evidencias de trabajo**
 
@@ -3710,12 +3647,12 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 | Despliegue | S4-T12 | Publicar el incremento | 8 | Alexander Sebastián Atauje Barreto | Done | [Recibo de publicación](assets/evidence/tb2-quality/deployment.json) |
 | US21 / US25 | S4-T13 | Conectar proveedor de correo | 4 | Equipo BlackStartup | To Review | [Solicitud comercial aceptada por SMTP](assets/evidence/tb2-publication-2026-11-30/contact-verification.json). |
 | Gestión | S4-T14 | Actualizar tablero del sprint | 4 | Equipo BlackStartup | To Do | [Registro de tarjetas](assets/evidence/tb2/trello-sprint4.json); [Captura actual del tablero](assets/evidence/final/trello-sprints.png). |
-| Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | To Do | Sesiones y fichas reales |
+| Validación | S4-T15 | Registrar validación del incremento | 8 | Equipo BlackStartup | In Process | Sesiones y fichas reales |
 | Comunicación | S4-T16 | Publicar About-the-Product final | 6 | Equipo BlackStartup | Done | [YouTube](https://www.youtube.com/watch?v=UcrAfD1u2oQ) y [Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQDJgv430TJASqfYvyDfAmvdAd8A5Xp7ZTLwFOv7yuD3ozg?e=HworH6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | Done | [Stream](https://upcedupe-my.sharepoint.com/personal/u20241d811_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20241d811%5Fupc%5Fedu%5Fpe%2FDocuments%2Ffrio%2Dtrack%2Dabout%2Dthe%2Dteam%2Emp4) y [YouTube](https://www.youtube.com/watch?v=jszhDuml0hE) |
-| Sustentación | S4-T18 | Preparar presentación y exposición TB2 | 8 | Equipo BlackStartup | Done | [Exposición en Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCQUzInrkySTYOUexZT21yTAX5eSvBjSvcwTCkmiOS-VYg?e=TWgQmn) |
-| Participación | S4-T19 | Evaluar participación TB2 | 4 | Equipo BlackStartup | Done | [Evaluación del Team Leader](#anexo-a-participant-performance-report) |
-| Entrega | S4-T20 | Cerrar documentos y exportaciones | 6 | Equipo BlackStartup | To Do | Exportaciones finales |
+| Colaboración | S4-T17 | Publicar About-the-Team final | 6 | Equipo BlackStartup | To Review | [Stream](https://upcedupe-my.sharepoint.com/personal/u20241d811_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20241d811%5Fupc%5Fedu%5Fpe%2FDocuments%2Ffrio%2Dtrack%2Dabout%2Dthe%2Dteam%2Emp4) y [YouTube](https://www.youtube.com/watch?v=jszhDuml0hE) |
+| Sustentación | S4-T18 | Preparar presentación y exposición TB2 | 8 | Equipo BlackStartup | To Review | [Exposición en Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCQUzInrkySTYOUexZT21yTAX5eSvBjSvcwTCkmiOS-VYg?e=TWgQmn) |
+| Participación | S4-T19 | Evaluar participación TB2 | 4 | Equipo BlackStartup | To Review | [Evaluación del Team Leader](#anexo-a-participant-performance-report) |
+| Entrega | S4-T20 | Cerrar documentos y exportaciones | 6 | Equipo BlackStartup | In Process | Exportaciones finales |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -4304,29 +4241,24 @@ Alexander Sebastián Atauje Barreto es el Team Leader. La evaluación del cierre
 | Términos y privacidad | Aplicación web | [Consulta y descarga PDF](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/terms) |
 | Términos y privacidad | GitHub Pages | [Español, PDF](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/assets/legal/friotrack-terms-and-conditions-es.pdf) · [English, PDF](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/assets/legal/friotrack-terms-and-conditions-en.pdf) |
 
-### Cuentas de demostración para revisión académica
-
-| Segmento | Perfil | Username | Password | Acceso |
-| --- | --- | --- | --- | --- |
-| 1 | Coordinador Logístico | `coordinador.demo@friotrack.example` | `pepi123` | [Entrar como coordinador](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
-| 2 | Cliente de Carga | `cliente.demo@friotrack.example` | `123pepi` | [Entrar como cliente](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
-
-Las cuentas se utilizan exclusivamente con datos de demostración. El servidor determina el perfil y sus permisos. El flujo de planes permite simular tarjeta, Yape o transferencia; no realiza cargos y los comprobantes no tienen valor fiscal.
-
 ## Anexo D. Tablero, diseño e investigación
 
 | Recurso | Herramienta | Enlace |
 | --- | --- | --- |
-| Product Backlog y sprints | Trello | [BlackStartup – FríoTrack](https://trello.com/b/6qrvOukt/blackstartup-fr%C3%ADotrack) |
-| Tablero, vista general | Captura del equipo | [Captura](assets/evidence/final/trello-overview.png) |
-| Tablero, sprints 3 y 4 | Captura del equipo | [Captura](assets/evidence/final/trello-sprints.png) |
+| Product Backlog y sprints | Trello | [BlackStartup – FríoTrack](https://trello.com/b/6qrvOukt/blackstartup-friotrack) |
+| Sprint 3, estado actualizado | Trello, 01/12/2026 | [Captura](assets/evidence/final/trello-sprint3-current.jpg) |
+| Sprint 4, estado actualizado | Trello, 01/12/2026 | [Captura](assets/evidence/final/trello-sprint4-current.jpg) |
 | Diagramas de dominio | Miro | [Tablero de diseño](https://miro.com/app/board/uXjVEOi9gbM=/) |
 | Diseño de interfaz | Figma | [Archivo de diseño](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv) |
 | Arquitectura C4 | SVG y diagrams.net | [Contexto](assets/architecture/current/c4-context.svg) · [Contenedores](assets/architecture/current/c4-containers.svg) · [Componentes](assets/architecture/current/c4-api-components.svg) |
 | Modelo relacional | PostgreSQL y diagrams.net | [Diagrama](assets/architecture/current/database-overview.svg) · [Catálogo](assets/architecture/current/database-schema.md) |
 | Prototipo | HTML | [Prototipo de interacción](assets/prototype/friotrack-prototype.html) |
 
-Las capturas conservan el estado compartido por el equipo, incluidos los estados abiertos. Las tareas y sus evidencias documentales figuran en el Sprint Backlog.
+El tablero actual contiene 43 historias únicas y listas separadas para los sprints 3 y 4. Las capturas del 01/12/2026 muestran el estado de revisión del cierre. Las entregas se relacionan así: Sprint 1 = AV1, Sprint 2 = TB1, Sprint 3 = AV2 y Sprint 4 = TB2. Los [backlogs históricos y actuales](assets/annexes) conservan responsables, estimaciones y evidencias.
+
+![Sprint 3: tablero actualizado](assets/evidence/final/trello-sprint3-current.jpg)
+
+![Sprint 4: tablero actualizado](assets/evidence/final/trello-sprint4-current.jpg)
 
 ## Anexo E. Videos de Exposiciones
 
@@ -4373,3 +4305,38 @@ Los archivos de la entrega anterior se conservan con su identificación históri
 | Arquitectura editable | [Fuentes y manifiesto](assets/architecture/current/README.md) |
 | PDF legales publicados | [Verificación de ambos idiomas](assets/evidence/final/legal-publication.json) |
 | Historial de releases | [Informe](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases) · [Landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases) · [SPA](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases) · [API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases) |
+
+## Anexo H. Artefactos de diseño y prototipos
+
+| Artefacto | Enlace |
+| --- | --- |
+| Dominio y EventStorming | [Miro](https://miro.com/app/board/uXjVEOi9gbM=/) |
+| Interfaz y mock-ups | [Figma](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv) |
+| Prototipo navegable | [HTML](assets/prototype/friotrack-prototype.html) |
+| C4 vigente | [Diagramas y fuentes editables](assets/architecture/current/README.md) |
+
+## Anexo I. Usuarios de prueba
+
+### Cuentas de demostración para revisión académica
+
+| Segmento | Perfil | Username | Password | Acceso |
+| --- | --- | --- | --- | --- |
+| 1 | Coordinador Logístico | `coordinador.demo@friotrack.example` | `pepi123` | [Entrar como coordinador](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
+| 2 | Cliente de Carga | `cliente.demo@friotrack.example` | `123pepi` | [Entrar como cliente](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
+
+Las cuentas se utilizan exclusivamente con datos de demostración. El servidor determina el perfil y sus permisos. El flujo de planes permite simular tarjeta, Yape o transferencia; no realiza cargos y los comprobantes no tienen valor fiscal.
+
+
+## Anexo J. Archivos de entrega
+
+Los documentos corresponden al cierre TB2, Sprint 4.
+
+| Material | Formato y enlace |
+| --- | --- |
+| Informe del proyecto | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-report-tb2.pdf) |
+| Presentación | [PPTX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pptx) |
+| Presentación para consulta | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pdf) |
+| Evaluación de participación editable | [DOCX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) |
+| Evaluación de participación | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
+| Exposición grupal | [MP4](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-expo-tb2.mp4) |
+| Archivos complementarios y proyectos | [ZIP](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-artifacts-tb2.zip) |
