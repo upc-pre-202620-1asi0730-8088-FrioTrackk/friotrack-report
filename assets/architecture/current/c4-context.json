@@ -2,13 +2,11 @@
   "id": "c4-context",
   "section": "4.6.2",
   "title": "FríoTrack · C4 nivel 1 · Contexto",
-  "subtitle": "Gestión de transporte refrigerado · Arquitectura de la solución",
+  "subtitle": "Arquitectura publicada: Azure, PostgreSQL, correo y operaciones de demostración",
   "width": 1800,
   "height": 1115,
   "legend": "Azul oscuro: persona · Azul: sistema propio · Gris: sistema externo · Línea discontinua: integración prevista",
-  "notes": [
-    "Las lecturas y los pagos son de demostración. El correo utiliza un proveedor SMTP configurado."
-  ],
+  "notes": [],
   "nodes": [
     {
       "id": "visitor",

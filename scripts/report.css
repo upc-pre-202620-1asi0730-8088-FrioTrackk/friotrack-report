@@ -66,3 +66,13 @@ div[align="center"]:has(img) {break-inside:avoid;}
  .stories th:nth-child(1){width:8%;} .stories th:nth-child(2){width:15%;}
  .stories th:nth-child(3){width:23%;} .stories th:nth-child(4){width:47%;} .stories th:nth-child(5){width:7%;}
 }
+
+th,tbody tr:nth-child(even),pre {background:white;}
+a {color:black;}
+.outcome-table {table-layout:fixed;font-size:9pt;}
+.outcome-table th:nth-child(1) {width:17%;}
+.outcome-table th:nth-child(2) {width:55%;}
+.outcome-table th:nth-child(3) {width:28%;}
+.outcome-table tr {break-inside:auto;}
+.outcome-table td {vertical-align:top;line-height:1.45;}
+#student-outcome {break-before:page;}
