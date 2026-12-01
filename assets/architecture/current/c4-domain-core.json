@@ -1,0 +1,287 @@
+{
+  "id": "c4-domain-core",
+  "section": "4.6.4",
+  "title": "FríoTrack · Componentes · Contextos operativos",
+  "subtitle": "Distribución del backend actual · Coordinación compartida mediante RelationalWorkspaceService",
+  "width": 1800,
+  "height": 1090,
+  "legend": "Interfaces → Application → Domain · Infrastructure implementa puertos · Un único despliegue API",
+  "notes": [],
+  "nodes": [
+    {
+      "id": "api-boundary",
+      "label": "Backend ASP.NET Core / C# · Monolito modular",
+      "body": [],
+      "x": 35,
+      "y": 115,
+      "w": 1730,
+      "h": 900,
+      "kind": "boundary"
+    },
+    {
+      "id": "shipment-boundary",
+      "label": "Shipment Management",
+      "body": [],
+      "x": 60,
+      "y": 160,
+      "w": 1680,
+      "h": 250,
+      "kind": "boundary"
+    },
+    {
+      "id": "shipment-http",
+      "label": "Interfaces",
+      "body": [
+        "[C# / Interfaces]",
+        "RestResourceEndpoints",
+        "ShipmentQueriesController"
+      ],
+      "x": 85,
+      "y": 210,
+      "w": 260,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "shipment-app",
+      "label": "Application",
+      "body": [
+        "[C# / Application]",
+        "RelationalWorkspaceService",
+        "ShipmentQueries"
+      ],
+      "x": 405,
+      "y": 210,
+      "w": 290,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "shipment-domain",
+      "label": "Domain",
+      "body": [
+        "[C# / Domain]",
+        "Shipment · ThermalRange",
+        "ShipmentHistoryEvent"
+      ],
+      "x": 755,
+      "y": 210,
+      "w": 450,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "shipment-infra",
+      "label": "Infrastructure",
+      "body": [
+        "[C# / Infrastructure]",
+        "EF Core / PostgreSQL",
+        "Repositorios de agregados"
+      ],
+      "x": 1325,
+      "y": 210,
+      "w": 390,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "monitoring-boundary",
+      "label": "Monitoring and Telemetry",
+      "body": [],
+      "x": 60,
+      "y": 435,
+      "w": 1680,
+      "h": 250,
+      "kind": "boundary"
+    },
+    {
+      "id": "monitoring-http",
+      "label": "Interfaces",
+      "body": [
+        "[C# / Interfaces]",
+        "ReadingBatchesController",
+        "Recursos de monitoreo"
+      ],
+      "x": 85,
+      "y": 485,
+      "w": 260,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "monitoring-app",
+      "label": "Application",
+      "body": [
+        "[C# / Application]",
+        "Ingesta atómica por lotes",
+        "Evaluación solicitada"
+      ],
+      "x": 405,
+      "y": 485,
+      "w": 290,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "monitoring-domain",
+      "label": "Domain",
+      "body": [
+        "[C# / Domain]",
+        "ShipmentMonitoring",
+        "SensorReading · PositionReport"
+      ],
+      "x": 755,
+      "y": 485,
+      "w": 450,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "monitoring-infra",
+      "label": "Infrastructure",
+      "body": [
+        "[C# / Infrastructure]",
+        "EF Core / PostgreSQL",
+        "Lecturas de demostración"
+      ],
+      "x": 1325,
+      "y": 485,
+      "w": 390,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "fleet-boundary",
+      "label": "Fleet and Resources",
+      "body": [],
+      "x": 60,
+      "y": 710,
+      "w": 1680,
+      "h": 250,
+      "kind": "boundary"
+    },
+    {
+      "id": "fleet-http",
+      "label": "Interfaces",
+      "body": [
+        "[C# / Interfaces]",
+        "Recursos REST de flota"
+      ],
+      "x": 85,
+      "y": 760,
+      "w": 260,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "fleet-app",
+      "label": "Application",
+      "body": [
+        "[C# / Application]",
+        "RelationalWorkspaceService",
+        "Reservas y disponibilidad"
+      ],
+      "x": 405,
+      "y": 760,
+      "w": 290,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "fleet-domain",
+      "label": "Domain",
+      "body": [
+        "[C# / Domain]",
+        "Vehicle · Driver · Sensor",
+        "FleetAllocation"
+      ],
+      "x": 755,
+      "y": 760,
+      "w": 450,
+      "h": 185,
+      "kind": "component"
+    },
+    {
+      "id": "fleet-infra",
+      "label": "Infrastructure",
+      "body": [
+        "[C# / Infrastructure]",
+        "Repositorios EF",
+        "Restricciones de reservas"
+      ],
+      "x": 1325,
+      "y": 760,
+      "w": 390,
+      "h": 185,
+      "kind": "component"
+    }
+  ],
+  "edges": [
+    {
+      "source": "shipment-http",
+      "target": "shipment-app",
+      "label": "DTO",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "shipment-app",
+      "target": "shipment-domain",
+      "label": "Usa",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "shipment-infra",
+      "target": "shipment-domain",
+      "label": "Puerto",
+      "sourcePort": "left",
+      "targetPort": "right",
+      "dashed": true
+    },
+    {
+      "source": "monitoring-http",
+      "target": "monitoring-app",
+      "label": "DTO",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "monitoring-app",
+      "target": "monitoring-domain",
+      "label": "Usa",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "monitoring-infra",
+      "target": "monitoring-domain",
+      "label": "Puerto",
+      "sourcePort": "left",
+      "targetPort": "right",
+      "dashed": true
+    },
+    {
+      "source": "fleet-http",
+      "target": "fleet-app",
+      "label": "DTO",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "fleet-app",
+      "target": "fleet-domain",
+      "label": "Usa",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "fleet-infra",
+      "target": "fleet-domain",
+      "label": "Puerto",
+      "sourcePort": "left",
+      "targetPort": "right",
+      "dashed": true
+    }
+  ]
+}

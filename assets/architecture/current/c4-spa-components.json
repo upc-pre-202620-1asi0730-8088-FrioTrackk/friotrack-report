@@ -1,0 +1,221 @@
+{
+  "id": "c4-spa-components",
+  "section": "4.6.4",
+  "title": "FríoTrack · C4 nivel 3 · Aplicación web",
+  "subtitle": "Vue 3, PrimeVue, Leaflet y Vite · Componentes ejecutados en el navegador",
+  "width": 1800,
+  "height": 1680,
+  "legend": "Azul: componentes propios · Gris: servicios externos al contenedor SPA",
+  "notes": [],
+  "nodes": [
+    {
+      "id": "user",
+      "label": "Coordinador o cliente",
+      "body": [
+        "[Persona]",
+        "Opera según su perfil autenticado."
+      ],
+      "x": 700,
+      "y": 115,
+      "w": 360,
+      "h": 235,
+      "kind": "actor"
+    },
+    {
+      "id": "spa-boundary",
+      "label": "SPA · Vue 3",
+      "body": [],
+      "x": 40,
+      "y": 430,
+      "w": 1720,
+      "h": 1000,
+      "kind": "boundary"
+    },
+    {
+      "id": "router",
+      "label": "App.vue y router.js",
+      "body": [
+        "[Presentación]",
+        "Rutas hash y controles por rol.",
+        "PrimeVue, idioma ES/EN y feedback."
+      ],
+      "x": 700,
+      "y": 480,
+      "w": 360,
+      "h": 170,
+      "kind": "component"
+    },
+    {
+      "id": "operations",
+      "label": "Vistas operativas",
+      "body": [
+        "[Vue components]",
+        "Dashboard, Shipments, Fleet,",
+        "Alerts, Analytics y detalle."
+      ],
+      "x": 110,
+      "y": 765,
+      "w": 390,
+      "h": 190,
+      "kind": "component"
+    },
+    {
+      "id": "accounts",
+      "label": "Acceso, perfil y planes",
+      "body": [
+        "[Vue components]",
+        "Access, Accounts, Recovery,",
+        "Profile, Billing y Terms."
+      ],
+      "x": 700,
+      "y": 765,
+      "w": 390,
+      "h": 190,
+      "kind": "component"
+    },
+    {
+      "id": "workspace",
+      "label": "Workspace de aplicación",
+      "body": [
+        "[Application / ports]",
+        "Casos de uso, estado y políticas.",
+        "Contrato workspace-gateway."
+      ],
+      "x": 1250,
+      "y": 765,
+      "w": 390,
+      "h": 190,
+      "kind": "component"
+    },
+    {
+      "id": "gateway",
+      "label": "REST workspace gateway",
+      "body": [
+        "[Infrastructure · fetch]",
+        "Bearer opaco, errores y descargas.",
+        "Consume los recursos de la API."
+      ],
+      "x": 1250,
+      "y": 1220,
+      "w": 390,
+      "h": 170,
+      "kind": "component"
+    },
+    {
+      "id": "api",
+      "label": "API ASP.NET Core",
+      "body": [
+        "[Contenedor externo]",
+        "Operación y datos persistentes."
+      ],
+      "x": 700,
+      "y": 1460,
+      "w": 390,
+      "h": 170,
+      "kind": "external"
+    },
+    {
+      "id": "maps",
+      "label": "OpenStreetMap",
+      "body": [
+        "[Sistema externo]",
+        "Teselas utilizadas por MapPanel."
+      ],
+      "x": 110,
+      "y": 1460,
+      "w": 390,
+      "h": 170,
+      "kind": "external"
+    }
+  ],
+  "edges": [
+    {
+      "source": "user",
+      "target": "router",
+      "label": "Interactúa",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "router",
+      "target": "operations",
+      "label": "Navega",
+      "sourcePort": "left",
+      "targetPort": "top",
+      "points": [
+        [
+          305,
+          565
+        ]
+      ],
+      "labelX": 450,
+      "labelY": 565
+    },
+    {
+      "source": "router",
+      "target": "accounts",
+      "label": "Navega",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "operations",
+      "target": "workspace",
+      "label": "Casos de uso",
+      "sourcePort": "bottom",
+      "targetPort": "bottom",
+      "points": [
+        [
+          305,
+          1080
+        ],
+        [
+          1445,
+          1080
+        ]
+      ],
+      "labelX": 875,
+      "labelY": 1080
+    },
+    {
+      "source": "accounts",
+      "target": "workspace",
+      "label": "Casos de uso",
+      "sourcePort": "right",
+      "targetPort": "left"
+    },
+    {
+      "source": "workspace",
+      "target": "gateway",
+      "label": "Implementa puerto",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    },
+    {
+      "source": "gateway",
+      "target": "api",
+      "label": "HTTPS / JSON",
+      "sourcePort": "left",
+      "targetPort": "right",
+      "points": [
+        [
+          1200,
+          1305
+        ],
+        [
+          1200,
+          1545
+        ]
+      ],
+      "labelX": 1190,
+      "labelY": 1440
+    },
+    {
+      "source": "operations",
+      "target": "maps",
+      "label": "Teselas HTTPS",
+      "sourcePort": "bottom",
+      "targetPort": "top"
+    }
+  ]
+}

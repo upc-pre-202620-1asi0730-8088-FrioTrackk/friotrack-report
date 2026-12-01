@@ -1,0 +1,42 @@
+{
+  "board": "https://trello.com/b/6qrvOukt/blackstartup-friotrack",
+  "date": "2026-12-01",
+  "lists": [
+    {
+      "header": "Product Backlog\n43",
+      "name": "Product Backlog"
+    },
+    {
+      "header": "Sprint 3 · To Do\n0",
+      "name": "Sprint 3 · To Do"
+    },
+    {
+      "header": "Sprint 3 · In Process\n1",
+      "name": "Sprint 3 · In Process"
+    },
+    {
+      "header": "Sprint 3 · To Review\n0",
+      "name": "Sprint 3 · To Review"
+    },
+    {
+      "header": "Sprint 3 · Done\n29",
+      "name": "Sprint 3 · Done"
+    },
+    {
+      "header": "Sprint 4 · To Do\n0",
+      "name": "Sprint 4 · To Do"
+    },
+    {
+      "header": "Sprint 4 · In Process\n2",
+      "name": "Sprint 4 · In Process"
+    },
+    {
+      "header": "Sprint 4 · To Review\n4",
+      "name": "Sprint 4 · To Review"
+    },
+    {
+      "header": "Sprint 4 · Done\n14",
+      "name": "Sprint 4 · Done"
+    }
+  ]
+}

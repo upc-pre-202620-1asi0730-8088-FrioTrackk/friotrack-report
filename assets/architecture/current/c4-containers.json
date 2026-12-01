@@ -2,13 +2,11 @@
   "id": "c4-containers",
   "section": "4.6.3",
   "title": "FríoTrack · C4 nivel 2 · Contenedores",
-  "subtitle": "Gestión de transporte refrigerado · Arquitectura de la solución",
+  "subtitle": "Arquitectura publicada: Azure, PostgreSQL, correo y operaciones de demostración",
   "width": 1800,
-  "height": 1330,
+  "height": 1480,
   "legend": "Contenedor = aplicación o almacén · La flecha indica uso, entrega o acceso a datos",
-  "notes": [
-    "Las lecturas y los pagos son de demostración. El correo utiliza un proveedor SMTP configurado."
-  ],
+  "notes": [],
   "nodes": [
     {
       "id": "system-boundary",
@@ -114,6 +112,48 @@
       "y": 1140,
       "w": 360,
       "h": 135
+    },
+    {
+      "id": "mail",
+      "label": "Proveedor SMTP",
+      "body": [
+        "[Sistema externo]",
+        "Recuperación de contraseña",
+        "y contacto comercial con TLS."
+      ],
+      "x": 1280,
+      "y": 1160,
+      "w": 360,
+      "h": 160,
+      "kind": "external"
+    },
+    {
+      "id": "mail",
+      "label": "Proveedor SMTP",
+      "body": [
+        "[Sistema externo]",
+        "Recuperación de contraseña",
+        "y contacto comercial con TLS."
+      ],
+      "x": 1280,
+      "y": 1160,
+      "w": 360,
+      "h": 160,
+      "kind": "external"
+    },
+    {
+      "id": "mail",
+      "label": "Proveedor SMTP",
+      "body": [
+        "[Sistema externo]",
+        "Recuperación de contraseña",
+        "y contacto comercial con TLS."
+      ],
+      "x": 1280,
+      "y": 1160,
+      "w": 360,
+      "h": 160,
+      "kind": "external"
     }
   ],
   "edges": [
@@ -237,6 +277,66 @@
       "endArrow": "classic",
       "labelX": 750,
       "labelY": 1140
+    },
+    {
+      "source": "api",
+      "target": "mail",
+      "label": "Correo · SMTP/TLS",
+      "sourcePort": "right",
+      "targetPort": "right",
+      "points": [
+        [
+          1720,
+          665
+        ],
+        [
+          1720,
+          1240
+        ]
+      ],
+      "labelX": 1725,
+      "labelY": 1115,
+      "labelWidth": 140
+    },
+    {
+      "source": "api",
+      "target": "mail",
+      "label": "Correo · SMTP/TLS",
+      "sourcePort": "right",
+      "targetPort": "right",
+      "points": [
+        [
+          1720,
+          665
+        ],
+        [
+          1720,
+          1240
+        ]
+      ],
+      "labelX": 1725,
+      "labelY": 1115,
+      "labelWidth": 140
+    },
+    {
+      "source": "api",
+      "target": "mail",
+      "label": "Correo · SMTP/TLS",
+      "sourcePort": "right",
+      "targetPort": "right",
+      "points": [
+        [
+          1720,
+          665
+        ],
+        [
+          1720,
+          1240
+        ]
+      ],
+      "labelX": 1725,
+      "labelY": 1115,
+      "labelWidth": 140
     }
   ]
 }
