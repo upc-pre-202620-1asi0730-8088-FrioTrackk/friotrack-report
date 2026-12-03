@@ -1,0 +1,28 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | Subscriptions components
+
+Container(web, "Web Application", "Vue 3", "Uses authorized subscriptions resources.")
+Container_Boundary(api, "REST API | Subscriptions") {
+ Component(rest, "REST resources", "SubscriptionsController", "Creates, confirms and lists company orders.")
+ Component(app, "Application services", "SubscriptionService", "Calculates catalog prices, period and idempotent validity.")
+ Component(domain, "Domain model", "SubscriptionOrder / SubscriptionPlan / PlanCatalog", "C# entities, values and business invariants.")
+ Component(dbcontext, "FrioTrackDbContext", "Shared EF Core adapter", "Mapped records and one database unit of work.")
+}
+ContainerDb(db, "PostgreSQL", "Neon / Npgsql", "Persistent company-scoped records.")
+Rel(web, rest, "Sends authenticated requests", "HTTPS / JSON")
+Rel(rest, app, "Invokes application operations")
+Rel(app, domain, "Uses domain behavior")
+Rel(app, dbcontext, "Loads and commits records")
+Rel(dbcontext, db, "Reads and writes", "SQL")
+
+SHOW_LEGEND()
+@enduml

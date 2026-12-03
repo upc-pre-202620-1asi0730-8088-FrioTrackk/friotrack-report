@@ -1,0 +1,71 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Shipment Management
+
+entity "shipments" as shipments {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * coordinator_id : VARCHAR(100) <<FK>>
+  {field} * customer_id : VARCHAR(100) <<FK>>
+  {field} * vehicle_id : VARCHAR(100) <<FK>>
+  {field} * driver_id : VARCHAR(100) <<FK>>
+  {field} * cargo : VARCHAR(2000)
+  {field} * weight : NUMERIC
+  {field} * origin : VARCHAR(2000)
+  {field} * destination : VARCHAR(2000)
+  {field} * departure : TIMESTAMPTZ
+  {field} * arrival : TIMESTAMPTZ
+  {field} * status : VARCHAR(2000)
+  {field} * version : BIGINT
+  {field} * min_temp : NUMERIC
+  {field} * max_temp : NUMERIC
+  {field} * min_humidity : NUMERIC
+  {field} * max_humidity : NUMERIC
+  {field} * tolerance_minutes : INTEGER
+}
+entity "shipment_history" as shipment_history {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * actor_id : VARCHAR(100) <<FK>>
+  {field} * action : VARCHAR(2000)
+  {field} * note : VARCHAR(2000)
+  {field} * at : TIMESTAMPTZ
+}
+entity "organizations [reference]" as organizations {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "users [reference]" as users {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "vehicles [reference]" as vehicles {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "drivers [reference]" as drivers {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+users ||--o{ shipment_history : actor_id
+shipments ||--o{ shipment_history : shipment_id
+users ||--o{ shipments : coordinator_id
+users ||--o{ shipments : customer_id
+drivers ||--o{ shipments : driver_id
+organizations ||--o{ shipments : organization_id
+vehicles ||--o{ shipments : vehicle_id
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml

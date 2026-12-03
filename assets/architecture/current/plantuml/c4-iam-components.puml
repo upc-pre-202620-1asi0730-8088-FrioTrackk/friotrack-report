@@ -1,0 +1,33 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | Identity and Access Management components
+
+Container(web, "Web Application", "Vue 3", "Uses authorized identity and access management resources.")
+Container_Boundary(api, "REST API | Identity and Access Management") {
+ Component(rest, "REST resources", "RestResourceEndpoints / OrganizationAccountsController / AccountRecoveryController", "Authenticates, registers companies and manages access.")
+ Component(app, "Application services", "RelationalWorkspaceService / AccountAdministration / AccountSecurityService", "Enforces company scope, revocation and one-use recovery.")
+ Component(domain, "Domain model", "UserAccount / Organization / AuthSession / PasswordResetToken", "C# entities, values and business invariants.")
+ Component(mail, "SmtpRecoveryMail", "IRecoveryMail adapter", "Submits configured recovery messages.")
+ Component(dbcontext, "FrioTrackDbContext", "Shared EF Core adapter", "Mapped records and one database unit of work.")
+}
+ContainerDb(db, "PostgreSQL", "Neon / Npgsql", "Persistent company-scoped records.")
+Rel(web, rest, "Sends authenticated requests", "HTTPS / JSON")
+Rel(rest, app, "Invokes application operations")
+Rel(app, domain, "Uses domain behavior")
+Rel(app, dbcontext, "Loads and commits records")
+Rel(dbcontext, db, "Reads and writes", "SQL")
+
+System_Ext(smtp, "SMTP provider", "Password recovery mail")
+Rel(app, mail, "Requests reset link delivery")
+Rel(mail, smtp, "Submits message", "SMTP / TLS")
+
+SHOW_LEGEND()
+@enduml

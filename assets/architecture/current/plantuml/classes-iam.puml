@@ -1,0 +1,56 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Identity and Access Management | C# domain model
+
+class Organization <<Aggregate Root>> {
+  +Id : string
+  +Name : string
+}
+class UserAccount <<Aggregate Root>> {
+  +Id : string
+  +OrganizationId : string
+  +Name : string
+  +Email : string
+  +CompanyName : string
+  +Role : string
+  +Language : string
+  +PasswordHash : string
+  +PasswordSalt : string
+  +Enabled : bool
+  +Update(string, string, string, string?) : void
+  +ChangePassword(string, string) : void
+  +SetAccess(string, bool) : void
+  -UserAccount()
+  +UserAccount(string, string, string, string, string, string, string, string)
+}
+class AuthSession <<Session record>> {
+  +TokenHash : string
+  +UserId : string
+  +ExpiresAt : DateTimeOffset
+}
+class PasswordResetToken <<Recovery record>> {
+  +Id : string
+  +UserId : string
+  +TokenHash : string
+  +ExpiresAt : DateTimeOffset
+  +UsedAt : DateTimeOffset?
+}
+UserAccount "0..*" --> "1" Organization : OrganizationId
+AuthSession "0..*" --> "1" UserAccount : UserId
+PasswordResetToken "0..*" --> "1" UserAccount : UserId
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

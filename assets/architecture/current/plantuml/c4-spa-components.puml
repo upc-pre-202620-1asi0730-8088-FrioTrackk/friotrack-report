@@ -1,0 +1,44 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | Vue Web Application components
+
+Person(user, "Coordinator or cargo client", "Uses the browser interface.")
+Container_Boundary(web, "Vue 3 Web Application") {
+ Component(shell, "Application shell and router", "App.vue / router.js", "Navigation, account profile, language and route guards.")
+ Component(shipment, "Shipment views", "DashboardView / ShipmentsView / ShipmentDetailView", "Schedule, inspect and update authorized shipments.")
+ Component(fleet, "Fleet view", "FleetView.vue", "Vehicles, drivers, sensors and assignments.")
+ Component(alerts, "Alerts and analytics", "AlertsView / AnalyticsView", "Incident response, history, periods and downloads.")
+ Component(iam, "Account views", "AccessView / AccountsView / RecoveryView", "Company registration, login, recovery and company accounts.")
+ Component(billing, "Subscription view", "BillingView / checkout-context.js", "Preserves plan selection and confirms company subscription.")
+ Component(state, "Workspace application module", "workspace.js / Vue refs", "Account and workspace state; use cases and request coordination.")
+ Component(gateway, "RestWorkspaceGateway", "WorkspaceGateway implementation / fetch", "REST routing, opaque session, responses and file downloads.")
+ Component(map, "MapPanel", "Vue SFC / Leaflet", "Displays recorded coordinates and map attribution.")
+}
+Container(api, "REST API", "ASP.NET Core 10", "Published /api resources.")
+System_Ext(tiles, "OpenStreetMap", "Map tiles")
+Rel(user, shell, "Navigates", "Browser")
+Rel(shell, shipment, "Opens shipment routes")
+Rel(shell, fleet, "Opens fleet routes")
+Rel(shell, alerts, "Opens alert and analytics routes")
+Rel(shell, iam, "Opens access and account routes")
+Rel(shell, billing, "Opens /billing")
+Rel(shipment, state, "Invokes use cases")
+Rel(fleet, state, "Reads and changes resources")
+Rel(alerts, state, "Reads records and registers actions")
+Rel(iam, state, "Changes identity and account state")
+Rel(billing, state, "Invokes subscription use cases")
+Rel(state, gateway, "Uses application port")
+Rel(gateway, api, "Supplies session and parses responses", "HTTPS / JSON")
+Rel(shipment, map, "Supplies authorized positions")
+Rel(map, tiles, "Loads map tiles", "HTTPS")
+
+SHOW_LEGEND()
+@enduml

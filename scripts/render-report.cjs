@@ -10,10 +10,11 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
   await Promise.all([...document.images].map(i=>i.decode().catch(()=>null)));
   // Keep the published Markdown PNGs, and use vector originals for PDF zoom.
   for(const img of [...document.images]) {
-   if(!['/revision-2026-11-11/','/architecture/av2/'].some(folder=>img.getAttribute('src').includes(folder)))continue;
+   if(!['/revision-2026-11-11/','/architecture/av2/','/architecture/current/plantuml/'].some(folder=>img.getAttribute('src').includes(folder)))continue;
    img.src=img.getAttribute('src').replace(/\.png$/,'.svg');
    await img.decode();
    const figure=document.createElement('figure');figure.className='architecture-figure';
+   if(img.getAttribute('src').includes('/current/plantuml/')&&img.naturalWidth/img.naturalHeight<1.2)figure.classList.add('architecture-portrait');
    const parent=img.parentElement;
    const preceding=parent.previousElementSibling;
    const intro=[];
