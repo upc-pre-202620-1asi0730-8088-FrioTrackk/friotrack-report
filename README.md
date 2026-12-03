@@ -1041,10 +1041,14 @@ En la sesión de **Big Picture EventStorming**, el equipo exploró de forma visu
 
 Asimismo, se identificaron los sistemas externos que interactúan con la plataforma, como los sensores IoT y los servicios utilizados para generar alertas. Esta primera aproximación permitió alinear el entendimiento del equipo sobre el dominio y establecer las bases para el diseño detallado de la solución.
 
-**Primera fase: Eventos**
+**Primera fase: exploración del dominio**
+
+El tablero conserva la exploración inicial de recepción, conservación y despacho. Sus notas distinguen acontecimientos, acciones, participantes y consultas que surgieron en la sesión; no constituyen por sí solas una lista de funcionalidades implementadas. El alcance desarrollado se concentra en el transporte refrigerado, la atención de alertas y la consulta de envíos.
+
+[Diagrama editable](assets/images/chapter-02/big-picture-en.drawio) · [Imagen ampliada](assets/images/chapter-02/big-picture-en.svg)
 
 <div align="center">
-  <img src="assets/images/chapter-02/big-picture.jpg" alt="Big Picture EventStorming - FrioTrack" width="600">
+  <img src="assets/images/chapter-02/big-picture-en.svg" alt="Big Picture EventStorming — Cold chain operations" width="1000">
   <p><i>Figura 2.1. Big Picture EventStorming exploratorio de FríoTrack.</i></p>
 </div>
 

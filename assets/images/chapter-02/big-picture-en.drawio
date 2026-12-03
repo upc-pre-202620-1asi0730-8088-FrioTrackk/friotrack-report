@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="big-picture-en" name="Big Picture EventStorming">
+    <mxGraphModel dx="1840" dy="1430" grid="1" gridSize="10" page="1" pageWidth="1840" pageHeight="1430">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0-0" value="Supplier dispatches goods" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="35" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-1" value="Sensor linked" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-2" value="Emergency notification sent" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="485" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-3" value="Prioritized picking list" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="710" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-4" value="Audit" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="935" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-5" value="View operation details" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1160" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-6" value="Incident recorded" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1385" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n0-7" value="Active operation details" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1610" y="125" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-0" value="Register batch intake" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="35" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-1" value="IoT sensor emits telemetry" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-2" value="Daily driver check" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="485" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-3" value="Confirm batch dispatch" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="710" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-4" value="Batch register" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="935" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-5" value="Alert location recorded" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1160" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-6" value="Platform notification service" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1385" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n1-7" value="Logistics supervisor" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1610" y="337" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-0" value="FEFO inventory view" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="35" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-1" value="Live telemetry dashboard" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-2" value="Expiration risk detected" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="485" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-3" value="Batch dispatched" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="710" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-4" value="Risk level displayed" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="935" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-5" value="Supplier list" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1160" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-6" value="Incident notification sent" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1385" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n2-7" value="Mark operation as delivered" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1610" y="549" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-0" value="Perishable batch received" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="35" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-1" value="Thermal deviation detected" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-2" value="Preventive alerts board" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="485" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-3" value="Record disposal after cold chain breach" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="710" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-4" value="Landing page visited" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="935" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-5" value="User registration" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1160" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-6" value="Notification center and incident details" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1385" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n3-7" value="Delivery notification generated" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1610" y="761" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-0" value="Link IoT sensor to storage" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="35" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-1" value="Trigger immediate alert" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-2" value="Request dispatch / FEFO offer" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="485" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-3" value="Product loss recorded" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="710" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-4" value="Active operations map" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="935" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-5" value="New user" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1160" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-6" value="Retail buyer" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1385" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n4-7" value="Vehicle and driver released" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1610" y="973" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n5-1" value="Thermal alert sent" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="1185" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n5-2" value="FEFO dispatch order generated" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="485" y="1185" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n5-3" value="Monthly product loss report" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="710" y="1185" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n5-4" value="Record incident in transit" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="935" y="1185" width="195" height="180" />
+        </mxCell>
+        <mxCell id="n5-5" value="Mark notification as read" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffbc80;strokeColor=#eea766;fontColor=#28221d;fontFamily=Arial;fontSize=22;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="1160" y="1185" width="195" height="180" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
