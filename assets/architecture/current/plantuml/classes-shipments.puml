@@ -1,0 +1,66 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Shipment Management | C# domain model
+
+class ThermalRange <<Value Object>> {
+  +MinTemp : decimal
+  +MaxTemp : decimal
+  +MinHumidity : decimal
+  +MaxHumidity : decimal
+  +ToleranceMinutes : int
+  +Contains(decimal, decimal) : bool
+  -ThermalRange()
+  +ThermalRange(decimal, decimal, decimal, decimal, int)
+}
+class Shipment <<Aggregate Root>> {
+  +Id : string
+  +OrganizationId : string
+  +CoordinatorId : string
+  +CustomerId : string
+  +VehicleId : string
+  +DriverId : string
+  +Cargo : string
+  +Weight : decimal
+  +Origin : string
+  +Destination : string
+  +Departure : DateTimeOffset
+  +Arrival : DateTimeOffset
+  +Status : string
+  +Version : long
+  +Range : ThermalRange
+  +History : List<ShipmentHistoryEvent>
+  {static} +Schedule(string, string, string, string, string, string, string, decimal, string, string, DateTimeOffset, DateTimeOffset, ThermalRange, bool, DateTimeOffset) : Shipment
+  -SetPlan(string, string, string, string, decimal, string, string, DateTimeOffset, DateTimeOffset, ThermalRange) : void
+  +Update(long, string, string, string, string, decimal, string, string, DateTimeOffset, DateTimeOffset, ThermalRange, string, DateTimeOffset) : void
+  +Transition(long, string, string, string, DateTimeOffset) : void
+  +CheckDeletion(long, bool) : void
+  +Audit(string, string, string, DateTimeOffset, bool) : void
+  ~ImportHistory(string, long, IEnumerable<ShipmentHistoryEvent>) : void
+  -Shipment()
+}
+class ShipmentHistoryEvent <<Entity>> {
+  +Id : string
+  +ShipmentId : string
+  +ActorId : string
+  +Action : string
+  +Note : string
+  +At : DateTimeOffset
+}
+Shipment "1" *-- "1" ThermalRange : Range
+Shipment "1" *-- "0..*" ShipmentHistoryEvent : History
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

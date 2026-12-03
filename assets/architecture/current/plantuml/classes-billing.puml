@@ -1,0 +1,52 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Subscriptions | C# domain model
+
+class SubscriptionPlan <<Catalog value>> {
+  +Id : string
+  +Name : string
+  +MonthlyPrice : decimal
+  +Currency : string
+}
+class PlanCatalog <<Static catalog>> {
+  {static} +Find(string) : SubscriptionPlan
+  {static} +All : SubscriptionPlan[]
+}
+class SubscriptionOrder <<Aggregate Root>> {
+  +Id : string
+  +OrganizationId : string
+  +UserId : string
+  +PlanId : string
+  +Period : string
+  +Method : string
+  +Amount : decimal
+  +Currency : string
+  +Status : string
+  +Simulation : bool
+  +CreatedAt : DateTimeOffset
+  +PaidAt : DateTimeOffset?
+  +ValidUntil : DateTimeOffset?
+  +Version : long
+  +Confirm(DateTimeOffset) : void
+  +Simulate(string, DateTimeOffset) : void
+  -SubscriptionOrder()
+  +SubscriptionOrder(string, string, string, string, DateTimeOffset, string)
+}
+SubscriptionOrder ..> PlanCatalog : resolves PlanId and price
+PlanCatalog "1" o-- "0..*" SubscriptionPlan : All
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

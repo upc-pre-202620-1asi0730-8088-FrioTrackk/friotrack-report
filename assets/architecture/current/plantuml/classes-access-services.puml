@@ -1,0 +1,75 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Company accounts and recovery across layers
+
+package "1. Domain" as DomainLayer #EAF2FA {
+ class UserAccount <<Aggregate Root>> {
+  +OrganizationId : string
+  +Role : string
+  +Enabled : bool
+  +SetAccess(string, bool) : void
+  +ChangePassword(string, string) : void
+ }
+ class PasswordResetToken <<Recovery record>> {
+  +TokenHash : string
+  +ExpiresAt : DateTimeOffset
+  +UsedAt : DateTimeOffset?
+ }
+}
+package "2. Application" as ApplicationLayer #F1F5FA {
+ interface IAccountAccessCommandService {
+  +Create(string, string, string, string, string, string) : Task<OrganizationAccount>
+  +Update(string, string, string, bool) : Task
+ }
+ interface IAccountAccessQueryService {
+  +List(string) : Task<OrganizationAccount[]>
+  +Find(string, string) : Task<OrganizationAccount?>
+ }
+ interface IAccountSecurityCommandService {
+  +RequestReset(string, CancellationToken) : Task
+  +Reset(string, string, CancellationToken) : Task
+ }
+ class AccountAdministration
+ class AccountSecurityService
+ interface IPasswordHasher
+ interface IRecoveryMail
+ IAccountAccessCommandService <|.. AccountAdministration
+ IAccountAccessQueryService <|.. AccountAdministration
+ IAccountSecurityCommandService <|.. AccountSecurityService
+ AccountAdministration ..> UserAccount : changes authorized company account
+ AccountSecurityService ..> PasswordResetToken : consumes one-use token
+ AccountSecurityService ..> IPasswordHasher : hashes new password
+ AccountSecurityService ..> IRecoveryMail : requests reset delivery
+}
+package "3. Interfaces" as InterfaceLayer #F8FAFC {
+ class OrganizationAccountsController <<REST Controller>>
+ class AccountRecoveryController <<REST Controller>>
+ OrganizationAccountsController --> IAccountAccessCommandService : writes
+ OrganizationAccountsController --> IAccountAccessQueryService : queries
+ AccountRecoveryController --> IAccountSecurityCommandService : recovers access
+}
+package "4. Infrastructure" as InfrastructureLayer #F3F4F6 {
+ class FrioTrackDbContext <<EF Core>>
+ class Pbkdf2PasswordHasher <<Cryptographic adapter>>
+ class SmtpRecoveryMail <<Mail adapter>>
+ AccountAdministration --> FrioTrackDbContext : persists account changes
+ AccountSecurityService --> FrioTrackDbContext : persists recovery and revokes sessions
+ IPasswordHasher <|.. Pbkdf2PasswordHasher
+ IRecoveryMail <|.. SmtpRecoveryMail
+}
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

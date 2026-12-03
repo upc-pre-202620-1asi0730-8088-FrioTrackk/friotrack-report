@@ -1,0 +1,70 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Monitoring and Telemetry | C# domain model
+
+class MonitoredRange <<Value Object>> {
+  +MinTemp : decimal
+  +MaxTemp : decimal
+  +MinHumidity : decimal
+  +MaxHumidity : decimal
+  +ToleranceMinutes : int
+  +Contains(decimal, decimal) : bool
+}
+class ShipmentMonitoring <<Aggregate Root>> {
+  +Id : string
+  +ShipmentId : string
+  +MinTemp : decimal
+  +MaxTemp : decimal
+  +MinHumidity : decimal
+  +MaxHumidity : decimal
+  +ToleranceMinutes : int
+  +MaxSilenceMinutes : int
+  +SignalStatus : string
+  +StartedAt : DateTimeOffset
+  +StoppedAt : DateTimeOffset?
+  +LastReadingAt : DateTimeOffset?
+  +Readings : List<SensorReading>
+  +Positions : List<PositionReport>
+  +Record(decimal, decimal, decimal, decimal, DateTimeOffset, DateTimeOffset) : SensorReading
+  +EvaluateSignal(DateTimeOffset) : bool
+  +Stop(DateTimeOffset) : void
+  -ShipmentMonitoring()
+  +ShipmentMonitoring(string, MonitoredRange, DateTimeOffset)
+}
+class SensorReading <<Entity>> {
+  +Id : string
+  +MonitoringId : string
+  +Temperature : decimal
+  +Humidity : decimal
+  +At : DateTimeOffset
+  +WithinRange : bool
+  +IsDemonstration : bool
+}
+class PositionReport <<Entity>> {
+  +Id : string
+  +MonitoringId : string
+  +ReadingId : string
+  +Latitude : decimal
+  +Longitude : decimal
+  +At : DateTimeOffset
+}
+ShipmentMonitoring "1" *-- "0..*" SensorReading : Readings
+ShipmentMonitoring "1" *-- "0..*" PositionReport : Positions
+ShipmentMonitoring ..> MonitoredRange : accepts a local range snapshot
+PositionReport "0..1" --> "1" SensorReading : ReadingId
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

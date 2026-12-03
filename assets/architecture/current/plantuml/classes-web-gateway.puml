@@ -1,0 +1,70 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Vue access and checkout modules
+
+package "Presentation" #F8FAFC {
+ class AccessView <<Vue SFC>>
+ class BillingView <<Vue SFC>>
+ class "router.js" as Router <<Vue Router module>>
+}
+package "Application" #F1F5FA {
+ class "workspace.js" as Workspace <<JavaScript module>> {
+  +login(draft)
+  +registerCompany(draft)
+  +refreshWorkspace()
+  +execute(type, payload)
+  +createBillingOrder(payload)
+  +confirmBillingOrder(id)
+  +readBillingOrders()
+  +logout()
+ }
+ class "checkout-context.js" as Checkout <<JavaScript module>> {
+  +safeNext(value)
+  +checkoutContext(query)
+  +billingLocation(query)
+  +accessQuery(query, company)
+ }
+ class WorkspaceGateway <<Application port>> {
+  +login(draft)
+  +registerCompany(draft)
+  +read()
+  +execute(type, payload)
+  +logout()
+ }
+}
+package "Infrastructure" #F3F4F6 {
+ class RestWorkspaceGateway <<HTTP adapter>> {
+  +login(draft)
+  +registerCompany(draft)
+  +read()
+  +execute(type, payload)
+  +logout()
+ }
+}
+WorkspaceGateway <|-- RestWorkspaceGateway
+AccessView ..> Workspace : enters company or account
+AccessView ..> Checkout : retains selected plan
+BillingView ..> Checkout : resolves selected period
+BillingView ..> Workspace : confirms and reads orders
+Workspace ..> WorkspaceGateway : application port
+Router ..> Workspace : checks signed-in profile
+note bottom of Checkout
+ Vue SFCs and JavaScript modules are labelled by their implementation form.
+ The gateway types are actual JavaScript classes.
+end note
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

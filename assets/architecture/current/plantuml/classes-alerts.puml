@@ -1,0 +1,82 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Alert and Reporting | C# domain model
+
+class RecoveryEvidence <<Value Object>> {
+  +ReadingId : string
+  +At : DateTimeOffset
+  +BothRangesNormal : bool
+}
+class Alert <<Aggregate Root>> {
+  +Id : string
+  +ShipmentId : string
+  +Type : string
+  +Reading : decimal?
+  +TriggerReadingId : string?
+  +At : DateTimeOffset
+  +LastDeviationAt : DateTimeOffset
+  +Severity : string
+  +Status : string
+  +ResolvedAt : DateTimeOffset?
+  +RecoveryReadingId : string?
+  +Actions : List<CorrectiveAction>
+  +Observe(decimal?, DateTimeOffset, int) : void
+  +Acknowledge(string, string, bool, DateTimeOffset) : void
+  +TryResolveThermal(RecoveryEvidence) : bool
+  +TryRestoreSignal(DateTimeOffset, DateTimeOffset, int) : bool
+  -Alert()
+  +Alert(string, string, decimal?, string?, DateTimeOffset, string?)
+}
+class CorrectiveAction <<Entity>> {
+  +Id : string
+  +AlertId : string
+  +ActorId : string
+  +Note : string
+  +NotifyClient : bool
+  +At : DateTimeOffset
+}
+class Notification <<Aggregate Root>> {
+  +Id : string
+  +ShipmentId : string
+  +RecipientId : string
+  +Type : string
+  +At : DateTimeOffset
+  +ReadAt : DateTimeOffset?
+  +MarkRead(string, DateTimeOffset) : void
+  -Notification()
+  +Notification(string, string, string, DateTimeOffset)
+}
+class Incident <<Aggregate Root>> {
+  +Id : string
+  +ShipmentId : string
+  +ActorId : string
+  +Note : string
+  +At : DateTimeOffset
+}
+class ThermalReport <<Aggregate Root>> {
+  +Id : string
+  +ShipmentId : string
+  +GeneratedBy : string
+  +At : DateTimeOffset
+  +Snapshot : string
+}
+Alert "1" *-- "0..*" CorrectiveAction : Actions
+Alert ..> RecoveryEvidence : verifies later normal readings
+Notification -[hidden]down-> Incident
+Incident -[hidden]down-> ThermalReport
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml
