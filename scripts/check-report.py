@@ -43,7 +43,9 @@ for n in (1,2):
 results={'localLinksChecked':local,'brokenLinks':broken,'stories':len(storyrows),'scenarioMarkers':len(re.findall(r'\*\*Escenario \d+:\*\*',stories)),'incompleteGherkin':gherkin,'storyIds':[re.search(r'\*\*((?:US|TS)\d+)\*\*',x)[1] for x in storyrows],'sprints':sprints,'boundedContextHeadings':re.findall(r'^#### BC.+$',text,re.M)}
 
 assert not broken, broken
-assert len(storyrows)==43 and results['scenarioMarkers']==86 and not gherkin, 'Incomplete story scenarios'
+assert len(storyrows)==43 and not gherkin, 'Incomplete story scenarios'
+scenario_counts=[len(re.findall(r'\*\*Escenario \d+:\*\*', row)) for row in storyrows]
+assert len(set(scenario_counts))>1 and max(scenario_counts)>=4, 'Story scenarios must reflect different scopes'
 assert all(not s['invalidHours'] and not s['invalidStatus'] for s in sprints.values()), 'Invalid backlog values'
 assert 'IAM' in results['boundedContextHeadings'][-1], 'Generic context must follow operational contexts'
 for phrase in ['Nuestro enfoque es','Consideramos que aporta','Esto se confirmará cuando']:
