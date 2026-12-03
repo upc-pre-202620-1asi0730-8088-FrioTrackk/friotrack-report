@@ -1,0 +1,162 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Relational overview · Keys and foreign key relationships
+
+entity "alerts" as alerts {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} trigger_reading_id : VARCHAR(100) <<FK>>
+}
+entity "auth_sessions" as auth_sessions {
+  {field} * token_hash : VARCHAR(100) <<PK>>
+  --
+  {field} * user_id : VARCHAR(100) <<FK>>
+}
+entity "corrective_actions" as corrective_actions {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * alert_id : VARCHAR(100) <<FK>>
+  {field} * actor_id : VARCHAR(100) <<FK>>
+}
+entity "drivers" as drivers {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+}
+entity "fleet_allocations" as fleet_allocations {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK, UQ>>
+  {field} * vehicle_id : VARCHAR(100) <<FK>>
+  {field} * driver_id : VARCHAR(100) <<FK>>
+}
+entity "incidents" as incidents {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * actor_id : VARCHAR(100) <<FK>>
+}
+entity "notifications" as notifications {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * recipient_id : VARCHAR(100) <<FK>>
+}
+entity "organizations" as organizations {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "password_reset_tokens" as password_reset_tokens {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * user_id : VARCHAR(100) <<FK>>
+}
+entity "position_reports" as position_reports {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * monitoring_id : VARCHAR(100) <<FK>>
+  {field} * reading_id : VARCHAR(100) <<FK, UQ>>
+}
+entity "sensor_readings" as sensor_readings {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * monitoring_id : VARCHAR(100) <<FK>>
+}
+entity "sensors" as sensors {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} vehicle_id : VARCHAR(100) <<FK, UQ>>
+}
+entity "shipment_history" as shipment_history {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * actor_id : VARCHAR(100) <<FK>>
+}
+entity "shipment_monitorings" as shipment_monitorings {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK, UQ>>
+}
+entity "shipments" as shipments {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * coordinator_id : VARCHAR(100) <<FK>>
+  {field} * customer_id : VARCHAR(100) <<FK>>
+  {field} * vehicle_id : VARCHAR(100) <<FK>>
+  {field} * driver_id : VARCHAR(100) <<FK>>
+}
+entity "subscription_orders" as subscription_orders {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * user_id : VARCHAR(100) <<FK>>
+}
+entity "thermal_reports" as thermal_reports {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * generated_by : VARCHAR(2000) <<FK>>
+}
+entity "users" as users {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+}
+entity "vehicles" as vehicles {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+}
+shipments ||--o{ alerts : shipment_id
+sensor_readings |o--o{ alerts : trigger_reading_id
+users ||--o{ auth_sessions : user_id
+users ||--o{ corrective_actions : actor_id
+alerts ||--o{ corrective_actions : alert_id
+organizations ||--o{ drivers : organization_id
+drivers ||--o{ fleet_allocations : driver_id
+shipments ||--o| fleet_allocations : shipment_id
+vehicles ||--o{ fleet_allocations : vehicle_id
+users ||--o{ incidents : actor_id
+shipments ||--o{ incidents : shipment_id
+users ||--o{ notifications : recipient_id
+shipments ||--o{ notifications : shipment_id
+users ||--o{ password_reset_tokens : user_id
+shipment_monitorings ||--o{ position_reports : monitoring_id
+sensor_readings ||--o| position_reports : reading_id
+shipment_monitorings ||--o{ sensor_readings : monitoring_id
+organizations ||--o{ sensors : organization_id
+vehicles |o--o| sensors : vehicle_id
+users ||--o{ shipment_history : actor_id
+shipments ||--o{ shipment_history : shipment_id
+shipments ||--o| shipment_monitorings : shipment_id
+users ||--o{ shipments : coordinator_id
+users ||--o{ shipments : customer_id
+drivers ||--o{ shipments : driver_id
+organizations ||--o{ shipments : organization_id
+vehicles ||--o{ shipments : vehicle_id
+organizations ||--o{ subscription_orders : organization_id
+users ||--o{ subscription_orders : user_id
+users ||--o{ thermal_reports : generated_by
+shipments ||--o{ thermal_reports : shipment_id
+organizations ||--o{ users : organization_id
+organizations ||--o{ vehicles : organization_id
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml

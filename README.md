@@ -3024,59 +3024,59 @@ Las [fuentes editables actuales](assets/architecture/current/README.md) reúnen 
 
 El modelo relacional de PostgreSQL contiene 19 tablas de negocio, 19 claves primarias y 33 claves foráneas. La consulta del esquema publicado del 03/12/2026 permite identificar columnas, tipos, nulabilidad, índices únicos y restricciones de referencia. Las tablas compartidas aparecen como referencias en las vistas de cada contexto; todas se almacenan en la misma base de datos.
 
-La vista general presenta las claves y las relaciones entre las 19 tablas. Las vistas siguientes muestran todas las columnas del contexto correspondiente. PK identifica la clave primaria, FK una clave foránea, UQ un índice único y el signo ? una columna que admite valores nulos. Una clave foránea obligatoria referencia un padre; la combinación de nulabilidad e índice único determina si la relación es opcional o uno a uno.
+La vista general presenta las claves y las relaciones entre las 19 tablas. Las vistas siguientes muestran todas las columnas del contexto correspondiente. PK identifica la clave primaria, FK una clave foránea y UQ un índice único. El asterisco identifica columnas NOT NULL; la notación de pata de cuervo representa las cardinalidades de las relaciones. Una clave foránea obligatoria referencia un padre; la combinación de nulabilidad e índice único determina si la relación es opcional o uno a uno.
 
-![Modelo relacional general de FríoTrack](assets/architecture/current/database-overview.svg)
+![Modelo relacional general de FríoTrack](assets/architecture/current/plantuml/database-overview.svg)
 
 #### Identity and Access Management
 
 La empresa agrupa sus usuarios. Las sesiones y los enlaces de recuperación pertenecen a una cuenta. Las claves de sesión y recuperación se almacenan como hashes; el correo y el hash del enlace de recuperación tienen unicidad.
 
-![Diagrama de base de datos — Identity and Access Management](assets/architecture/current/database-iam.svg)
+![Diagrama de base de datos — Identity and Access Management](assets/architecture/current/plantuml/database-iam.svg)
 
-[Diagrama editable](assets/architecture/current/database-iam.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-iam.puml)
 
 #### Shipment Management
 
 El envío referencia a su empresa, coordinador, cliente, unidad y conductor. El historial registra las acciones y su autor. Las reservas se detallan en la vista de recursos; los límites térmicos forman parte de las condiciones del envío.
 
-![Diagrama de base de datos — Shipment Management](assets/architecture/current/database-shipments.svg)
+![Diagrama de base de datos — Shipment Management](assets/architecture/current/plantuml/database-shipments.svg)
 
-[Diagrama editable](assets/architecture/current/database-shipments.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-shipments.puml)
 
 #### Monitoring and Telemetry
 
 Cada envío tiene como máximo un monitoreo. El monitoreo conserva lecturas y posiciones; cada posición referencia una lectura. El índice único sobre reading_id impide asociar más de una posición al mismo registro de lectura.
 
-![Diagrama de base de datos — Monitoring and Telemetry](assets/architecture/current/database-monitoring.svg)
+![Diagrama de base de datos — Monitoring and Telemetry](assets/architecture/current/plantuml/database-monitoring.svg)
 
-[Diagrama editable](assets/architecture/current/database-monitoring.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-monitoring.puml)
 
 #### Fleet and Resource Management
 
 La empresa conserva vehículos, conductores y sensores. fleet_allocations vincula el envío con el vehículo y conductor reservados. La placa, la licencia y el número de serie son únicos. La validación de solapamientos corresponde a las reglas de reserva y a su transacción; una FK por sí sola no impide esos conflictos.
 
-![Diagrama de base de datos — Fleet and Resource Management](assets/architecture/current/database-fleet.svg)
+![Diagrama de base de datos — Fleet and Resource Management](assets/architecture/current/plantuml/database-fleet.svg)
 
-[Diagrama editable](assets/architecture/current/database-fleet.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-fleet.puml)
 
 #### Alert and Reporting
 
 Las alertas se vinculan al envío y a la lectura que las origina. Las acciones correctivas, incidencias y notificaciones conservan sus autores o destinatarios. El informe térmico guarda su snapshot. recovery_reading_id es una referencia conservada por la aplicación y no tiene una restricción FK en este esquema.
 
-![Diagrama de base de datos — Alert and Reporting](assets/architecture/current/database-alerts.svg)
+![Diagrama de base de datos — Alert and Reporting](assets/architecture/current/plantuml/database-alerts.svg)
 
-[Diagrama editable](assets/architecture/current/database-alerts.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-alerts.puml)
 
 #### Subscriptions
 
 La orden conserva empresa, cuenta, plan, importe, moneda, periodo, estado y vigencia. La columna period fue incorporada por la migración SubscriptionBillingPeriod. El catálogo de precios está definido por el servicio; plan_id no se presenta como FK a una tabla inexistente.
 
-![Diagrama de base de datos — Subscriptions](assets/architecture/current/database-billing.svg)
+![Diagrama de base de datos — Subscriptions](assets/architecture/current/plantuml/database-billing.svg)
 
-[Diagrama editable](assets/architecture/current/database-billing.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-billing.puml)
 
-El [catálogo de columnas y restricciones](assets/architecture/current/database-schema.md), el [esquema consultado](assets/architecture/current/schema.json) y el [diagrama general editable](assets/architecture/current/database-overview.drawio) complementan las vistas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
+El [catálogo de columnas y restricciones](assets/architecture/current/database-schema.md), el [esquema consultado](assets/architecture/current/schema.json) y el [fuente PlantUML de la vista general](assets/architecture/current/plantuml/database-overview.puml) complementan las vistas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
 
 
 # Capítulo V: Product Implementation, Validation & Deployment

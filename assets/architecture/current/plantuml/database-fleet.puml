@@ -1,0 +1,69 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Fleet and Resource Management
+
+entity "vehicles" as vehicles {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * plate : VARCHAR(2000) <<UQ>>
+  {field} * capacity : NUMERIC
+  {field} * enabled : BOOLEAN
+}
+entity "drivers" as drivers {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * name : VARCHAR(2000)
+  {field} * license : VARCHAR(2000) <<UQ>>
+  {field} * enabled : BOOLEAN
+}
+entity "sensors" as sensors {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * serial_code : VARCHAR(2000) <<UQ>>
+  {field} vehicle_id : VARCHAR(100) <<FK, UQ>>
+  {field} * enabled : BOOLEAN
+}
+entity "fleet_allocations" as fleet_allocations {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK, UQ>>
+  {field} * vehicle_id : VARCHAR(100) <<FK>>
+  {field} * driver_id : VARCHAR(100) <<FK>>
+  {field} * from : TIMESTAMPTZ
+  {field} * until : TIMESTAMPTZ
+  {field} * status : VARCHAR(2000)
+  {field} released_at : TIMESTAMPTZ
+}
+entity "organizations [reference]" as organizations {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "shipments [reference]" as shipments {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+organizations ||--o{ drivers : organization_id
+drivers ||--o{ fleet_allocations : driver_id
+shipments ||--o| fleet_allocations : shipment_id
+vehicles ||--o{ fleet_allocations : vehicle_id
+organizations ||--o{ sensors : organization_id
+vehicles |o--o| sensors : vehicle_id
+organizations ||--o{ vehicles : organization_id
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml
