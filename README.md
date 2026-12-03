@@ -1054,51 +1054,61 @@ El tablero conserva la exploración inicial de recepción, conservación y despa
 
 ## 2.5. Ubiquitous Language
 
-El **Ubiquitous Language** de **FrioTrack** establece un lenguaje común entre los integrantes del equipo y los usuarios del sistema. Los siguientes términos representan los conceptos principales del dominio de monitoreo de la cadena de frío y gestión de productos perecibles.
+El glosario reúne conceptos que utilizan el coordinador logístico y el cliente de carga para describir el transporte refrigerado. Cada término tiene un significado compartido dentro de ese dominio; los protocolos de comunicación y las herramientas de desarrollo se describen en la arquitectura.
 
-- **Cold Chain (Cadena de Frío):** conjunto de procesos de almacenamiento y transporte que mantienen condiciones de temperatura adecuadas para conservar productos perecibles.
+- **Cold Chain (Cadena de frío):** Condiciones de conservación requeridas por una carga perecible durante su traslado. Una lectura aislada no acredita todo el viaje.
 
-- **Perishable Batch (Lote Perecible):** agrupación de productos perecibles que comparten características de identificación y control, como procedencia, fecha de producción o fecha de vencimiento.
+- **Refrigerated Shipment (Envío refrigerado):** Traslado identificado de una carga entre un origen y un destino, con un intervalo previsto, responsables y condiciones de conservación.
 
-- **FEFO Policy (Primero en Vencer, Primero en Salir):** estrategia de gestión de inventario que prioriza la salida de los productos cuya fecha de vencimiento está más próxima.
+- **Cargo (Carga):** Productos transportados en un envío, identificados por su descripción y peso para comprobar su compatibilidad con los recursos asignados.
 
-- **Thermal Telemetry (Telemetría Térmica):** registro y transmisión periódica de datos de temperatura obtenidos mediante sensores.
+- **Logistics Coordinator (Coordinador logístico):** Responsable de programar envíos, administrar los recursos de su empresa, revisar condiciones y registrar la atención de incidencias.
 
-- **Thermal Threshold (Umbral Térmico):** límite mínimo y máximo de temperatura permitido para mantener un producto en condiciones adecuadas.
+- **Cargo Client (Cliente de carga):** Persona que consulta el estado y los antecedentes de los envíos que tiene asignados, sin dirigir la operación del transportista.
 
-- **Cold Breach (Ruptura de Cadena de Frío):** situación en la que la temperatura de almacenamiento o transporte se encuentra fuera del rango permitido durante un periodo determinado.
+- **Transport Company (Empresa de transporte):** Organización responsable de sus cuentas, flota y envíos. La información operativa de una empresa no pertenece a otra.
 
-- **IoT Sensor Node (Nodo Sensor IoT):** dispositivo equipado con sensores que recopila información ambiental y la transmite a la plataforma.
+- **Logistics Corridor (Corredor logístico):** Ruta o zona de origen y destino utilizada para organizar el transporte y comunicar la cobertura propuesta.
 
-- **Storage Unit (Unidad de Almacenamiento):** espacio destinado al almacenamiento de productos perecibles bajo condiciones controladas de temperatura.
+- **Refrigerated Vehicle (Unidad refrigerada):** Vehículo identificado por su placa y capacidad, que puede reservarse para transportar una carga durante un intervalo.
 
-- **Shrinkage / Merma:** pérdida de productos perecibles debido a vencimiento, deterioro o condiciones inadecuadas de almacenamiento.
+- **Driver (Conductor):** Persona responsable de conducir la unidad asignada al envío. Su disponibilidad debe ser compatible con el intervalo de la reserva.
 
-- **Critical Expiration Window (Ventana Crítica de Caducidad):** periodo previo al vencimiento de un producto durante el cual se requiere tomar acciones para evitar que se convierta en merma.
+- **Fleet Reservation (Reserva de recursos):** Compromiso de un conductor y una unidad para un envío y un intervalo. No admite asignaciones solapadas de un mismo recurso.
 
-- **Telemetry Ingestion (Ingesta de Telemetría):** proceso mediante el cual la plataforma recibe, valida y almacena los datos enviados por los sensores.
+- **Shipment Status (Estado del envío):** Situación del traslado: programado, en tránsito, entregado o cancelado. El cambio de estado registra cuándo ocurrió y quién lo realizó.
 
-- **Telemetry Loss (Pérdida de Comunicación Telemétrica):** condición en la que el sensor deja de transmitir información hacia la plataforma.
+- **Temperature Range (Rango de temperatura):** Límites mínimo y máximo admitidos para una carga. Se utilizan como referencia al interpretar sus lecturas.
 
-- **Thermal Deviation Event (Evento de Desviación Térmica):** evento generado cuando una medición de temperatura supera los límites establecidos.
+- **Humidity Range (Rango de humedad):** Límites de humedad relativa acordados para el envío, expresados como porcentaje.
 
-- **Dispatch Order (Orden de Despacho):** instrucción utilizada para preparar los productos que serán transportados o entregados al cliente.
+- **Sensor Reading (Lectura ambiental):** Medición de temperatura y humedad asociada a un envío, con fecha de medición y origen identificable.
 
-- **Picking List (Lista de Picking):** listado que indica los productos y lotes que deben ser retirados del inventario para preparar un pedido.
+- **Position Report (Posición reportada):** Ubicación del traslado registrada con coordenadas y fecha. Su antigüedad determina si describe una posición reciente o histórica.
 
-- **Emergency Alert (Alerta de Emergencia):** notificación generada ante una condición crítica que requiere atención inmediata.
+- **Thermal Excursion (Excursión térmica):** Condición en la que una lectura incumple el rango de temperatura del envío. Debe distinguirse de la ausencia de lecturas.
 
-- **Clearance Discount (Descuento de Liquidación):** reducción de precio aplicada a productos próximos a vencer con el objetivo de acelerar su venta y reducir pérdidas.
+- **Tolerance Period (Periodo de tolerancia):** Tiempo configurado para evaluar la persistencia de una desviación y su prioridad de atención.
 
-- **Warehouse Supervisor (Supervisor de Almacén):** usuario encargado de supervisar las operaciones relacionadas con el almacenamiento, inventario y condiciones de conservación de los productos.
+- **Thermal Alert (Alerta térmica):** Registro de una condición fuera del rango, vinculado al envío y a la lectura que la origina, con su estado de atención.
 
-- **Retail Merchant (Comerciante Minorista):** usuario encargado de gestionar productos perecibles en tiendas, bodegas o puestos de mercados de abastos.
+- **Corrective Action (Acción correctiva):** Medida registrada por el coordinador para atender una alerta, con comentario, responsable y fecha. Registrarla no acredita por sí sola la recuperación térmica.
 
-- **MQTT Broker (Broker MQTT):** intermediario utilizado para gestionar la comunicación de mensajes entre los sensores IoT y los componentes de la plataforma.
+- **Recovery Evidence (Evidencia de recuperación):** Lecturas posteriores utilizadas para comprobar el retorno a las condiciones permitidas antes de resolver una alerta.
 
-- **Thermal Recovery Time (Tiempo de Recuperación Térmica):** tiempo que necesita una unidad de almacenamiento para volver a su rango de temperatura adecuado después de una alteración térmica.
+- **Incident (Incidencia):** Situación relevante ocurrida durante un traslado que requiere conservar una descripción, su fecha y el responsable del registro.
 
-- **Shelf Life (Vida Útil):** periodo durante el cual un producto perecible puede mantenerse en condiciones adecuadas para su comercialización y consumo.
+- **Notification (Notificación):** Aviso dirigido a un destinatario sobre un envío. Marcarlo como leído acredita su consulta, sin resolver la incidencia asociada.
+
+- **Shipment History (Historial del envío):** Secuencia de cambios de estado, lecturas y acciones del traslado, conservada para consultar sus antecedentes.
+
+- **Traceability Report (Informe de trazabilidad):** Resumen identificado de un envío y sus registros, que permite consultar las condiciones observadas y las acciones registradas.
+
+- **Subscription Plan (Plan de suscripción):** Conjunto de condiciones comerciales que una empresa puede elegir para acceder al servicio, con precio y periodicidad definidos.
+
+- **Billing Period (Periodo de contratación):** Frecuencia mensual o anual elegida para el plan. Determina el importe total y el intervalo de vigencia de la suscripción.
+
+- **Subscription Order (Orden de suscripción):** Registro de la selección y confirmación de un plan para una empresa, con importe, moneda, periodo, estado y fechas de vigencia.
 
 ---
 
