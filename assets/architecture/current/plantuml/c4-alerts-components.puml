@@ -1,0 +1,31 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | Alert and Reporting components
+
+Container(web, "Web Application", "Vue 3", "Uses authorized alert and reporting resources.")
+Container_Boundary(api, "REST API | Alert and Reporting") {
+ Component(rest, "REST resources", "RestResourceEndpoints / ReportsController / OperationalAnalyticsController", "Consults alerts, attention, analytics and reports.")
+ Component(app, "Application services", "RelationalWorkspaceService / OperationalReporting", "Preserves response, recovery evidence and authorized history.")
+ Component(domain, "Domain model", "Alert / RecoveryEvidence / CorrectiveAction / Notification / Incident / ThermalReport", "C# entities, values and business invariants.")
+ Component(pdf, "ReportPdfRenderer", "IReportDocumentRenderer adapter", "Renders authorized report data.")
+ Component(dbcontext, "FrioTrackDbContext", "Shared EF Core adapter", "Mapped records and one database unit of work.")
+}
+ContainerDb(db, "PostgreSQL", "Neon / Npgsql", "Persistent company-scoped records.")
+Rel(web, rest, "Sends authenticated requests", "HTTPS / JSON")
+Rel(rest, app, "Invokes application operations")
+Rel(app, domain, "Uses domain behavior")
+Rel(app, dbcontext, "Loads and commits records")
+Rel(dbcontext, db, "Reads and writes", "SQL")
+
+Rel(app, pdf, "Supplies report projection")
+
+SHOW_LEGEND()
+@enduml

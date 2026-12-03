@@ -2852,13 +2852,13 @@ El contexto genérico cierra la sección. El registro público crea cuentas de C
 
 FríoTrack atiende al Coordinador Logístico y al Cliente de Carga. La aplicación consulta mapas de OpenStreetMap y utiliza SMTP para recuperación de contraseña y contacto comercial. Las lecturas y los pagos se identifican como demostración; no existe conexión con sensores físicos ni cargos bancarios reales.
 
-![C4 nivel 1: contexto de FríoTrack](assets/architecture/current/c4-context.svg)
+![C4 nivel 1: contexto de FríoTrack](assets/architecture/current/plantuml/c4-context.svg)
 
 ### 4.6.3. Software Architecture Container Diagrams
 
 La aplicación web estática entrega la landing y el bundle de la SPA; Vue se ejecuta en el navegador. La API ASP.NET Core aplica autorización, reglas y persistencia en PostgreSQL. La documentación REST se consulta en Scalar. Los recursos de suscripciones y términos se documentan junto con los servicios operativos.
 
-![C4 nivel 2: contenedores de FríoTrack](assets/architecture/current/c4-containers.svg)
+![C4 nivel 2: contenedores de FríoTrack](assets/architecture/current/plantuml/c4-containers.svg)
 
 | Contenedor | Tecnología | Responsabilidad |
 | --- | --- | --- |
@@ -2873,39 +2873,65 @@ La aplicación web estática entrega la landing y el bundle de la SPA; Vue se ej
 
 La API ASP.NET Core combina recursos REST y controllers por contexto. Los servicios de aplicación autorizan por empresa y perfil. Las entidades protegen las reglas de envíos, recursos, alertas y órdenes. FrioTrackDbContext mantiene las transacciones, relaciones y restricciones; los adaptadores SMTP y PDF implementan puertos de aplicación.
 
-![C4 nivel 3: componentes de la API REST](assets/architecture/current/c4-api-components.svg)
+![C4 nivel 3: componentes de la API REST](assets/architecture/current/plantuml/c4-api-components.svg)
 
 Las reservas previenen solapamientos y utilizan control de versión. SubscriptionService determina los importes del catálogo y conserva las órdenes por empresa; la aprobación simulada es idempotente. Los informes y comprobantes PDF requieren autorización. Los términos y condiciones son públicos.
 
 #### 4.6.4.2. Distribución por contextos y capas
 
-Shipment Management, Monitoring, Fleet, Alert and Reporting, Billing e IAM pertenecen a un único despliegue. RelationalWorkspaceService coordina las operaciones que relacionan varios agregados. El diagrama muestra la distribución actual y las dependencias entre interfaces, aplicación, dominio e infraestructura.
+Shipment Management, Monitoring, Fleet, Alert and Reporting, Billing e IAM pertenecen a un único despliegue de ASP.NET Core. Estas vistas amplían los componentes de cada contexto, conservando sus interfaces, servicios de aplicación, modelo de dominio y adaptadores. RelationalWorkspaceService coordina operaciones de varios agregados; la separación de carpetas no implica microservicios ni llamadas HTTP entre los contextos.
 
-![Componentes del backend organizados por contexto y capa](assets/architecture/current/c4-domain-layers.svg)
+**Shipment Management**
 
-Detalle de los contextos operativos.
+Los recursos REST y ShipmentQueriesController utilizan RelationalWorkspaceService y ShipmentQueries. La programación coordina datos del envío, reservas y una unidad de trabajo en PostgreSQL.
 
-![Detalle de componentes de envíos, monitoreo y flota](assets/architecture/current/c4-domain-core.svg)
+![Componentes de Shipment Management](assets/architecture/current/plantuml/c4-shipments-components.svg)
 
-Detalle de alertas, suscripciones e identidad.
+**Monitoring and Telemetry**
 
-![Detalle de componentes de alertas, suscripciones e identidad](assets/architecture/current/c4-domain-support.svg)
+ReadingBatchesController y los recursos de lectura validan la solicitud antes de registrar mediciones. ShipmentMonitoring mantiene lecturas, posiciones y estado de señal. El servicio de aplicación confirma o revierte el lote completo.
+
+![Componentes de Monitoring and Telemetry](assets/architecture/current/plantuml/c4-monitoring-components.svg)
+
+**Fleet and Resources**
+
+Los recursos de flota invocan al servicio compartido para comprobar pertenencia, disponibilidad y reservas. Vehicle, Driver, Sensor y FleetAllocation conservan las reglas de sus recursos.
+
+![Componentes de Fleet and Resources](assets/architecture/current/plantuml/c4-fleet-components.svg)
+
+**Alert and Reporting**
+
+Los recursos de alertas y los controllers de informes y analítica proyectan datos autorizados. La atención y la recuperación son reglas distintas. ReportPdfRenderer implementa el puerto de representación de documentos.
+
+![Componentes de Alert and Reporting](assets/architecture/current/plantuml/c4-alerts-components.svg)
+
+**Subscriptions**
+
+SubscriptionsController utiliza SubscriptionService para autorizar al coordinador, calcular el precio según el catálogo y conservar la vigencia. La confirmación repetida no duplica una orden ya aprobada.
+
+![Componentes de suscripciones](assets/architecture/current/plantuml/c4-billing-components.svg)
+
+**Identity and Access Management**
+
+El acceso, el registro de empresa, la administración de cuentas y la recuperación comparten la identidad autorizada por el servidor. Los contratos de aplicación permiten configurar el adaptador SMTP sin incorporarlo al modelo de negocio.
+
+![Componentes de Identity and Access Management](assets/architecture/current/plantuml/c4-iam-components.svg)
 
 #### 4.6.4.3. Componentes de la aplicación web
 
-App.vue y el router organizan los recorridos por perfil. Las vistas Vue consumen los casos de uso y el estado de workspace mediante su puerto de aplicación. RestWorkspaceGateway implementa el acceso HTTP, incorpora la sesión y gestiona respuestas y descargas. MapPanel consulta teselas de OpenStreetMap.
+App.vue y el router organizan los recorridos por perfil. Las vistas Vue consumen los casos de uso y el estado de workspace mediante su puerto de aplicación. RestWorkspaceGateway implementa el acceso HTTP, incorpora la sesión y gestiona respuestas y descargas. MapPanel consulta teselas de OpenStreetMap. BillingView invoca los casos de uso de workspace.js; el acceso HTTP se realiza mediante el gateway.
 
-![C4 nivel 3: componentes de la aplicación Vue](assets/architecture/current/c4-spa-components.svg)
+![C4 nivel 3: componentes de la aplicación Vue](assets/architecture/current/plantuml/c4-spa-components.svg)
 
 #### 4.6.4.4. Componentes de la Landing Page
 
-El sitio estático presenta la propuesta, beneficios, corredores y planes. Los módulos JavaScript implementan navegación, idioma, videos y contacto. El formulario utiliza el recurso comercial de la API, mientras los enlaces por perfil abren la aplicación y sus planes de demostración.
+El sitio estático presenta la propuesta, beneficios, corredores y planes. Los módulos JavaScript implementan navegación, idioma, videos y contacto. El formulario utiliza el recurso comercial de la API. Los enlaces de planes conservan la selección, el periodo y el idioma al abrir el registro de empresa o el inicio de sesión.
 
-![C4 nivel 3: componentes de la Landing Page](assets/architecture/current/c4-landing-components.svg)
+![C4 nivel 3: componentes de la Landing Page](assets/architecture/current/plantuml/c4-landing-components.svg)
 
 #### 4.6.4.5. Fuentes y trazabilidad
 
-Las [fuentes vigentes](assets/architecture/current/README.md) incluyen SVG, JSON y editables diagrams.net. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva los diagramas de diseño anteriores.
+Las [fuentes vigentes](assets/architecture/current/README.md) incluyen PlantUML editable, SVG ampliable y PNG para consulta. Los diagramas distinguen personas, sistemas, contenedores y componentes conforme a su nivel de detalle. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva los diagramas de diseño anteriores.
 
 ## 4.7. Software Object-Oriented Design
 
@@ -4356,7 +4382,7 @@ Alexander Sebastián Atauje Barreto es el Team Leader. La evaluación del cierre
 | Sprint 4, estado actualizado | Trello, 01/12/2026 | [Captura](assets/evidence/final/trello-sprint4-current.jpg) |
 | Diagramas de dominio | Miro | [Tablero de diseño](https://miro.com/app/board/uXjVEOi9gbM=/) |
 | Diseño de interfaz | Figma | [Archivo de diseño](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv) |
-| Arquitectura C4 | SVG y diagrams.net | [Contexto](assets/architecture/current/c4-context.svg) · [Contenedores](assets/architecture/current/c4-containers.svg) · [Componentes](assets/architecture/current/c4-api-components.svg) |
+| Arquitectura C4 | SVG y diagrams.net | [Contexto](assets/architecture/current/plantuml/c4-context.svg) · [Contenedores](assets/architecture/current/plantuml/c4-containers.svg) · [Componentes](assets/architecture/current/plantuml/c4-api-components.svg) |
 | Modelo relacional | PostgreSQL y diagrams.net | [Diagrama](assets/architecture/current/database-overview.svg) · [Catálogo](assets/architecture/current/database-schema.md) |
 | Prototipo | HTML | [Prototipo de interacción](assets/prototype/friotrack-prototype.html) |
 

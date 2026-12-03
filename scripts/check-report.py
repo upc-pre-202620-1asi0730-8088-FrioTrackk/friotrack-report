@@ -110,7 +110,7 @@ for entry in schema_manifest:
 
 current=repo/'assets/architecture/current'
 for name in ('c4-context','c4-containers','c4-api-components','database-overview'):
-    assert 'assets/architecture/current/'+name+'.svg' in text, 'Current architecture view missing: '+name
+    assert ('assets/architecture/current/'+name+'.svg' in text or 'assets/architecture/current/plantuml/'+name+'.svg' in text), 'Current architecture view missing: '+name
     assert ET.parse(current/(name+'.svg')).getroot().tag.endswith('svg'), 'Invalid current architecture SVG'
     assert ET.parse(current/(name+'.drawio')).getroot().tag=='mxfile', 'Invalid current editable'
 current_schema=json.loads((current/'schema.json').read_text(encoding='utf-8'))
