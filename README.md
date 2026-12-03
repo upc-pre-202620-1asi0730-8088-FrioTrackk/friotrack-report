@@ -291,12 +291,13 @@ En su etapa inicial, FríoTrack enfoca sus operaciones en el mercado peruano. El
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
+El equipo actual está conformado por Alexander Sebastián Atauje Barreto, Team Leader, Rodrigo Andree Saavedra Flores y Nayely Macarena Vera Solsol.
+
 | Foto | Descripción |
 |:---:|:---|
 | <img src="assets/images/chapter-01/u20241f246.png" alt="Alexander Atauje" width="120"> | **Atauje Barreto, Alexander Sebastián — u20241f246**<br>Estudiante de la carrera de Ingeniería de Software. Posee conocimientos en desarrollo web frontend con HTML, CSS y JavaScript, así como en el diseño de interfaces de usuario. Aporta al equipo habilidades en prototipado, organización de tareas y aplicación del marco de trabajo Scrum. |
-| <img src="assets/images/chapter-01/u202421137.png" alt="Benjamin Bardales" width="120"> | **Bardales Rodriguez, Benjamin Elias — u202421137 (retirado en TB1)**<br>Estudiante de la carrera de Ingeniería de Software. Cuenta con experiencia en lógica de programación con C++ y Python, además de gestión de bases de datos relacionales. Sus contribuciones de AV1 se enfocaron en el diseño y la arquitectura de software. Se retiró antes de TB1 y no tiene responsabilidades asignadas en Sprint 2. |
 | <img src="assets/images/chapter-01/u20241D811.png" alt="Rodrigo Saavedra" width="120"> | **Saavedra Flores, Rodrigo Andree — u20241D811**<br>Estudiante de la carrera de Ingeniería de Software. Tiene fortalezas en el diseño UX/UI con Figma y modelado de procesos. Aporta al equipo capacidad analítica para la investigación de mercado, definición de segmentos objetivo y experiencia de usuario. |
-| <img src="assets/images/chapter-01/u20231h171.png" alt="Nayely Vera" width="120"> | **Vera Solsol, Nayely Macarena — u20231h171**<br>Mi nombre es Nayely Macarena Vera Solsol, tengo 20 años y estoy cursando el 5to ciclo de la carrera de Ingeniería de Software. Me apasiona el proceso de aprendizaje continuo y el trabajo colaborativo, aportando compromiso, adaptabilidad y buena comunicación al equipo. Cuento con conocimientos en C++ y actualmente me encuentro reforzando mi nivel de inglés para ampliar mis oportunidades profesionales y responder de manera efectiva a los retos tecnológicos actuales. Me comprometo a aportar de forma activa, responsable y dedicado al desarrollo del proyecto para lograr resultados de calidad. |
+| <img src="assets/images/chapter-01/u20231h171.png" alt="Nayely Vera" width="120"> | **Vera Solsol, Nayely Macarena — u20231h171**<br>Estudiante de Ingeniería de Software. Cuenta con conocimientos de programación en C++ y aporta compromiso, adaptabilidad y comunicación al trabajo colaborativo. Participa en la definición de historias, la experiencia de acceso, la organización del tablero y los materiales de validación del producto. |
 
 
 
@@ -3614,7 +3615,7 @@ El incremento del Sprint 4 amplía la supervisión del transporte con análisis 
 | Hora | Seguimiento asíncrono; las horas de integración se consultan en los commits y recibos de prueba. |
 | Lugar | Repositorios de GitHub y entornos de prueba del equipo. |
 | Preparado por | Alexander Sebastián Atauje Barreto, Team Leader de BlackStartup. |
-| Participantes previstos | Alexander Sebastián Atauje Barreto, Joaquín Leonardo Daga Chávez, Rodrigo Andree Saavedra Flores y Nayely Macarena Vera Solsol. |
+| Participantes previstos | Alexander Sebastián Atauje Barreto, Rodrigo Andree Saavedra Flores y Nayely Macarena Vera Solsol. |
 | Objetivo del Sprint 4 | **Nuestro enfoque es** facilitar que el coordinador revise el desempeño de sus rutas, consulte acciones registradas y administre el acceso de su empresa.<br>**Consideramos que aporta** información trazable para supervisar las entregas **a** coordinadores logísticos y clientes de carga.<br>**Esto se confirmará cuando** cada perfil consulte únicamente sus envíos, obtenga un informe del periodo elegido, identifique las rutas con incidencias y los cambios de acceso se apliquen sin exponer información de otra empresa. |
 | Capacidad estimada | 126 horas distribuidas en 20 tareas de 4–8 horas; las estimaciones no representan horas de ejecución medidas. |
 | Criterios de revisión | Reglas de negocio, autorización por empresa y asignación, integridad de lecturas por lote, revocación de sesiones y claridad en ES/EN. |
