@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-03",
+  "renderer": "PlantUML 1.2026.2",
+  "rendererSha256": "3cdce52133c424dea22425b947ae9d47f2167b0866dfcf99e714d4ea1689975c",
+  "sourceRevisions": {
+    "friotrack-platform": {
+      "commit": "fd75a195366801f8f780d48716b3909378f83746",
+      "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/tree/fd75a195366801f8f780d48716b3909378f83746"
+    },
+    "friotrack-webapp": {
+      "commit": "acdb2b87beab615a9518e343610c03c96710b251",
+      "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/tree/acdb2b87beab615a9518e343610c03c96710b251"
+    },
+    "friotrack-website": {
+      "commit": "d8d03d6248a52ed722a56501b1ac0d74c11e36f5",
+      "url": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/tree/d8d03d6248a52ed722a56501b1ac0d74c11e36f5"
+    }
+  },
+  "databaseSchema": "../schema.json",
+  "diagrams": [
+    {
+      "id": "c4-context",
+      "title": "System context",
+      "type": "C4",
+      "source": "c4-context.puml",
+      "svg": "c4-context.svg",
+      "png": "c4-context.png",
+      "sha256": {
+        "puml": "7a90dc27d55ed5e4bc7f39b3367e3947f8c1073d25853625bc35e8213eb18411",
+        "svg": "3c72236c7720f48099822af6d177515af18d9021ba68d6970a4c72ece9d2faea",
+        "png": "5e7a76110b3fe1b6e5b489bdcfe0277859d4390adef1f3dcee9d8c6c2ef6e907"
+      }
+    },
+    {
+      "id": "c4-containers",
+      "title": "Containers and configured connections",
+      "type": "C4",
+      "source": "c4-containers.puml",
+      "svg": "c4-containers.svg",
+      "png": "c4-containers.png",
+      "sha256": {
+        "puml": "681de6f98b219390edc5a485747b1b2f8f5205fc0bbf8ab94a0b5d78230d4b11",
+        "svg": "f659f5cb311c2abf1724be112d91607b4e626d66207d14e5716061fc6747a1bb",
+        "png": "040d1f419174c6243a6c3f867371a9524aed510e4f93b248ec706d1659e18862"
+      }
+    },
+    {
+      "id": "c4-api-components",
+      "title": "REST API components",
+      "type": "C4",
+      "source": "c4-api-components.puml",
+      "svg": "c4-api-components.svg",
+      "png": "c4-api-components.png",
+      "sha256": {
+        "puml": "ff0886763eac3635fa5ffcd444aca5a688d237b8e0d7611bcb2e8cd23626c3c5",
+        "svg": "9ba6fee3ce48dbf40d66fdc294857c727d92f0190d66065de74531c03aef1caa",
+        "png": "343d25b7ea7c69e61980343dc2ffe76877a77b8b37db21479b22bf739fc30b33"
+      }
+    },
+    {
+      "id": "c4-spa-components",
+      "title": "Vue Web Application components",
+      "type": "C4",
+      "source": "c4-spa-components.puml",
+      "svg": "c4-spa-components.svg",
+      "png": "c4-spa-components.png",
+      "sha256": {
+        "puml": "3b8c161b6ded333c95466485875bbfe353e29b70188e1403f1b5d95357f77b77",
+        "svg": "7c3f8fb90dc2fed89507a7d89171d144673160c945189f729d41036d39d14cf5",
+        "png": "d8fd3cd8d8b21942380343f0d5ff47c6294bfb38a6db4fc9fc0c038046f39323"
+      }
+    },
+    {
+      "id": "c4-landing-components",
+      "title": "Landing Page components",
+      "type": "C4",
+      "source": "c4-landing-components.puml",
+      "svg": "c4-landing-components.svg",
+      "png": "c4-landing-components.png",
+      "sha256": {
+        "puml": "30c0f7fad5c6e28541cf62421194fd9d54c6e1efbb847610ac6f62bdde5d6b56",
+        "svg": "c12f5dd9c98904f2168ec028fb7c01a5956e841cca0c5bc2d8a79fa7cef378ef",
+        "png": "836860a3e0f97e8ff3c4654ac668164faeb80d45814ecb4e6a0177e216e1e1be"
+      }
+    },
+    {
+      "id": "c4-shipments-components",
+      "title": "Shipment Management components",
+      "type": "C4",
+      "source": "c4-shipments-components.puml",
+      "svg": "c4-shipments-components.svg",
+      "png": "c4-shipments-components.png",
+      "sha256": {
+        "puml": "b7c17a465017d220bd1051f737c6db3ebb40cf393ebc17c2140ee641253b7673",
+        "svg": "9cc52723eee6bb9937ee538d3eaa03d3115364f5c08a31b89b21a95307cf206c",
+        "png": "13a039b77c4a555eb8448f9170297bf3a01c00fc71449e4bf30a37ec2db71f76"
+      }
+    },
+    {
+      "id": "c4-monitoring-components",
+      "title": "Monitoring and Telemetry components",
+      "type": "C4",
+      "source": "c4-monitoring-components.puml",
+      "svg": "c4-monitoring-components.svg",
+      "png": "c4-monitoring-components.png",
+      "sha256": {
+        "puml": "412420efc31838bfc5b870bb5e8039691815312bfe31192967672813ee8bdda2",
+        "svg": "dbff08ecc16bd81d7d2ff7c342858397b7c62f888e4b8cc9ce3fddaf913e7e38",
+        "png": "cebe652c451e4039a340756b0af8abef4a5216856d54451da6e25022e1a1c36c"
+      }
+    },
+    {
+      "id": "c4-fleet-components",
+      "title": "Fleet and Resources components",
+      "type": "C4",
+      "source": "c4-fleet-components.puml",
+      "svg": "c4-fleet-components.svg",
+      "png": "c4-fleet-components.png",
+      "sha256": {
+        "puml": "45414e7a30804be11636d7ce39ae95fbe856e6200a39a4c99eec11ba55af22f7",
+        "svg": "662fb7e942340a2055cd3dbdbbce4c5ff4320dfd0c35a1214454a4c8e9c3065d",
+        "png": "5bbd6d003a2f0ebdc65720f7d2b57f3466f3f95f44b1ea1029b89936d133b8b3"
+      }
+    },
+    {
+      "id": "c4-alerts-components",
+      "title": "Alert and Reporting components",
+      "type": "C4",
+      "source": "c4-alerts-components.puml",
+      "svg": "c4-alerts-components.svg",
+      "png": "c4-alerts-components.png",
+      "sha256": {
+        "puml": "3fa95ed835efc0fce74b4eb58d30c8cf6caff937c848d95c2663b956f0ff68fa",
+        "svg": "f83d9a14eaebd9c35c29bd948e2cc70c77c9f3bd8965766916c2e9b2a148b217",
+        "png": "b6f1a6f87b07faf1498e94260f4d23896e566c47f111fee8b5db97ba7f4b2172"
+      }
+    },
+    {
+      "id": "c4-billing-components",
+      "title": "Subscriptions components",
+      "type": "C4",
+      "source": "c4-billing-components.puml",
+      "svg": "c4-billing-components.svg",
+      "png": "c4-billing-components.png",
+      "sha256": {
+        "puml": "371f230daff37c2e900cef298f1e15a5c416d66c3dd245ef5e17d115f9dfcc9b",
+        "svg": "b0829a8b65684a31be1d80d2d4d10def6de76d5b7eb402d5fc755e0f1296ec11",
+        "png": "140d9c6042b763a62cad3ce13855466f60d83e7ddef823ec738f2854e1c05571"
+      }
+    },
+    {
+      "id": "c4-iam-components",
+      "title": "Identity and Access Management components",
+      "type": "C4",
+      "source": "c4-iam-components.puml",
+      "svg": "c4-iam-components.svg",
+      "png": "c4-iam-components.png",
+      "sha256": {
+        "puml": "b518fe0ead539459073640ce9c4b618a2dcb66b203a369f09d1e3f46faaa9b12",
+        "svg": "b2dc247155b94a9a37f13a3c639ba9e67ffd2c358fb6f5fee44caf8bc3f8c965",
+        "png": "2d780177b5aefced11a9148d57a1acd36abc082116b111bba9eda2489276498e"
+      }
+    },
+    {
+      "id": "classes-shipments",
+      "title": "Shipment Management | C# domain model",
+      "type": "UML",
+      "source": "classes-shipments.puml",
+      "svg": "classes-shipments.svg",
+      "png": "classes-shipments.png",
+      "sha256": {
+        "puml": "c49b3509dc01247160223908ea766a111c9392520a8694ed8bbc0ea345355fbb",
+        "svg": "9c1f766a283921f0ba39935d8347715630e1c5d23866a9cadf2d85f668cebfc8",
+        "png": "fa20304e3802a6371d96440b5a080a95c2df8f48431c9a2978bdca2e70518e8e"
+      }
+    },
+    {
+      "id": "classes-monitoring",
+      "title": "Monitoring and Telemetry | C# domain model",
+      "type": "UML",
+      "source": "classes-monitoring.puml",
+      "svg": "classes-monitoring.svg",
+      "png": "classes-monitoring.png",
+      "sha256": {
+        "puml": "ff2ebab3b85cf648b15ef186778947e0469e91295cfa3044233fd03f6ffb5ce6",
+        "svg": "28461d524bcfdafd023955b63dedf258121c510a762a4976a4665a32e174535d",
+        "png": "e916bccb67f2e5b0e42a596be483cdeb422c4da5343ad77d9525be46dabcb0ea"
+      }
+    },
+    {
+      "id": "classes-fleet",
+      "title": "Fleet and Resources | C# domain model",
+      "type": "UML",
+      "source": "classes-fleet.puml",
+      "svg": "classes-fleet.svg",
+      "png": "classes-fleet.png",
+      "sha256": {
+        "puml": "3b36f399b770bd808276fe4bd20d67f0b3ba92c60ac4c9f6358c79cec2bd8e20",
+        "svg": "d4d2872b15e7cdc60885873661d542d7777f7a48155cac7a589b55bb38bafa8b",
+        "png": "247080e144798b3b35fb64b2f80faa4bd1d73a60448200e14d1df051790ece1b"
+      }
+    },
+    {
+      "id": "classes-alerts",
+      "title": "Alert and Reporting | C# domain model",
+      "type": "UML",
+      "source": "classes-alerts.puml",
+      "svg": "classes-alerts.svg",
+      "png": "classes-alerts.png",
+      "sha256": {
+        "puml": "676fca070ee0814acbc24d6162577a72422b5a98bf310e57380dac17dba6d172",
+        "svg": "8d38a636bf827595fd5fe6afd04e888f95147382fa406f7b49d74c2fa1470fa4",
+        "png": "7447b48d2be529372b2634036a9a117779a8a8687d52db631667aba8672ac60c"
+      }
+    },
+    {
+      "id": "classes-iam",
+      "title": "Identity and Access Management | C# domain model",
+      "type": "UML",
+      "source": "classes-iam.puml",
+      "svg": "classes-iam.svg",
+      "png": "classes-iam.png",
+      "sha256": {
+        "puml": "89b3415f098e2fddaad4113d455b1d33423c7b902c402391b40fef1fb96636bb",
+        "svg": "183fa589564e9f5da5961a2acc2e119771bd2c9a0a302415786791df5ef6f2ae",
+        "png": "e29813a75de95825d3e6da3f8f1d7aed30d026ace5379cea34d6025790eabc13"
+      }
+    },
+    {
+      "id": "classes-billing",
+      "title": "Subscriptions | C# domain model",
+      "type": "UML",
+      "source": "classes-billing.puml",
+      "svg": "classes-billing.svg",
+      "png": "classes-billing.png",
+      "sha256": {
+        "puml": "6bf351319fdeb83e9a63e1b7ba5f3e9e835268b3ed9099cc905c26ff10f5f696",
+        "svg": "245a5cfeaaee6d74130806e863619c42ef1c83818e13773dfea1da6250206cad",
+        "png": "605a94843e15ed12215b4ca8c414b6bcd152c3fa33a85bf7eef04cc0600fdd4d"
+      }
+    },
+    {
+      "id": "classes-billing-services",
+      "title": "Subscription confirmation across layers",
+      "type": "UML",
+      "source": "classes-billing-services.puml",
+      "svg": "classes-billing-services.svg",
+      "png": "classes-billing-services.png",
+      "sha256": {
+        "puml": "dbd0223c78af0b77a25c25a6bbe4cb5017fbd538c84ab00adc871918733f46e0",
+        "svg": "194a528867989f29818055aafab8fb3c6b096c016f3eeb41fb7645b9fba7bbbd",
+        "png": "22aa6d41a9b015b4cda5191a3dc3ac46623a242a37134f8c755a54ead0536139"
+      }
+    },
+    {
+      "id": "classes-access-services",
+      "title": "Company accounts and recovery across layers",
+      "type": "UML",
+      "source": "classes-access-services.puml",
+      "svg": "classes-access-services.svg",
+      "png": "classes-access-services.png",
+      "sha256": {
+        "puml": "d7d73013b6396ee7a274caa17ad8d7945510552e70d95986e4dee58720dd595a",
+        "svg": "0659dd3ee8b32b274d9494ff0a11ea1ba6a94fda3146bcf68de83ab1407166cb",
+        "png": "b7fbd1e677a4905a3f71d724a52b8de7a0e9a428ddfd673ed8e3cb942b55e849"
+      }
+    },
+    {
+      "id": "classes-web-gateway",
+      "title": "Vue access and checkout modules",
+      "type": "UML",
+      "source": "classes-web-gateway.puml",
+      "svg": "classes-web-gateway.svg",
+      "png": "classes-web-gateway.png",
+      "sha256": {
+        "puml": "c109f944ab7eded9a650c9a844199851a60e12d80a0fdbc490538a1824bda870",
+        "svg": "58c08a44b770de0bf67e8031e1853948b009436ea5a328cd2391c0c0a1a238b4",
+        "png": "b47ce524b7a43c62dfbe30affb1e834cb13f82f7328daadd6f570b3b2af8c428"
+      }
+    },
+    {
+      "id": "database-overview",
+      "title": "Relational overview · Keys and foreign key relationships",
+      "type": "ERD",
+      "source": "database-overview.puml",
+      "svg": "database-overview.svg",
+      "png": "database-overview.png",
+      "tables": [
+        "alerts",
+        "auth_sessions",
+        "corrective_actions",
+        "drivers",
+        "fleet_allocations",
+        "incidents",
+        "notifications",
+        "organizations",
+        "password_reset_tokens",
+        "position_reports",
+        "sensor_readings",
+        "sensors",
+        "shipment_history",
+        "shipment_monitorings",
+        "shipments",
+        "subscription_orders",
+        "thermal_reports",
+        "users",
+        "vehicles"
+      ],
+      "referenceTables": [],
+      "foreignKeys": [
+        "FK_alerts_shipments_shipment_id",
+        "FK_alerts_sensor_readings_trigger_reading_id",
+        "FK_auth_sessions_users_user_id",
+        "FK_corrective_actions_users_actor_id",
+        "FK_corrective_actions_alerts_alert_id",
+        "FK_drivers_organizations_organization_id",
+        "FK_fleet_allocations_drivers_driver_id",
+        "FK_fleet_allocations_shipments_shipment_id",
+        "FK_fleet_allocations_vehicles_vehicle_id",
+        "FK_incidents_users_actor_id",
+        "FK_incidents_shipments_shipment_id",
+        "FK_notifications_users_recipient_id",
+        "FK_notifications_shipments_shipment_id",
+        "FK_password_reset_tokens_users_user_id",
+        "FK_position_reports_shipment_monitorings_monitoring_id",
+        "FK_position_reports_sensor_readings_reading_id",
+        "FK_sensor_readings_shipment_monitorings_monitoring_id",
+        "FK_sensors_organizations_organization_id",
+        "FK_sensors_vehicles_vehicle_id",
+        "FK_shipment_history_users_actor_id",
+        "FK_shipment_history_shipments_shipment_id",
+        "FK_shipment_monitorings_shipments_shipment_id",
+        "FK_shipments_users_coordinator_id",
+        "FK_shipments_users_customer_id",
+        "FK_shipments_drivers_driver_id",
+        "FK_shipments_organizations_organization_id",
+        "FK_shipments_vehicles_vehicle_id",
+        "FK_subscription_orders_organizations_organization_id",
+        "FK_subscription_orders_users_user_id",
+        "FK_thermal_reports_users_generated_by",
+        "FK_thermal_reports_shipments_shipment_id",
+        "FK_users_organizations_organization_id",
+        "FK_vehicles_organizations_organization_id"
+      ],
+      "sha256": {
+        "puml": "3c98ff2ac731340030e81c3b7a58ecfae9dc28b7d00ceda849b6db2bd6ccfdf7",
+        "svg": "543e4f55ba6a7500b40e074bd6617139d75817bc8f2a9ffb0c74a65b8a781bbe",
+        "png": "41f19d365fb1ded424864a31be96196a21dd8dd8a33c2c437eaf440efdf3e2ad"
+      }
+    },
+    {
+      "id": "database-iam",
+      "title": "Identity and Access Management",
+      "type": "ERD",
+      "source": "database-iam.puml",
+      "svg": "database-iam.svg",
+      "png": "database-iam.png",
+      "tables": [
+        "organizations",
+        "users",
+        "auth_sessions",
+        "password_reset_tokens"
+      ],
+      "referenceTables": [],
+      "foreignKeys": [
+        "FK_auth_sessions_users_user_id",
+        "FK_password_reset_tokens_users_user_id",
+        "FK_users_organizations_organization_id"
+      ],
+      "sha256": {
+        "puml": "cccd45820375025da95e325364f44478bfb24ebb86f7b581ee3bc3b2e12cc8ba",
+        "svg": "ed3cdd82ee8ba330204e1ee3031383419e10f5a976a1c293be2bbd74a7538f78",
+        "png": "312edabdaf310de499df28c9f5a2fcee4267b37a5a2aa9383842d160a376b482"
+      }
+    },
+    {
+      "id": "database-shipments",
+      "title": "Shipment Management",
+      "type": "ERD",
+      "source": "database-shipments.puml",
+      "svg": "database-shipments.svg",
+      "png": "database-shipments.png",
+      "tables": [
+        "shipments",
+        "shipment_history",
+        "organizations",
+        "users",
+        "vehicles",
+        "drivers"
+      ],
+      "referenceTables": [
+        "drivers",
+        "organizations",
+        "users",
+        "vehicles"
+      ],
+      "foreignKeys": [
+        "FK_shipment_history_users_actor_id",
+        "FK_shipment_history_shipments_shipment_id",
+        "FK_shipments_users_coordinator_id",
+        "FK_shipments_users_customer_id",
+        "FK_shipments_drivers_driver_id",
+        "FK_shipments_organizations_organization_id",
+        "FK_shipments_vehicles_vehicle_id"
+      ],
+      "sha256": {
+        "puml": "988668e1ea4e283040e761fbd930dbd5bc7db6109865a0e1b4e76f8aaef395be",
+        "svg": "1669185d84b43cddf9954055990c96359c9655e252a72af047af4e34b1bdd944",
+        "png": "90881f3a9a73070b312dd1a33a42466f45630f3449e74ae01128c9a9c16e7ea6"
+      }
+    },
+    {
+      "id": "database-monitoring",
+      "title": "Monitoring and Telemetry",
+      "type": "ERD",
+      "source": "database-monitoring.puml",
+      "svg": "database-monitoring.svg",
+      "png": "database-monitoring.png",
+      "tables": [
+        "shipment_monitorings",
+        "sensor_readings",
+        "position_reports",
+        "shipments"
+      ],
+      "referenceTables": [
+        "shipments"
+      ],
+      "foreignKeys": [
+        "FK_position_reports_shipment_monitorings_monitoring_id",
+        "FK_position_reports_sensor_readings_reading_id",
+        "FK_sensor_readings_shipment_monitorings_monitoring_id",
+        "FK_shipment_monitorings_shipments_shipment_id"
+      ],
+      "sha256": {
+        "puml": "4a2d3bf824a0e3218211bf4a054d05276c8339f15e3c9ff2120dbf44fea49786",
+        "svg": "9985db7ea83605e2bc653c84d06218ff5d172de55c0465f4bdb03c0515311fc5",
+        "png": "9d90f8540ebcca16d68148c50d3c0aeff450f7ebdad3889fb8a63df97c388c08"
+      }
+    },
+    {
+      "id": "database-fleet",
+      "title": "Fleet and Resource Management",
+      "type": "ERD",
+      "source": "database-fleet.puml",
+      "svg": "database-fleet.svg",
+      "png": "database-fleet.png",
+      "tables": [
+        "vehicles",
+        "drivers",
+        "sensors",
+        "fleet_allocations",
+        "organizations",
+        "shipments"
+      ],
+      "referenceTables": [
+        "organizations",
+        "shipments"
+      ],
+      "foreignKeys": [
+        "FK_drivers_organizations_organization_id",
+        "FK_fleet_allocations_drivers_driver_id",
+        "FK_fleet_allocations_shipments_shipment_id",
+        "FK_fleet_allocations_vehicles_vehicle_id",
+        "FK_sensors_organizations_organization_id",
+        "FK_sensors_vehicles_vehicle_id",
+        "FK_vehicles_organizations_organization_id"
+      ],
+      "sha256": {
+        "puml": "e64e52261e85bd4451abd200a51128822c8f8b767a8c6f29b8d23c05e59263dd",
+        "svg": "77986a50614f05e45db61d46dd7ffcd5dd3f51beae7ae2f86b7605896aa534b6",
+        "png": "3c3d191843f91f5a8ee4d179762b99a4dc3ff8a3cf6e3dd9dda5c3a53b34edbc"
+      }
+    },
+    {
+      "id": "database-alerts",
+      "title": "Alert and Reporting",
+      "type": "ERD",
+      "source": "database-alerts.puml",
+      "svg": "database-alerts.svg",
+      "png": "database-alerts.png",
+      "tables": [
+        "alerts",
+        "corrective_actions",
+        "incidents",
+        "notifications",
+        "thermal_reports",
+        "shipments",
+        "users",
+        "sensor_readings"
+      ],
+      "referenceTables": [
+        "sensor_readings",
+        "shipments",
+        "users"
+      ],
+      "foreignKeys": [
+        "FK_alerts_shipments_shipment_id",
+        "FK_alerts_sensor_readings_trigger_reading_id",
+        "FK_corrective_actions_users_actor_id",
+        "FK_corrective_actions_alerts_alert_id",
+        "FK_incidents_users_actor_id",
+        "FK_incidents_shipments_shipment_id",
+        "FK_notifications_users_recipient_id",
+        "FK_notifications_shipments_shipment_id",
+        "FK_thermal_reports_users_generated_by",
+        "FK_thermal_reports_shipments_shipment_id"
+      ],
+      "sha256": {
+        "puml": "ef4d2330b7aef9e40fe00f06563bdc0361a662b54983c44cfe299f40c3ee9478",
+        "svg": "40f7bfdbd31d0a4f9d2098e9abae4c6680b8bb1ba9671dc28fc91716110af67c",
+        "png": "a614fa99c21c1399423630a1329531d86d5c4dac49780dc6d480a35ccc714aa7"
+      }
+    },
+    {
+      "id": "database-billing",
+      "title": "Subscriptions",
+      "type": "ERD",
+      "source": "database-billing.puml",
+      "svg": "database-billing.svg",
+      "png": "database-billing.png",
+      "tables": [
+        "subscription_orders",
+        "organizations",
+        "users"
+      ],
+      "referenceTables": [
+        "organizations",
+        "users"
+      ],
+      "foreignKeys": [
+        "FK_subscription_orders_organizations_organization_id",
+        "FK_subscription_orders_users_user_id"
+      ],
+      "sha256": {
+        "puml": "3904d4a4026ebd1af5a3de61bb7fcca20e1d07c679981b89bb71a49ca1149776",
+        "svg": "fdd74b600358d9ec3ee6a666f527b0a5ec99d9c65e344caae3415fa64849a0bd",
+        "png": "57c688e392336be62ccdb16b59533e38ca473c69bd94327cbd2ebf9c5b3d4bd6"
+      }
+    }
+  ]
+}

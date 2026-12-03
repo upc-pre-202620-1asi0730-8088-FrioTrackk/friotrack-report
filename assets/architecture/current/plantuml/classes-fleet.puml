@@ -1,0 +1,69 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Fleet and Resources | C# domain model
+
+class Vehicle <<Aggregate Root>> {
+  +Id : string
+  +OrganizationId : string
+  +Plate : string
+  +Capacity : decimal
+  +Enabled : bool
+  +Update(string, decimal, bool) : void
+  -Vehicle()
+  +Vehicle(string, string, string, decimal, bool)
+}
+class Driver <<Aggregate Root>> {
+  +Id : string
+  +OrganizationId : string
+  +Name : string
+  +License : string
+  +Enabled : bool
+  +Update(string, string, bool) : void
+  -Driver()
+  +Driver(string, string, string, string, bool)
+}
+class Sensor <<Aggregate Root>> {
+  +Id : string
+  +OrganizationId : string
+  +SerialCode : string
+  +VehicleId : string?
+  +Enabled : bool
+  {static} +NormalizeVehicleId(string?) : string?
+  +Update(string, string?, bool) : void
+  -Sensor()
+  +Sensor(string, string, string, string?, bool)
+}
+class FleetAllocation <<Aggregate Root>> {
+  +Id : string
+  +ShipmentId : string
+  +VehicleId : string
+  +DriverId : string
+  +From : DateTimeOffset
+  +Until : DateTimeOffset
+  +Status : string
+  +ReleasedAt : DateTimeOffset?
+  +Reschedule(string, string, DateTimeOffset, DateTimeOffset) : void
+  +Release(DateTimeOffset) : void
+  +Overlaps(DateTimeOffset, DateTimeOffset) : bool
+  -FleetAllocation()
+  +FleetAllocation(string, string, string, DateTimeOffset, DateTimeOffset)
+}
+FleetAllocation "0..*" --> "1" Vehicle : VehicleId
+FleetAllocation "0..*" --> "1" Driver : DriverId
+Sensor "0..1" --> "0..1" Vehicle : VehicleId
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

@@ -1,0 +1,49 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | REST API components
+
+Container(spa, "Web Application", "Vue 3", "Consumes authorized REST resources.")
+Container_Boundary(api, "One ASP.NET Core application") {
+ Component(rest, "Operational REST resources", "RestResourceEndpoints / ReadingBatchesController", "Shipment, fleet, monitoring, alert and notification requests.")
+ Component(workspace, "RelationalWorkspaceService", "Shared application service", "Session, company scope, aggregate coordination and atomic commands.")
+ Component(queries, "Operational queries and documents", "ShipmentQueries / OperationalReporting", "Filtered shipments, monthly and quarterly analytics, audit and reports.")
+ Component(iam, "Account administration and recovery", "AccountAdministration / AccountSecurityService", "Company accounts, access changes, one-use recovery tokens and revocation.")
+ Component(billing, "Subscriptions", "SubscriptionsController / SubscriptionService", "Server-priced orders, monthly or annual validity and idempotent confirmation.")
+ Component(contact, "Commercial contact", "CommercialContactController", "Consent, validation and authorized message submission.")
+ Component(domain, "Domain models", "C# entities and value objects", "Shipment, monitoring, resources, alerts, accounts and subscription rules.")
+ Component(persistence, "FrioTrackDbContext", "EF Core / Npgsql", "Entity mapping, relations, transactions and migrations.")
+ Component(documents, "ReportPdfRenderer", "IReportDocumentRenderer adapter", "Operational reports, subscription information and terms.")
+ Component(smtp, "SMTP adapters", "SmtpRecoveryMail / SmtpCommercialContactMail", "Implements application mail ports.")
+}
+ContainerDb(db, "PostgreSQL 17", "Neon", "Persistent business records.")
+System_Ext(mail, "SMTP provider", "Configured mail transport")
+Rel(spa, rest, "Uses operational resources", "HTTPS / JSON")
+Rel(spa, queries, "Requests analytics and reports", "HTTPS")
+Rel(spa, iam, "Manages authorized access", "HTTPS")
+Rel(spa, billing, "Confirms and consults plans", "HTTPS")
+Rel(rest, workspace, "Coordinates commands")
+Rel(workspace, domain, "Invokes business rules")
+Rel(workspace, persistence, "Commits one unit of work")
+Rel(queries, workspace, "Projects authorized records")
+Rel(queries, documents, "Renders authorized reports")
+Rel(iam, workspace, "Resolves acting account")
+Rel(iam, persistence, "Stores accounts and recovery tokens")
+Rel(iam, smtp, "Requests recovery delivery")
+Rel(billing, workspace, "Authorizes company coordinator")
+Rel(billing, domain, "Calculates plan price and validity")
+Rel(billing, persistence, "Stores company orders")
+Rel(billing, documents, "Renders subscription information")
+Rel(contact, smtp, "Submits consented inquiry")
+Rel(persistence, db, "Reads and writes", "SQL")
+Rel(smtp, mail, "Submits messages", "SMTP / TLS")
+
+SHOW_LEGEND()
+@enduml

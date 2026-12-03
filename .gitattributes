@@ -14,3 +14,8 @@ assets/images/chapter-05/av2/*.svg text eol=lf
 *.jpg binary
 *.jpeg binary
 *.mp4 binary
+
+assets/architecture/current/plantuml/*.puml text eol=lf
+assets/architecture/current/plantuml/*.svg text eol=lf
+assets/architecture/current/plantuml/*.json text eol=lf
+assets/architecture/current/plantuml/*.md text eol=lf

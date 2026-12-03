@@ -1,0 +1,69 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam ArrowColor #476580
+skinparam dpi 120
+hide empty members
+top to bottom direction
+
+title FríoTrack | Subscription confirmation across layers
+
+package "1. Domain" as DomainLayer #EAF2FA {
+ class SubscriptionOrder <<Aggregate Root>> {
+  +PlanId : string
+  +Period : string
+  +Amount : decimal
+  +Status : string
+  +ValidUntil : DateTimeOffset?
+  +Confirm(DateTimeOffset) : void
+ }
+ class PlanCatalog <<Static catalog>> {
+  {static} +Find(string) : SubscriptionPlan
+ }
+ SubscriptionOrder ..> PlanCatalog : resolves catalog price
+}
+package "2. Application" as ApplicationLayer #F1F5FA {
+ class SubscriptionService {
+  -db : FrioTrackDbContext
+  -workspace : RelationalWorkspaceService
+  +Create(string, string, string, string) : Task<SubscriptionOrder>
+  +Confirm(string, string) : Task<SubscriptionOrder>
+  +List(string) : Task<SubscriptionOrder[]>
+  +Find(string, string) : Task<SubscriptionOrder>
+ }
+ class RelationalWorkspaceService {
+  +Account(string) : Task<UserAccount>
+ }
+ SubscriptionService --> RelationalWorkspaceService : resolves company and coordinator
+ SubscriptionService ..> SubscriptionOrder : creates and confirms
+}
+package "3. Interfaces" as InterfaceLayer #F8FAFC {
+ class SubscriptionsController <<REST Controller>> {
+  +Create(CheckoutRequest) : Task<IActionResult>
+  +Confirm(string) : Task<SubscriptionOrder>
+  +Orders() : Task<SubscriptionOrder[]>
+  +Receipt(string) : Task<IActionResult>
+ }
+ SubscriptionsController --> SubscriptionService : invokes
+}
+package "4. Infrastructure" as InfrastructureLayer #F3F4F6 {
+ class FrioTrackDbContext <<EF Core>> {
+  +SubscriptionOrders : DbSet<SubscriptionOrder>
+  +SaveChangesAsync() : Task<int>
+ }
+ class ReportPdfRenderer <<Document adapter>> {
+  {static} +Render(string, IEnumerable<string>) : byte[]
+ }
+ SubscriptionService --> FrioTrackDbContext : persists authorized orders
+ SubscriptionsController ..> ReportPdfRenderer : renders subscription information
+}
+legend bottom
++ public | - private | ~ internal
+Properties show their public getters. Associations labelled with IDs are identifier references.
+endlegend
+@enduml

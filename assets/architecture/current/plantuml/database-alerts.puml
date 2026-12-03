@@ -1,0 +1,92 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Alert and Reporting
+
+entity "alerts" as alerts {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * type : VARCHAR(2000)
+  {field} reading : NUMERIC
+  {field} trigger_reading_id : VARCHAR(100) <<FK>>
+  {field} * at : TIMESTAMPTZ
+  {field} * last_deviation_at : TIMESTAMPTZ
+  {field} * severity : VARCHAR(2000)
+  {field} * status : VARCHAR(2000)
+  {field} resolved_at : TIMESTAMPTZ
+  {field} recovery_reading_id : VARCHAR(100)
+}
+entity "corrective_actions" as corrective_actions {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * alert_id : VARCHAR(100) <<FK>>
+  {field} * actor_id : VARCHAR(100) <<FK>>
+  {field} * note : VARCHAR(2000)
+  {field} * notify_client : BOOLEAN
+  {field} * at : TIMESTAMPTZ
+}
+entity "incidents" as incidents {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * actor_id : VARCHAR(100) <<FK>>
+  {field} * note : VARCHAR(2000)
+  {field} * at : TIMESTAMPTZ
+}
+entity "notifications" as notifications {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * recipient_id : VARCHAR(100) <<FK>>
+  {field} * type : VARCHAR(2000)
+  {field} * at : TIMESTAMPTZ
+  {field} read_at : TIMESTAMPTZ
+}
+entity "thermal_reports" as thermal_reports {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK>>
+  {field} * generated_by : VARCHAR(2000) <<FK>>
+  {field} * at : TIMESTAMPTZ
+  {field} * snapshot : JSONB
+}
+entity "shipments [reference]" as shipments {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "users [reference]" as users {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "sensor_readings [reference]" as sensor_readings {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+shipments ||--o{ alerts : shipment_id
+sensor_readings |o--o{ alerts : trigger_reading_id
+users ||--o{ corrective_actions : actor_id
+alerts ||--o{ corrective_actions : alert_id
+users ||--o{ incidents : actor_id
+shipments ||--o{ incidents : shipment_id
+users ||--o{ notifications : recipient_id
+shipments ||--o{ notifications : shipment_id
+users ||--o{ thermal_reports : generated_by
+shipments ||--o{ thermal_reports : shipment_id
+note bottom of alerts
+ recovery_reading_id is an application reference.
+ It has no declared FK in this schema.
+end note
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml

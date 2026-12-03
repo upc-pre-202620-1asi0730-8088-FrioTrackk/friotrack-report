@@ -1,0 +1,50 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Subscriptions
+
+entity "subscription_orders" as subscription_orders {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * user_id : VARCHAR(100) <<FK>>
+  {field} * plan_id : VARCHAR(100)
+  {field} * method : VARCHAR(2000)
+  {field} * amount : NUMERIC
+  {field} * currency : VARCHAR(2000)
+  {field} * status : VARCHAR(2000)
+  {field} * simulation : BOOLEAN
+  {field} * created_at : TIMESTAMPTZ
+  {field} paid_at : TIMESTAMPTZ
+  {field} valid_until : TIMESTAMPTZ
+  {field} * version : BIGINT
+  {field} * period : VARCHAR(2000)
+}
+entity "organizations [reference]" as organizations {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+entity "users [reference]" as users {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+organizations ||--o{ subscription_orders : organization_id
+users ||--o{ subscription_orders : user_id
+note bottom of subscription_orders
+ plan_id references the application catalog, not a database table.
+ period stores month or year. Orders do not store card credentials.
+end note
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml

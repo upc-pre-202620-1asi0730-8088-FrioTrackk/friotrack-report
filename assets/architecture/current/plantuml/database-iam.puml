@@ -1,0 +1,56 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Identity and Access Management
+
+entity "organizations" as organizations {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * name : VARCHAR(2000)
+}
+entity "users" as users {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * organization_id : VARCHAR(100) <<FK>>
+  {field} * name : VARCHAR(2000)
+  {field} * email : VARCHAR(2000) <<UQ>>
+  {field} * company_name : VARCHAR(2000)
+  {field} * role : VARCHAR(2000)
+  {field} * language : VARCHAR(2000)
+  {field} * password_hash : VARCHAR(2000)
+  {field} * password_salt : VARCHAR(2000)
+  {field} * enabled : BOOLEAN
+}
+entity "auth_sessions" as auth_sessions {
+  {field} * token_hash : VARCHAR(100) <<PK>>
+  --
+  {field} * user_id : VARCHAR(100) <<FK>>
+  {field} * expires_at : TIMESTAMPTZ
+}
+entity "password_reset_tokens" as password_reset_tokens {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * user_id : VARCHAR(100) <<FK>>
+  {field} * token_hash : VARCHAR(100) <<UQ>>
+  {field} * expires_at : TIMESTAMPTZ
+  {field} used_at : TIMESTAMPTZ
+}
+users ||--o{ auth_sessions : user_id
+users ||--o{ password_reset_tokens : user_id
+organizations ||--o{ users : organization_id
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml

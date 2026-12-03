@@ -2852,13 +2852,13 @@ El contexto genérico cierra la sección. El registro público crea cuentas de C
 
 FríoTrack atiende al Coordinador Logístico y al Cliente de Carga. La aplicación consulta mapas de OpenStreetMap y utiliza SMTP para recuperación de contraseña y contacto comercial. Las lecturas y los pagos se identifican como demostración; no existe conexión con sensores físicos ni cargos bancarios reales.
 
-![C4 nivel 1: contexto de FríoTrack](assets/architecture/current/c4-context.svg)
+![C4 nivel 1: contexto de FríoTrack](assets/architecture/current/plantuml/c4-context.svg)
 
 ### 4.6.3. Software Architecture Container Diagrams
 
 La aplicación web estática entrega la landing y el bundle de la SPA; Vue se ejecuta en el navegador. La API ASP.NET Core aplica autorización, reglas y persistencia en PostgreSQL. La documentación REST se consulta en Scalar. Los recursos de suscripciones y términos se documentan junto con los servicios operativos.
 
-![C4 nivel 2: contenedores de FríoTrack](assets/architecture/current/c4-containers.svg)
+![C4 nivel 2: contenedores de FríoTrack](assets/architecture/current/plantuml/c4-containers.svg)
 
 | Contenedor | Tecnología | Responsabilidad |
 | --- | --- | --- |
@@ -2873,88 +2873,150 @@ La aplicación web estática entrega la landing y el bundle de la SPA; Vue se ej
 
 La API ASP.NET Core combina recursos REST y controllers por contexto. Los servicios de aplicación autorizan por empresa y perfil. Las entidades protegen las reglas de envíos, recursos, alertas y órdenes. FrioTrackDbContext mantiene las transacciones, relaciones y restricciones; los adaptadores SMTP y PDF implementan puertos de aplicación.
 
-![C4 nivel 3: componentes de la API REST](assets/architecture/current/c4-api-components.svg)
+![C4 nivel 3: componentes de la API REST](assets/architecture/current/plantuml/c4-api-components.svg)
 
 Las reservas previenen solapamientos y utilizan control de versión. SubscriptionService determina los importes del catálogo y conserva las órdenes por empresa; la aprobación simulada es idempotente. Los informes y comprobantes PDF requieren autorización. Los términos y condiciones son públicos.
 
 #### 4.6.4.2. Distribución por contextos y capas
 
-Shipment Management, Monitoring, Fleet, Alert and Reporting, Billing e IAM pertenecen a un único despliegue. RelationalWorkspaceService coordina las operaciones que relacionan varios agregados. El diagrama muestra la distribución actual y las dependencias entre interfaces, aplicación, dominio e infraestructura.
+Shipment Management, Monitoring, Fleet, Alert and Reporting, Billing e IAM pertenecen a un único despliegue de ASP.NET Core. Estas vistas amplían los componentes de cada contexto, conservando sus interfaces, servicios de aplicación, modelo de dominio y adaptadores. RelationalWorkspaceService coordina operaciones de varios agregados; la separación de carpetas no implica microservicios ni llamadas HTTP entre los contextos.
 
-![Componentes del backend organizados por contexto y capa](assets/architecture/current/c4-domain-layers.svg)
+**Shipment Management**
 
-Detalle de los contextos operativos.
+Los recursos REST y ShipmentQueriesController utilizan RelationalWorkspaceService y ShipmentQueries. La programación coordina datos del envío, reservas y una unidad de trabajo en PostgreSQL.
 
-![Detalle de componentes de envíos, monitoreo y flota](assets/architecture/current/c4-domain-core.svg)
+![Componentes de Shipment Management](assets/architecture/current/plantuml/c4-shipments-components.svg)
 
-Detalle de alertas, suscripciones e identidad.
+**Monitoring and Telemetry**
 
-![Detalle de componentes de alertas, suscripciones e identidad](assets/architecture/current/c4-domain-support.svg)
+ReadingBatchesController y los recursos de lectura validan la solicitud antes de registrar mediciones. ShipmentMonitoring mantiene lecturas, posiciones y estado de señal. El servicio de aplicación confirma o revierte el lote completo.
+
+![Componentes de Monitoring and Telemetry](assets/architecture/current/plantuml/c4-monitoring-components.svg)
+
+**Fleet and Resources**
+
+Los recursos de flota invocan al servicio compartido para comprobar pertenencia, disponibilidad y reservas. Vehicle, Driver, Sensor y FleetAllocation conservan las reglas de sus recursos.
+
+![Componentes de Fleet and Resources](assets/architecture/current/plantuml/c4-fleet-components.svg)
+
+**Alert and Reporting**
+
+Los recursos de alertas y los controllers de informes y analítica proyectan datos autorizados. La atención y la recuperación son reglas distintas. ReportPdfRenderer implementa el puerto de representación de documentos.
+
+![Componentes de Alert and Reporting](assets/architecture/current/plantuml/c4-alerts-components.svg)
+
+**Subscriptions**
+
+SubscriptionsController utiliza SubscriptionService para autorizar al coordinador, calcular el precio según el catálogo y conservar la vigencia. La confirmación repetida no duplica una orden ya aprobada.
+
+![Componentes de suscripciones](assets/architecture/current/plantuml/c4-billing-components.svg)
+
+**Identity and Access Management**
+
+El acceso, el registro de empresa, la administración de cuentas y la recuperación comparten la identidad autorizada por el servidor. Los contratos de aplicación permiten configurar el adaptador SMTP sin incorporarlo al modelo de negocio.
+
+![Componentes de Identity and Access Management](assets/architecture/current/plantuml/c4-iam-components.svg)
 
 #### 4.6.4.3. Componentes de la aplicación web
 
-App.vue y el router organizan los recorridos por perfil. Las vistas Vue consumen los casos de uso y el estado de workspace mediante su puerto de aplicación. RestWorkspaceGateway implementa el acceso HTTP, incorpora la sesión y gestiona respuestas y descargas. MapPanel consulta teselas de OpenStreetMap.
+App.vue y el router organizan los recorridos por perfil. Las vistas Vue consumen los casos de uso y el estado de workspace mediante su puerto de aplicación. RestWorkspaceGateway implementa el acceso HTTP, incorpora la sesión y gestiona respuestas y descargas. MapPanel consulta teselas de OpenStreetMap. BillingView invoca los casos de uso de workspace.js; el acceso HTTP se realiza mediante el gateway.
 
-![C4 nivel 3: componentes de la aplicación Vue](assets/architecture/current/c4-spa-components.svg)
+![C4 nivel 3: componentes de la aplicación Vue](assets/architecture/current/plantuml/c4-spa-components.svg)
 
 #### 4.6.4.4. Componentes de la Landing Page
 
-El sitio estático presenta la propuesta, beneficios, corredores y planes. Los módulos JavaScript implementan navegación, idioma, videos y contacto. El formulario utiliza el recurso comercial de la API, mientras los enlaces por perfil abren la aplicación y sus planes de demostración.
+El sitio estático presenta la propuesta, beneficios, corredores y planes. Los módulos JavaScript implementan navegación, idioma, videos y contacto. El formulario utiliza el recurso comercial de la API. Los enlaces de planes conservan la selección, el periodo y el idioma al abrir el registro de empresa o el inicio de sesión.
 
-![C4 nivel 3: componentes de la Landing Page](assets/architecture/current/c4-landing-components.svg)
+![C4 nivel 3: componentes de la Landing Page](assets/architecture/current/plantuml/c4-landing-components.svg)
 
 #### 4.6.4.5. Fuentes y trazabilidad
 
-Las [fuentes vigentes](assets/architecture/current/README.md) incluyen SVG, JSON y editables diagrams.net. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva los diagramas de diseño anteriores.
+Las [fuentes vigentes](assets/architecture/current/README.md) incluyen PlantUML editable, SVG ampliable y PNG para consulta. Los diagramas distinguen personas, sistemas, contenedores y componentes conforme a su nivel de detalle. El [catálogo histórico](assets/architecture/chapter-04/README.md) conserva los diagramas de diseño anteriores.
 
 ## 4.7. Software Object-Oriented Design
 
 ### 4.7.1. Class Diagrams
 
-El modelo táctico **objetivo del backend** distingue raíces de agregado, entidades, objetos de valor, repositorios y eventos. Cada raíz protege sus invariantes y controla sus entidades internas. Las referencias entre agregados se mantienen por ID; los repositorios corresponden a raíces y no a cada tabla. El modelo táctico se contrasta con las clases C# de la implementación actual; los eventos y adaptadores físicos previstos se identifican como evolución del diseño.
+Las vistas representan las clases C# de la implementación publicada, agrupadas por contexto, y sus propiedades, métodos, visibilidad y relaciones. El signo + identifica miembros públicos, - privados y ~ internos. Las propiedades se presentan mediante sus getters públicos; los setters privados permanecen encapsulados. Las asociaciones rotuladas con un identificador expresan referencias por ID, sin implicar navegación a objetos mutables de otro agregado.
 
 #### 4.7.1.1. Shipment Management
 
-![Figura 4.98. Modelo táctico DDD de Shipment Management](assets/images/chapter-04/revision-2026-11-11/12-uml-shipment.png)
+![Clases de Shipment Management](assets/architecture/current/plantuml/classes-shipments.svg)
 
-`Shipment` conserva identificadores de empresa, cliente y recursos, ruta, fechas, versión y `ThermalRange`. El objeto de valor exige mínimo **menor que** máximo en temperatura y humedad y tolerancia no negativa; no tiene identidad ni setters que eludan invariantes. `ShipmentHistoryEvent` pertenece al agregado. Programar exige recursos confirmados; los estados y cancelaciones respetan las reglas de 4.6.1.
+Shipment conserva la empresa, el coordinador, el cliente, los recursos, la ruta, las fechas, el estado y la versión. ThermalRange reúne límites ambientales y tolerancia. La colección History pertenece al envío y conserva ShipmentHistoryEvent. Schedule exige recursos confirmados; Update y Transition comprueban la versión y las reglas del estado. La clase representa el estado programado y sus transiciones actuales, sin incorporar un borrador que no existe en la implementación.
+
+[Clases C# de envíos](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/ShipmentManagement/Domain/Shipment.cs).
 
 #### 4.7.1.2. Monitoring and Telemetry
 
-![Figura 4.99. Modelo DDD de monitoreo con MonitoredRange y eventos de señal](assets/images/chapter-04/revision-2026-11-11/13-uml-monitoring.png)
+![Clases de Monitoring and Telemetry](assets/architecture/current/plantuml/classes-monitoring.svg)
 
-`ShipmentMonitoring` administra `SensorReading` y `PositionReport`. `MonitoredRange` es una copia local inmutable, sin compartir el objeto mutable de Shipment. El modelo contempla `ReadingOutOfRange`, `ReadingWithinRange`, `SignalLost` y `SignalRestored`. Una lectura fuera de orden no demuestra recuperación posterior; recuperar comunicación no resuelve una excursión térmica. La ingesta física y la evaluación temporal automática están fuera del alcance de esta versión.
+ShipmentMonitoring recibe un MonitoredRange y conserva una copia de sus límites. Sus colecciones contienen SensorReading y PositionReport. Record valida valores y cronología; EvaluateSignal evalúa expresamente la antigüedad del dato. La posición referencia su lectura mediante ReadingId. No se presenta un dispatcher automático ni una conexión física a sensores como parte de estas clases.
+
+[Clases C# de monitoreo](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/Monitoring/Domain/ShipmentMonitoring.cs).
 
 #### 4.7.1.3. Fleet and Resource Management
 
-![Figura 4.100. Modelo DDD de Vehicle, Driver, Sensor y FleetAllocation](assets/images/chapter-04/revision-2026-11-11/14-uml-fleet.png)
+![Clases de Fleet and Resources](assets/architecture/current/plantuml/classes-fleet.svg)
 
-`Vehicle`, `Driver`, `Sensor` y `FleetAllocation` son raíces independientes, con repositorios propios. `Sensor.vehicleId` es opcional; la asignación no establece composición con Vehicle. La reserva conserva `shipmentId`, `vehicleId`, `driverId` e intervalo, rechaza solapamientos y se libera al cancelar antes del tránsito o al entregar. El caso de uso exige una coordinación atómica de programación y reserva.
+Vehicle, Driver, Sensor y FleetAllocation mantienen identidades independientes. Sensor.VehicleId es opcional. La reserva conserva el intervalo y referencias a envío, vehículo y conductor; Overlaps comprueba el solapamiento y Release registra su liberación. El servicio de aplicación coordina las comprobaciones y la transacción de programación.
+
+[Clases C# de recursos](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/Fleet/Domain/Resources.cs).
 
 #### 4.7.1.4. Alert and Reporting
 
-![Figura 4.101. Modelo DDD de alertas, atención, notificaciones e informes](assets/images/chapter-04/revision-2026-11-11/15-uml-alerts-reporting.png)
+![Clases de Alert and Reporting](assets/architecture/current/plantuml/classes-alerts.svg)
 
-`Alert` contiene `CorrectiveAction`. Atender reconoce la alerta; la resolución térmica exige evidencia posterior normal en ambos intervalos. `RecoveryEvidence` es un objeto de valor local con ID de lectura, instante y resultado, sin navegar una entidad mutable de Monitoring. `Notification`, `Incident` y `ThermalReport` son raíces independientes relacionadas mediante IDs. La notificación se lee solo por acción del destinatario y la entrega habilita una solicitud de informe.
+Alert contiene acciones correctivas. Acknowledge registra atención, autor y fecha; TryResolveThermal exige RecoveryEvidence posterior a la última desviación y normal en ambos rangos. TryRestoreSignal comprueba una condición diferente: comunicación reciente. Notification, Incident y ThermalReport conservan sus propias identidades y referencias al envío o al destinatario. Marcar una notificación como leída no resuelve la alerta.
 
-#### 4.7.1.5. IAM
+[Clases C# de alertas e informes](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/AlertsReporting/Domain/Alert.cs).
 
-![Figura 4.102. Modelo DDD del contexto genérico IAM, presentado al final](assets/images/chapter-04/revision-2026-11-11/16-uml-iam.png)
+#### 4.7.1.5. Subscriptions
 
-`UserAccount` administra `PasswordResetToken`; `Organization` es otra raíz. Los demás contextos reciben identificadores y permisos mediante contratos. La implementación actual utiliza sesiones con token opaco, aislamiento por empresa y recuperación por SMTP mediante un token de un uso y vencimiento de 15 minutos. El almacén JSON de TB1 se conserva como antecedente explícito.
+![Clases de suscripciones](assets/architecture/current/plantuml/classes-billing.svg)
 
-#### 4.7.1.6. Correspondencia con el código y los datos
+SubscriptionOrder conserva empresa, usuario, plan, periodo, importe, moneda, estado y vigencia. PlanCatalog define los valores comerciales mediante SubscriptionPlan. El periodo mensual utiliza el precio mensual; el anual equivale a diez mensualidades. Confirm aplica una aprobación idempotente y preserva las fechas de una orden ya confirmada. La versión académica no realiza cargos bancarios.
 
-| Elemento | Implementado en las fuentes corregidas | Diseño objetivo |
+[Clases C# de suscripciones](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/Billing/Domain/SubscriptionOrder.cs).
+
+#### 4.7.1.6. Identity and Access Management
+
+![Clases de Identity and Access Management](assets/architecture/current/plantuml/classes-iam.svg)
+
+Organization y UserAccount conservan la pertenencia de las cuentas y sus permisos. AuthSession y PasswordResetToken se asocian a la cuenta por UserId; no se dibujan como colecciones inexistentes dentro de UserAccount. Los cambios de contraseña y acceso se realizan mediante operaciones del modelo y servicios autorizados. Las sesiones usan token opaco y hashes; la recuperación por SMTP utiliza un enlace de un uso y vencimiento de 15 minutos.
+
+[Clases C# de identidad](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/blob/main/Iam/Domain/Accounts.cs).
+
+#### 4.7.1.7. Colaboración entre capas
+
+SubscriptionsController invoca SubscriptionService. El servicio autoriza al coordinador mediante RelationalWorkspaceService, utiliza el modelo de suscripción y persiste la orden con FrioTrackDbContext. La representación de la constancia se delega a ReportPdfRenderer.
+
+![Colaboración entre capas para confirmar una suscripción](assets/architecture/current/plantuml/classes-billing-services.svg)
+
+OrganizationAccountsController y AccountRecoveryController consumen contratos de comandos y consultas. AccountAdministration y AccountSecurityService implementan esos contratos. Los puertos de contraseña y correo permiten sustituir adaptadores sin incorporar SMTP ni criptografía como conceptos del negocio.
+
+![Colaboración entre capas para cuentas y recuperación](assets/architecture/current/plantuml/classes-access-services.svg)
+
+#### 4.7.1.8. Aplicación web Vue
+
+Vue utiliza componentes SFC y módulos de funciones JavaScript. AccessView, BillingView y el router se relacionan con workspace.js y checkout-context.js. WorkspaceGateway y RestWorkspaceGateway son clases JavaScript; el adaptador extiende el puerto de aplicación y resuelve las llamadas HTTP. El diagrama identifica los módulos según su forma real de implementación.
+
+![Módulos de acceso, contratación y gateway de la aplicación Vue](assets/architecture/current/plantuml/classes-web-gateway.svg)
+
+[Fuentes del frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/tree/main/src).
+
+#### 4.7.1.9. Correspondencia con el código y los datos
+
+| Elemento | Implementación documentada | Relación con los diagramas |
 | --- | --- | --- |
-| SPA | Módulos por contexto, políticas puras y adaptador HTTP a recursos REST. Inventario independiente de sensores y consulta/descarga del reporte persistido. | Ampliar recorridos después de la validación real y comprobar la versión publicada. |
-| API | Raíces tipadas `Shipment`, `ShipmentMonitoring`, `Vehicle`, `Driver`, `Sensor` y `Alert`, junto con entidades de historial, lectura, posición y acción. Casos de uso con autorización en el servicio de aplicación. | Ampliar separación de casos de uso y publicación de eventos cuando lo requiera un incremento validado. |
-| Persistencia AV2 | `FrioTrackDbContext`, migración inicial, repositorio EF de agregados, transacciones, token de versión y bloqueo asesor por organización para reservas. | Destino cloud, política de migración de datos históricos y verificación operativa del despliegue. |
-| Valor de dominio | `ThermalRange` conserva conjuntamente límites de temperatura, humedad y tolerancia. Historial pertenece al envío; lecturas y posiciones al monitoreo; acciones a la alerta. | Mantener las invariantes al añadir nuevos casos de uso. |
-| Telemetría y eventos | Lecturas de demostración mediante un recurso autorizado; evaluación de silencio solicitada expresamente. | Ingesta autenticada de dispositivos físicos, procesamiento temporal continuo y dispatcher de eventos. |
-| Antecedente TB1 | Servicio compatible con almacén JSON y endpoint genérico de comandos, conservado como modo legado explícito. | No es la persistencia por defecto del incremento AV2. |
+| Aplicación web | Componentes Vue, funciones por contexto, estado reactivo y gateway REST. | Las vistas C4 muestran módulos y las vistas UML identifican las clases reales del gateway. |
+| API | Un monolito modular ASP.NET Core con entidades tipadas y servicios autorizados por empresa. | Los componentes se relacionan con las carpetas, controllers, servicios y modelos C# existentes. |
+| Persistencia | FrioTrackDbContext, migraciones EF Core, transacciones, control de versión y 19 tablas PostgreSQL. | Las entidades del dominio se contrastan con tablas, columnas, claves y restricciones en 4.8. |
+| Monitoreo | Lecturas de demostración y evaluación de señal invocada expresamente. | No se representa una integración física ni procesamiento temporal continuo inexistente. |
+| Contratación | Catálogo del servidor, periodos mensual y anual, órdenes y confirmación idempotente por empresa. | Las clases y las tablas conservan el mismo plan, periodo, importe, estado y vigencia. |
+| Antecedentes | Diseño táctico inicial y servicio JSON de TB1. | Las fuentes históricas se conservan sin presentarlas como clases de la versión publicada. |
 
-Las [fuentes nativas de clases](assets/architecture/chapter-04/README.md), el [modelo PlantUML TB1](assets/architecture/backend-classes-tb1.puml) y el [catálogo objetivo TB1](assets/architecture/backend-model-tb1.json) conservan el diseño anterior. El [catálogo AV2 derivado de la migración](assets/architecture/av2/README.md) documenta el esquema implementado en las nuevas fuentes. Una tabla no define por sí sola un agregado. Las versiones anteriores del modelo se conservan en el catálogo histórico.
+Las [fuentes editables actuales](assets/architecture/current/README.md) reúnen los diagramas C4, UML y relacionales. El [catálogo de diseño anterior](assets/architecture/chapter-04/README.md), el [modelo PlantUML TB1](assets/architecture/backend-classes-tb1.puml) y el [esquema histórico AV2](assets/architecture/av2/README.md) conservan los antecedentes del proyecto. Una tabla de persistencia no define por sí sola un agregado.
 
 ## 4.8. Database Design
 
@@ -2962,59 +3024,59 @@ Las [fuentes nativas de clases](assets/architecture/chapter-04/README.md), el [m
 
 El modelo relacional de PostgreSQL contiene 19 tablas de negocio, 19 claves primarias y 33 claves foráneas. La consulta del esquema publicado del 03/12/2026 permite identificar columnas, tipos, nulabilidad, índices únicos y restricciones de referencia. Las tablas compartidas aparecen como referencias en las vistas de cada contexto; todas se almacenan en la misma base de datos.
 
-La vista general presenta las claves y las relaciones entre las 19 tablas. Las vistas siguientes muestran todas las columnas del contexto correspondiente. PK identifica la clave primaria, FK una clave foránea, UQ un índice único y el signo ? una columna que admite valores nulos. Una clave foránea obligatoria referencia un padre; la combinación de nulabilidad e índice único determina si la relación es opcional o uno a uno.
+La vista general presenta las claves y las relaciones entre las 19 tablas. Las vistas siguientes muestran todas las columnas del contexto correspondiente. PK identifica la clave primaria, FK una clave foránea y UQ un índice único. El asterisco identifica columnas NOT NULL; la notación de pata de cuervo representa las cardinalidades de las relaciones. Una clave foránea obligatoria referencia un padre; la combinación de nulabilidad e índice único determina si la relación es opcional o uno a uno.
 
-![Modelo relacional general de FríoTrack](assets/architecture/current/database-overview.svg)
+![Modelo relacional general de FríoTrack](assets/architecture/current/plantuml/database-overview.svg)
 
 #### Identity and Access Management
 
 La empresa agrupa sus usuarios. Las sesiones y los enlaces de recuperación pertenecen a una cuenta. Las claves de sesión y recuperación se almacenan como hashes; el correo y el hash del enlace de recuperación tienen unicidad.
 
-![Diagrama de base de datos — Identity and Access Management](assets/architecture/current/database-iam.svg)
+![Diagrama de base de datos — Identity and Access Management](assets/architecture/current/plantuml/database-iam.svg)
 
-[Diagrama editable](assets/architecture/current/database-iam.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-iam.puml)
 
 #### Shipment Management
 
 El envío referencia a su empresa, coordinador, cliente, unidad y conductor. El historial registra las acciones y su autor. Las reservas se detallan en la vista de recursos; los límites térmicos forman parte de las condiciones del envío.
 
-![Diagrama de base de datos — Shipment Management](assets/architecture/current/database-shipments.svg)
+![Diagrama de base de datos — Shipment Management](assets/architecture/current/plantuml/database-shipments.svg)
 
-[Diagrama editable](assets/architecture/current/database-shipments.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-shipments.puml)
 
 #### Monitoring and Telemetry
 
 Cada envío tiene como máximo un monitoreo. El monitoreo conserva lecturas y posiciones; cada posición referencia una lectura. El índice único sobre reading_id impide asociar más de una posición al mismo registro de lectura.
 
-![Diagrama de base de datos — Monitoring and Telemetry](assets/architecture/current/database-monitoring.svg)
+![Diagrama de base de datos — Monitoring and Telemetry](assets/architecture/current/plantuml/database-monitoring.svg)
 
-[Diagrama editable](assets/architecture/current/database-monitoring.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-monitoring.puml)
 
 #### Fleet and Resource Management
 
 La empresa conserva vehículos, conductores y sensores. fleet_allocations vincula el envío con el vehículo y conductor reservados. La placa, la licencia y el número de serie son únicos. La validación de solapamientos corresponde a las reglas de reserva y a su transacción; una FK por sí sola no impide esos conflictos.
 
-![Diagrama de base de datos — Fleet and Resource Management](assets/architecture/current/database-fleet.svg)
+![Diagrama de base de datos — Fleet and Resource Management](assets/architecture/current/plantuml/database-fleet.svg)
 
-[Diagrama editable](assets/architecture/current/database-fleet.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-fleet.puml)
 
 #### Alert and Reporting
 
 Las alertas se vinculan al envío y a la lectura que las origina. Las acciones correctivas, incidencias y notificaciones conservan sus autores o destinatarios. El informe térmico guarda su snapshot. recovery_reading_id es una referencia conservada por la aplicación y no tiene una restricción FK en este esquema.
 
-![Diagrama de base de datos — Alert and Reporting](assets/architecture/current/database-alerts.svg)
+![Diagrama de base de datos — Alert and Reporting](assets/architecture/current/plantuml/database-alerts.svg)
 
-[Diagrama editable](assets/architecture/current/database-alerts.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-alerts.puml)
 
 #### Subscriptions
 
 La orden conserva empresa, cuenta, plan, importe, moneda, periodo, estado y vigencia. La columna period fue incorporada por la migración SubscriptionBillingPeriod. El catálogo de precios está definido por el servicio; plan_id no se presenta como FK a una tabla inexistente.
 
-![Diagrama de base de datos — Subscriptions](assets/architecture/current/database-billing.svg)
+![Diagrama de base de datos — Subscriptions](assets/architecture/current/plantuml/database-billing.svg)
 
-[Diagrama editable](assets/architecture/current/database-billing.drawio)
+[Diagrama editable](assets/architecture/current/plantuml/database-billing.puml)
 
-El [catálogo de columnas y restricciones](assets/architecture/current/database-schema.md), el [esquema consultado](assets/architecture/current/schema.json) y el [diagrama general editable](assets/architecture/current/database-overview.drawio) complementan las vistas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
+El [catálogo de columnas y restricciones](assets/architecture/current/database-schema.md), el [esquema consultado](assets/architecture/current/schema.json) y el [fuente PlantUML de la vista general](assets/architecture/current/plantuml/database-overview.puml) complementan las vistas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
 
 
 # Capítulo V: Product Implementation, Validation & Deployment
@@ -4356,7 +4418,7 @@ Alexander Sebastián Atauje Barreto es el Team Leader. La evaluación del cierre
 | Sprint 4, estado actualizado | Trello, 01/12/2026 | [Captura](assets/evidence/final/trello-sprint4-current.jpg) |
 | Diagramas de dominio | Miro | [Tablero de diseño](https://miro.com/app/board/uXjVEOi9gbM=/) |
 | Diseño de interfaz | Figma | [Archivo de diseño](https://www.figma.com/design/eJ6Ceq0H0FP0xWseNnKFFv) |
-| Arquitectura C4 | SVG y diagrams.net | [Contexto](assets/architecture/current/c4-context.svg) · [Contenedores](assets/architecture/current/c4-containers.svg) · [Componentes](assets/architecture/current/c4-api-components.svg) |
+| Arquitectura C4 | SVG y diagrams.net | [Contexto](assets/architecture/current/plantuml/c4-context.svg) · [Contenedores](assets/architecture/current/plantuml/c4-containers.svg) · [Componentes](assets/architecture/current/plantuml/c4-api-components.svg) |
 | Modelo relacional | PostgreSQL y diagrams.net | [Diagrama](assets/architecture/current/database-overview.svg) · [Catálogo](assets/architecture/current/database-schema.md) |
 | Prototipo | HTML | [Prototipo de interacción](assets/prototype/friotrack-prototype.html) |
 

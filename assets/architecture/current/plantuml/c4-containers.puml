@@ -1,0 +1,35 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | Containers and configured connections
+
+Person(visitor, "Visitor", "Selects a plan or requests information.")
+Person(user, "Coordinator or cargo client", "Uses the application with server-assigned permissions.")
+System_Boundary(frio, "FríoTrack") {
+ Container(landing, "Landing Page", "HTML / CSS / JavaScript", "Proposal, segments, plans, videos and commercial contact. GitHub Pages and Azure Storage.")
+ Container(spa, "Web Application (SPA)", "Vue 3 / PrimeVue / Vite / Leaflet", "Browser views, reactive state, session and REST gateway. Static files on Azure Storage.")
+ Container(api, "REST API", "ASP.NET Core 10 / C#", "One modular application with authorization, business rules, queries and subscriptions. Azure App Service.")
+ ContainerDb(db, "Operational database", "PostgreSQL 17 / Neon", "19 business tables: shipments, resources, readings, accounts and subscription orders.")
+}
+System_Ext(maps, "OpenStreetMap", "Map tile service")
+System_Ext(mail, "SMTP provider", "Recovery and commercial messages")
+System_Ext(videos, "YouTube", "Video hosting")
+Rel(visitor, landing, "Explores", "HTTPS")
+Rel(user, spa, "Uses the assigned profile", "Browser")
+Rel(landing, spa, "Opens registration or login with plan, period and language", "HTTPS link")
+Rel(landing, api, "Submits authorized contact inquiries", "HTTPS / JSON")
+Rel(landing, videos, "Embeds video players", "HTTPS / iframe")
+Rel(spa, api, "Queries resources and submits commands", "HTTPS / JSON / opaque Bearer session")
+Rel(spa, maps, "Loads tiles for reported coordinates", "HTTPS")
+Rel(api, db, "Reads and writes in a unit of work", "EF Core / Npgsql / SQL")
+Rel(api, mail, "Sends recovery and contact messages", "SMTP / TLS")
+
+SHOW_LEGEND()
+@enduml

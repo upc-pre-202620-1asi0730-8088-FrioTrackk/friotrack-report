@@ -1,0 +1,28 @@
+@startuml
+!pragma layout smetana
+!include <C4/C4_Component>
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
+LAYOUT_TOP_DOWN()
+
+title FríoTrack | System context
+
+Person(visitor, "Visitor", "Explores the service and selects a subscription plan.")
+Person(coordinator, "Logistics Coordinator", "Schedules shipments, manages resources and records incident response.")
+Person(client, "Cargo Client", "Consults assigned shipments and their traceability.")
+System(frio, "FríoTrack", "Coordinates refrigerated transport and preserves recorded conditions and actions.")
+System_Ext(maps, "OpenStreetMap", "Provides map tiles for reported positions.")
+System_Ext(mail, "SMTP provider", "Accepts password recovery and commercial contact messages.")
+System_Ext(videos, "YouTube", "Hosts product and team videos embedded in the landing.")
+Rel(visitor, frio, "Explores the proposal and registers a company")
+Rel(coordinator, frio, "Operates shipments and manages company access")
+Rel(client, frio, "Reviews assigned deliveries and incidents")
+Rel(frio, maps, "Displays reported shipment positions")
+Rel(frio, mail, "Requests recovery and commercial messages")
+Rel(frio, videos, "Embeds project videos")
+
+SHOW_LEGEND()
+@enduml

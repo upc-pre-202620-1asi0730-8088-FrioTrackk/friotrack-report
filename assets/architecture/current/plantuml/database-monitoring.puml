@@ -1,0 +1,62 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #476580
+skinparam linetype ortho
+skinparam dpi 120
+hide methods
+hide circle
+top to bottom direction
+
+title FríoTrack | PostgreSQL | Monitoring and Telemetry
+
+entity "shipment_monitorings" as shipment_monitorings {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * shipment_id : VARCHAR(100) <<FK, UQ>>
+  {field} * min_temp : NUMERIC
+  {field} * max_temp : NUMERIC
+  {field} * min_humidity : NUMERIC
+  {field} * max_humidity : NUMERIC
+  {field} * tolerance_minutes : INTEGER
+  {field} * max_silence_minutes : INTEGER
+  {field} * signal_status : VARCHAR(2000)
+  {field} * started_at : TIMESTAMPTZ
+  {field} stopped_at : TIMESTAMPTZ
+  {field} last_reading_at : TIMESTAMPTZ
+}
+entity "sensor_readings" as sensor_readings {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * monitoring_id : VARCHAR(100) <<FK>>
+  {field} * temperature : NUMERIC
+  {field} * humidity : NUMERIC
+  {field} * at : TIMESTAMPTZ
+  {field} * within_range : BOOLEAN
+  {field} * is_demonstration : BOOLEAN
+}
+entity "position_reports" as position_reports {
+  {field} * id : VARCHAR(100) <<PK>>
+  --
+  {field} * monitoring_id : VARCHAR(100) <<FK>>
+  {field} * reading_id : VARCHAR(100) <<FK, UQ>>
+  {field} * latitude : NUMERIC
+  {field} * longitude : NUMERIC
+  {field} * at : TIMESTAMPTZ
+}
+entity "shipments [reference]" as shipments {
+  {field} * id : VARCHAR(100) <<PK>>
+}
+shipment_monitorings ||--o{ position_reports : monitoring_id
+sensor_readings ||--o| position_reports : reading_id
+shipment_monitorings ||--o{ sensor_readings : monitoring_id
+shipments ||--o| shipment_monitorings : shipment_id
+legend bottom
+PK = primary key | FK = foreign key | UQ = unique | * = NOT NULL
+References show only the referenced key. Foreign keys match the published PostgreSQL schema.
+endlegend
+@enduml
