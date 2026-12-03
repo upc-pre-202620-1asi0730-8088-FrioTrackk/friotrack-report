@@ -130,6 +130,8 @@ Los aportes históricos de Benjamin Bardales y Joaquín Daga permanecen en el co
 
 Las cuatro capturas corresponden al corte acumulado compartido por el equipo para el cierre. Cada gráfico pertenece al repositorio indicado; sus conteos no representan aportes exclusivos de un sprint. Los [commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/main/) y los [Pull Requests](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/pulls?q=is%3Apr+is%3Amerged) permiten consultar los cambios y sus autores. Las capturas de ramas y commits de los cuatro productos se reúnen en el Anexo B.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## Contenido
 
   - [Student Outcome](#student-outcome)
