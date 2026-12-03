@@ -117,6 +117,27 @@ current_schema=json.loads((current/'schema.json').read_text(encoding='utf-8'))
 assert len(current_schema['tables'])==19 and len(current_schema['foreignKeys'])==33, 'Current schema coverage is incomplete'
 assert 'subscription_orders' in current_schema['tables'], 'Payment persistence is missing'
 
+plantuml=current/'plantuml'
+diagram_catalog=json.loads((plantuml/'manifest.json').read_text(encoding='utf-8'))
+diagram_types=collections.Counter()
+for entry in diagram_catalog['diagrams']:
+    diagram_types[entry['type']]+=1
+    assert 'assets/architecture/current/plantuml/'+entry['svg'] in text, 'Current diagram is not embedded: '+entry['id']
+    for extension,digest in entry['sha256'].items():
+        asset=plantuml/(entry['id']+'.'+extension)
+        assert asset.is_file() and hashlib.sha256(asset.read_bytes()).hexdigest()==digest, 'Diagram differs from its source manifest: '+entry['id']
+    source=(plantuml/entry['source']).read_text(encoding='utf-8')
+    assert source.startswith('@startuml') and source.rstrip().endswith('@enduml'), 'Invalid PlantUML boundary: '+entry['id']
+    assert not re.search(r'!include(?:url)?\s+https?://',source), 'Use local standard-library includes: '+entry['id']
+    svg=ET.parse(plantuml/entry['svg']).getroot()
+    assert svg.tag.endswith('svg') and not re.search(r'Syntax Error|Unable to parse', ''.join(svg.itertext())), 'Invalid rendered diagram: '+entry['id']
+    assert (plantuml/entry['png']).read_bytes().startswith(b'\x89PNG\r\n\x1a\n'), 'Invalid PNG: '+entry['id']
+assert set(diagram_types)=={'C4','UML','ERD'}, 'Missing diagram family'
+erd_views=[entry for entry in diagram_catalog['diagrams'] if entry['type']=='ERD']
+assert set().union(*(set(entry['tables']) for entry in erd_views))==set(current_schema['tables']), 'ERD table coverage differs from PostgreSQL'
+assert set().union(*(set(entry['foreignKeys']) for entry in erd_views))=={fk['constraint_name'] for fk in current_schema['foreignKeys']}, 'ERD foreign-key coverage differs from PostgreSQL'
+results['currentDiagrams']=dict(diagram_types)
+
 document_links=collections.Counter()
 supplemental_docs = {
     'av2': [*(repo/'docs/av2').glob('*.md'), av2/'README.md'],

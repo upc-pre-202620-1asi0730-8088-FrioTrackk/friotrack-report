@@ -78,3 +78,7 @@ a {color:black;}
 #student-outcome {break-before:page;}
 
 #contenido { break-before: page; page-break-before: always; }
+
+@page architecture-portrait { size: A4 portrait; margin: 15mm; }
+.architecture-figure.architecture-portrait { page: architecture-portrait; }
+.architecture-figure.architecture-portrait img { max-height: 205mm; }
