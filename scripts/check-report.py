@@ -43,8 +43,10 @@ for n in (1,2):
 results={'localLinksChecked':local,'brokenLinks':broken,'stories':len(storyrows),'scenarioMarkers':len(re.findall(r'\*\*Escenario \d+:\*\*',stories)),'incompleteGherkin':gherkin,'storyIds':[re.search(r'\*\*((?:US|TS)\d+)\*\*',x)[1] for x in storyrows],'sprints':sprints,'boundedContextHeadings':re.findall(r'^#### BC.+$',text,re.M)}
 
 assert not broken, broken
-assert len(storyrows)==43 and results['scenarioMarkers']==86 and not gherkin, 'Incomplete story scenarios'
-assert all(not s['invalidHours'] and not s['invalidStatus'] for s in sprints.values()), 'Invalid backlog values'
+assert len(storyrows)==43 and not gherkin, 'Incomplete story scenarios'
+scenario_counts=[len(re.findall(r'\*\*Escenario \d+:\*\*', row)) for row in storyrows]
+assert len(set(scenario_counts))>1 and max(scenario_counts)>=4, 'Story scenarios must reflect different scopes'
+assert all(not s['invalidHours'] and not s['invalidStatus'] and set(s['status'])=={'To Do'} for s in sprints.values()), 'Invalid review backlog values'
 assert 'IAM' in results['boundedContextHeadings'][-1], 'Generic context must follow operational contexts'
 for phrase in ['Nuestro enfoque es','Consideramos que aporta','Esto se confirmará cuando']:
     assert text.count(phrase)==4, 'Missing Sprint Goal template clause: '+phrase
@@ -139,15 +141,15 @@ assert all(4<=int(row['Proposed Estimation Hours'])<=8 for row in proposal), 'In
 assert all(row['Proposed Status'] in ('To Do','In Process','To Review','Done') for row in proposal), 'Invalid proposed status'
 closure=list(csv.DictReader((repo/'assets/annexes/sprint3-backlog.csv').open(encoding='utf-8-sig',newline='')))
 assert closure and len({row['Task Id'] for row in closure})==len(closure), 'Invalid Sprint 3 closure identifiers'
-assert all(row['Status']=='Done' and row['Evidence'].strip() for row in closure), 'Closed tasks require Done and evidence'
-assert all(4<=int(row['Estimation (Hours)'])<=8 for row in closure), 'Closed tasks must take 4–8 hours'
+assert all(row['Status']=='To Do' and row['Evidence'].strip() for row in closure), 'Review tasks require To Do and an evidence reference'
+assert all(4<=int(row['Estimation (Hours)'])<=8 for row in closure), 'Review tasks must take 4–8 hours'
 hypothesis=text.split('#### 1.2.2.3.',1)[1].split('#### 1.2.2.4.',1)[0]
 assert hypothesis.count('*Creemos que lograremos*')==7 and '*We believe' not in hypothesis, 'Hypotheses must be in Spanish'
 sprint3goal=re.search(r'^\| Objetivo del Sprint 3 \| (.+) \|$',text,re.M)[1]
 assert not re.search(r'\b(?:API|REST|PostgreSQL|EF Core|SDK)\b',sprint3goal), 'Sprint 3 goal must describe a business result'
 final_backlog=list(csv.DictReader((repo/'assets/annexes/sprint4-backlog.csv').open(encoding='utf-8-sig',newline='')))
 assert len({row['Task Id'] for row in final_backlog})==len(final_backlog), 'Duplicate Sprint 4 task'
-assert all(4<=int(row['Estimation (Hours)'])<=8 and row['Status'] in ('To Do','In Process','To Review','Done') for row in final_backlog), 'Invalid Sprint 4 task'
+assert all(4<=int(row['Estimation (Hours)'])<=8 and row['Status']=='To Do' for row in final_backlog), 'Invalid Sprint 4 task'
 for row in final_backlog:
     task_id = row['Task Id']
     assert row['Assigned To'].strip(), f'{task_id} is missing an assignee'

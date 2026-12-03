@@ -1,0 +1,212 @@
+[
+  {
+    "id": "database-overview",
+    "title": "Relational overview \u00b7 Keys and foreign key relationships",
+    "tables": [
+      "alerts",
+      "auth_sessions",
+      "corrective_actions",
+      "drivers",
+      "fleet_allocations",
+      "incidents",
+      "notifications",
+      "organizations",
+      "password_reset_tokens",
+      "position_reports",
+      "sensor_readings",
+      "sensors",
+      "shipment_history",
+      "shipment_monitorings",
+      "shipments",
+      "subscription_orders",
+      "thermal_reports",
+      "users",
+      "vehicles"
+    ],
+    "referenceTables": [],
+    "foreignKeys": [
+      "FK_alerts_shipments_shipment_id",
+      "FK_alerts_sensor_readings_trigger_reading_id",
+      "FK_auth_sessions_users_user_id",
+      "FK_corrective_actions_users_actor_id",
+      "FK_corrective_actions_alerts_alert_id",
+      "FK_drivers_organizations_organization_id",
+      "FK_fleet_allocations_drivers_driver_id",
+      "FK_fleet_allocations_shipments_shipment_id",
+      "FK_fleet_allocations_vehicles_vehicle_id",
+      "FK_incidents_users_actor_id",
+      "FK_incidents_shipments_shipment_id",
+      "FK_notifications_users_recipient_id",
+      "FK_notifications_shipments_shipment_id",
+      "FK_password_reset_tokens_users_user_id",
+      "FK_position_reports_shipment_monitorings_monitoring_id",
+      "FK_position_reports_sensor_readings_reading_id",
+      "FK_sensor_readings_shipment_monitorings_monitoring_id",
+      "FK_sensors_organizations_organization_id",
+      "FK_sensors_vehicles_vehicle_id",
+      "FK_shipment_history_users_actor_id",
+      "FK_shipment_history_shipments_shipment_id",
+      "FK_shipment_monitorings_shipments_shipment_id",
+      "FK_shipments_users_coordinator_id",
+      "FK_shipments_users_customer_id",
+      "FK_shipments_drivers_driver_id",
+      "FK_shipments_organizations_organization_id",
+      "FK_shipments_vehicles_vehicle_id",
+      "FK_subscription_orders_organizations_organization_id",
+      "FK_subscription_orders_users_user_id",
+      "FK_thermal_reports_users_generated_by",
+      "FK_thermal_reports_shipments_shipment_id",
+      "FK_users_organizations_organization_id",
+      "FK_vehicles_organizations_organization_id"
+    ],
+    "svg": "database-overview.svg",
+    "drawio": "database-overview.drawio"
+  },
+  {
+    "id": "database-iam",
+    "title": "Identity and Access Management",
+    "tables": [
+      "organizations",
+      "users",
+      "auth_sessions",
+      "password_reset_tokens"
+    ],
+    "referenceTables": [],
+    "foreignKeys": [
+      "FK_auth_sessions_users_user_id",
+      "FK_password_reset_tokens_users_user_id",
+      "FK_users_organizations_organization_id"
+    ],
+    "svg": "database-iam.svg",
+    "drawio": "database-iam.drawio"
+  },
+  {
+    "id": "database-shipments",
+    "title": "Shipment Management",
+    "tables": [
+      "shipments",
+      "shipment_history",
+      "organizations",
+      "users",
+      "vehicles",
+      "drivers"
+    ],
+    "referenceTables": [
+      "drivers",
+      "organizations",
+      "users",
+      "vehicles"
+    ],
+    "foreignKeys": [
+      "FK_shipment_history_users_actor_id",
+      "FK_shipment_history_shipments_shipment_id",
+      "FK_shipments_users_coordinator_id",
+      "FK_shipments_users_customer_id",
+      "FK_shipments_drivers_driver_id",
+      "FK_shipments_organizations_organization_id",
+      "FK_shipments_vehicles_vehicle_id"
+    ],
+    "svg": "database-shipments.svg",
+    "drawio": "database-shipments.drawio"
+  },
+  {
+    "id": "database-monitoring",
+    "title": "Monitoring and Telemetry",
+    "tables": [
+      "shipment_monitorings",
+      "sensor_readings",
+      "position_reports",
+      "shipments"
+    ],
+    "referenceTables": [
+      "shipments"
+    ],
+    "foreignKeys": [
+      "FK_position_reports_shipment_monitorings_monitoring_id",
+      "FK_position_reports_sensor_readings_reading_id",
+      "FK_sensor_readings_shipment_monitorings_monitoring_id",
+      "FK_shipment_monitorings_shipments_shipment_id"
+    ],
+    "svg": "database-monitoring.svg",
+    "drawio": "database-monitoring.drawio"
+  },
+  {
+    "id": "database-fleet",
+    "title": "Fleet and Resource Management",
+    "tables": [
+      "vehicles",
+      "drivers",
+      "sensors",
+      "fleet_allocations",
+      "organizations",
+      "shipments"
+    ],
+    "referenceTables": [
+      "organizations",
+      "shipments"
+    ],
+    "foreignKeys": [
+      "FK_drivers_organizations_organization_id",
+      "FK_fleet_allocations_drivers_driver_id",
+      "FK_fleet_allocations_shipments_shipment_id",
+      "FK_fleet_allocations_vehicles_vehicle_id",
+      "FK_sensors_organizations_organization_id",
+      "FK_sensors_vehicles_vehicle_id",
+      "FK_vehicles_organizations_organization_id"
+    ],
+    "svg": "database-fleet.svg",
+    "drawio": "database-fleet.drawio"
+  },
+  {
+    "id": "database-alerts",
+    "title": "Alert and Reporting",
+    "tables": [
+      "alerts",
+      "corrective_actions",
+      "incidents",
+      "notifications",
+      "thermal_reports",
+      "shipments",
+      "users",
+      "sensor_readings"
+    ],
+    "referenceTables": [
+      "sensor_readings",
+      "shipments",
+      "users"
+    ],
+    "foreignKeys": [
+      "FK_alerts_shipments_shipment_id",
+      "FK_alerts_sensor_readings_trigger_reading_id",
+      "FK_corrective_actions_users_actor_id",
+      "FK_corrective_actions_alerts_alert_id",
+      "FK_incidents_users_actor_id",
+      "FK_incidents_shipments_shipment_id",
+      "FK_notifications_users_recipient_id",
+      "FK_notifications_shipments_shipment_id",
+      "FK_thermal_reports_users_generated_by",
+      "FK_thermal_reports_shipments_shipment_id"
+    ],
+    "svg": "database-alerts.svg",
+    "drawio": "database-alerts.drawio"
+  },
+  {
+    "id": "database-billing",
+    "title": "Subscriptions",
+    "tables": [
+      "subscription_orders",
+      "organizations",
+      "users"
+    ],
+    "referenceTables": [
+      "organizations",
+      "users"
+    ],
+    "foreignKeys": [
+      "FK_subscription_orders_organizations_organization_id",
+      "FK_subscription_orders_users_user_id"
+    ],
+    "svg": "database-billing.svg",
+    "drawio": "database-billing.drawio"
+  }
+]

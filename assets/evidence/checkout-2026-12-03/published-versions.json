@@ -1,0 +1,74 @@
+[
+  {
+    "repository": "friotrack-platform",
+    "version": "v0.5.1",
+    "main": "fd75a195366801f8f780d48716b3909378f83746",
+    "developAligned": true,
+    "pullRequest": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/pull/11",
+    "checks": [
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "repository": "friotrack-webapp",
+    "version": "v0.5.1",
+    "main": "acdb2b87beab615a9518e343610c03c96710b251",
+    "developAligned": true,
+    "pullRequest": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/pull/15",
+    "checks": [
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "repository": "friotrack-website",
+    "version": "v0.3.1",
+    "main": "d8d03d6248a52ed722a56501b1ac0d74c11e36f5",
+    "developAligned": true,
+    "pullRequest": "https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/pull/22",
+    "checks": [
+      {
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "report-build-status",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  }
+]

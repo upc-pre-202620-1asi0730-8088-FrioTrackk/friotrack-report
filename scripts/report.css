@@ -76,3 +76,5 @@ a {color:black;}
 .outcome-table tr {break-inside:auto;}
 .outcome-table td {vertical-align:top;line-height:1.45;}
 #student-outcome {break-before:page;}
+
+#contenido { break-before: page; page-break-before: always; }

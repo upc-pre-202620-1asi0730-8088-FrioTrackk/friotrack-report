@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1750" height="934" viewBox="0 0 1750 934">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="35" font-family="Arial" font-size="25" font-weight="bold">FríoTrack · Shipment Management</text>
+<text x="30" y="65" font-family="Arial" font-size="16">PostgreSQL 17 · PK: primary key · FK: foreign key · UQ: unique · ?: nullable · Reference: key only</text>
+<text x="30" y="88" font-family="Arial" font-size="15">Parent → child cardinalities: 1 or 0..1 → 0..N; a unique foreign key limits the child to 0..1. Snapshot: 2026-12-03.</text>
+<path d="M 640,227.0 L 615,227.0 L 620,230 L 620,780 L 540,780 L 535,778.0 L 510,778.0" fill="none" stroke="#755b86" stroke-width="1.7"/>
+<text x="636" y="222.0" text-anchor="end" font-family="Arial" font-size="12" fill="#755b86">0..N</text>
+<text x="514" y="773.0" text-anchor="start" font-family="Arial" font-size="12" fill="#755b86">1</text>
+<path d="M 640,205.0 L 615,205.0 L 620,200 L 620,180 L 540,180 L 535,183.0 L 510,183.0" fill="none" stroke="#325f8c" stroke-width="1.7"/>
+<text x="636" y="200.0" text-anchor="end" font-family="Arial" font-size="12" fill="#325f8c">0..N</text>
+<text x="514" y="178.0" text-anchor="start" font-family="Arial" font-size="12" fill="#325f8c">1</text>
+<path d="M 70,227.0 L 45,227.0 L 40,230 L 40,690 L 540,690 L 540,780 L 535,778.0 L 510,778.0" fill="none" stroke="#4c7461" stroke-width="1.7"/>
+<text x="66" y="222.0" text-anchor="end" font-family="Arial" font-size="12" fill="#4c7461">0..N</text>
+<text x="514" y="773.0" text-anchor="start" font-family="Arial" font-size="12" fill="#4c7461">1</text>
+<path d="M 70,249.0 L 45,249.0 L 40,250 L 50,250 L 50,680 L 530,680 L 530,780 L 540,780 L 535,778.0 L 510,778.0" fill="none" stroke="#755b86" stroke-width="1.7"/>
+<text x="66" y="244.0" text-anchor="end" font-family="Arial" font-size="12" fill="#755b86">0..N</text>
+<text x="514" y="773.0" text-anchor="start" font-family="Arial" font-size="12" fill="#755b86">1</text>
+<path d="M 510,293.0 L 535,293.0 L 540,290 L 540,680 L 1180,680 L 1180,780 L 1185,778.0 L 1210,778.0" fill="none" stroke="#325f8c" stroke-width="1.7"/>
+<text x="514" y="288.0" text-anchor="start" font-family="Arial" font-size="12" fill="#325f8c">0..N</text>
+<text x="1206" y="773.0" text-anchor="end" font-family="Arial" font-size="12" fill="#325f8c">1</text>
+<path d="M 510,205.0 L 535,205.0 L 540,200 L 540,100 L 1180,100 L 1180,180 L 1185,183.0 L 1210,183.0" fill="none" stroke="#8b5844" stroke-width="1.7"/>
+<text x="514" y="200.0" text-anchor="start" font-family="Arial" font-size="12" fill="#8b5844">0..N</text>
+<text x="1206" y="178.0" text-anchor="end" font-family="Arial" font-size="12" fill="#8b5844">1</text>
+<path d="M 510,271.0 L 535,271.0 L 540,270 L 610,270 L 610,780 L 620,780 L 615,778.0 L 640,778.0" fill="none" stroke="#4c7461" stroke-width="1.7"/>
+<text x="514" y="266.0" text-anchor="start" font-family="Arial" font-size="12" fill="#4c7461">0..N</text>
+<text x="636" y="773.0" text-anchor="end" font-family="Arial" font-size="12" fill="#4c7461">1</text>
+<rect x="70" y="120" width="440" height="480" fill="white" stroke="#384b5d" stroke-width="1.5"/>
+<rect x="70" y="120" width="440" height="47" fill="#185b93"/>
+<text x="82" y="149" fill="white" font-family="Arial" font-size="20" font-weight="bold">shipments</text>
+<rect x="71" y="171" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="188" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">PK</text>
+<text x="140" y="188" font-family="Arial" font-size="15">id</text>
+<text x="501" y="188" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<text x="79" y="210" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="140" y="210" font-family="Arial" font-size="15">organization_id</text>
+<text x="501" y="210" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="71" y="215" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="232" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="140" y="232" font-family="Arial" font-size="15">coordinator_id</text>
+<text x="501" y="232" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<text x="79" y="254" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="140" y="254" font-family="Arial" font-size="15">customer_id</text>
+<text x="501" y="254" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="71" y="259" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="276" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="140" y="276" font-family="Arial" font-size="15">vehicle_id</text>
+<text x="501" y="276" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<text x="79" y="298" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="140" y="298" font-family="Arial" font-size="15">driver_id</text>
+<text x="501" y="298" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="71" y="303" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="320" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="320" font-family="Arial" font-size="15">cargo</text>
+<text x="501" y="320" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(2000)</text>
+<text x="79" y="342" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="342" font-family="Arial" font-size="15">weight</text>
+<text x="501" y="342" text-anchor="end" font-family="Arial" font-size="12" fill="#444">numeric</text>
+<rect x="71" y="347" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="364" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="364" font-family="Arial" font-size="15">origin</text>
+<text x="501" y="364" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(2000)</text>
+<text x="79" y="386" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="386" font-family="Arial" font-size="15">destination</text>
+<text x="501" y="386" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(2000)</text>
+<rect x="71" y="391" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="408" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="408" font-family="Arial" font-size="15">departure</text>
+<text x="501" y="408" text-anchor="end" font-family="Arial" font-size="12" fill="#444">timestamptz</text>
+<text x="79" y="430" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="430" font-family="Arial" font-size="15">arrival</text>
+<text x="501" y="430" text-anchor="end" font-family="Arial" font-size="12" fill="#444">timestamptz</text>
+<rect x="71" y="435" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="452" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="452" font-family="Arial" font-size="15">status</text>
+<text x="501" y="452" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(2000)</text>
+<text x="79" y="474" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="474" font-family="Arial" font-size="15">version</text>
+<text x="501" y="474" text-anchor="end" font-family="Arial" font-size="12" fill="#444">bigint</text>
+<rect x="71" y="479" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="496" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="496" font-family="Arial" font-size="15">min_temp</text>
+<text x="501" y="496" text-anchor="end" font-family="Arial" font-size="12" fill="#444">numeric</text>
+<text x="79" y="518" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="518" font-family="Arial" font-size="15">max_temp</text>
+<text x="501" y="518" text-anchor="end" font-family="Arial" font-size="12" fill="#444">numeric</text>
+<rect x="71" y="523" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="540" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="540" font-family="Arial" font-size="15">min_humidity</text>
+<text x="501" y="540" text-anchor="end" font-family="Arial" font-size="12" fill="#444">numeric</text>
+<text x="79" y="562" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="562" font-family="Arial" font-size="15">max_humidity</text>
+<text x="501" y="562" text-anchor="end" font-family="Arial" font-size="12" fill="#444">numeric</text>
+<rect x="71" y="567" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="584" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="140" y="584" font-family="Arial" font-size="15">tolerance_minutes</text>
+<text x="501" y="584" text-anchor="end" font-family="Arial" font-size="12" fill="#444">int</text>
+<rect x="640" y="120" width="440" height="194" fill="white" stroke="#384b5d" stroke-width="1.5"/>
+<rect x="640" y="120" width="440" height="47" fill="#185b93"/>
+<text x="652" y="149" fill="white" font-family="Arial" font-size="20" font-weight="bold">shipment_history</text>
+<rect x="641" y="171" width="438" height="22" fill="#f4f6f8"/>
+<text x="649" y="188" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">PK</text>
+<text x="710" y="188" font-family="Arial" font-size="15">id</text>
+<text x="1071" y="188" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<text x="649" y="210" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="710" y="210" font-family="Arial" font-size="15">shipment_id</text>
+<text x="1071" y="210" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="641" y="215" width="438" height="22" fill="#f4f6f8"/>
+<text x="649" y="232" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">FK</text>
+<text x="710" y="232" font-family="Arial" font-size="15">actor_id</text>
+<text x="1071" y="232" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<text x="649" y="254" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="710" y="254" font-family="Arial" font-size="15">action</text>
+<text x="1071" y="254" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(2000)</text>
+<rect x="641" y="259" width="438" height="22" fill="#f4f6f8"/>
+<text x="649" y="276" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="710" y="276" font-family="Arial" font-size="15">note</text>
+<text x="1071" y="276" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(2000)</text>
+<text x="649" y="298" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93"></text>
+<text x="710" y="298" font-family="Arial" font-size="15">at</text>
+<text x="1071" y="298" text-anchor="end" font-family="Arial" font-size="12" fill="#444">timestamptz</text>
+<rect x="1210" y="120" width="440" height="84" fill="white" stroke="#384b5d" stroke-width="1.5"/>
+<rect x="1210" y="120" width="440" height="47" fill="#667480"/>
+<text x="1222" y="149" fill="white" font-family="Arial" font-size="20" font-weight="bold">organizations [reference]</text>
+<rect x="1211" y="171" width="438" height="22" fill="#f4f6f8"/>
+<text x="1219" y="188" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">PK</text>
+<text x="1280" y="188" font-family="Arial" font-size="15">id</text>
+<text x="1641" y="188" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="70" y="715" width="440" height="84" fill="white" stroke="#384b5d" stroke-width="1.5"/>
+<rect x="70" y="715" width="440" height="47" fill="#667480"/>
+<text x="82" y="744" fill="white" font-family="Arial" font-size="20" font-weight="bold">users [reference]</text>
+<rect x="71" y="766" width="438" height="22" fill="#f4f6f8"/>
+<text x="79" y="783" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">PK</text>
+<text x="140" y="783" font-family="Arial" font-size="15">id</text>
+<text x="501" y="783" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="640" y="715" width="440" height="84" fill="white" stroke="#384b5d" stroke-width="1.5"/>
+<rect x="640" y="715" width="440" height="47" fill="#667480"/>
+<text x="652" y="744" fill="white" font-family="Arial" font-size="20" font-weight="bold">vehicles [reference]</text>
+<rect x="641" y="766" width="438" height="22" fill="#f4f6f8"/>
+<text x="649" y="783" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">PK</text>
+<text x="710" y="783" font-family="Arial" font-size="15">id</text>
+<text x="1071" y="783" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+<rect x="1210" y="715" width="440" height="84" fill="white" stroke="#384b5d" stroke-width="1.5"/>
+<rect x="1210" y="715" width="440" height="47" fill="#667480"/>
+<text x="1222" y="744" fill="white" font-family="Arial" font-size="20" font-weight="bold">drivers [reference]</text>
+<rect x="1211" y="766" width="438" height="22" fill="#f4f6f8"/>
+<text x="1219" y="783" font-family="Arial" font-size="11" font-weight="bold" fill="#185b93">PK</text>
+<text x="1280" y="783" font-family="Arial" font-size="15">id</text>
+<text x="1641" y="783" text-anchor="end" font-family="Arial" font-size="12" fill="#444">varchar(100)</text>
+</svg>

@@ -1,1 +1,475 @@
-<mxfile host="app.diagrams.net" type="device" version="26.0.0"><diagram id="database-overview" name="4.8.1 · FríoTrack · Modelo relacional"><mxGraphModel dx="1900" dy="1780" grid="0" gridSize="24" page="0" pageWidth="1900" pageHeight="1780" background="#ffffff"><root><mxCell id="0" /><mxCell id="1" parent="0" /><mxCell id="text-1" value="4.8.1 · FríoTrack · Modelo relacional" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontStyle=1;fontColor=#222;spacing=3;" parent="1" vertex="1"><mxGeometry x="32" y="17" width="1836" height="42" as="geometry" /></mxCell><mxCell id="text-2" value="19 tablas · 33 claves foráneas · PostgreSQL 17 / EF Core" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#555;spacing=3;" parent="1" vertex="1"><mxGeometry x="32" y="65" width="1836" height="28" as="geometry" /></mxCell><mxCell id="context-package" value=" " style="rounded=1;arcSize=0;fillColor=none;strokeColor=#333;strokeWidth=1.2;dashed=0;shadow=0;" parent="1" vertex="1"><mxGeometry x="26" y="140" width="1848" height="1575" as="geometry" /></mxCell><mxCell id="v-3" value=" " style="rounded=1;arcSize=7;fillColor=white;strokeColor=#333;strokeWidth=1.2;dashed=0;shadow=0;" parent="1" vertex="1"><mxGeometry x="26" y="111" width="272.0" height="29" as="geometry" /></mxCell><mxCell id="text-4" value="Database · Modelo relacional" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#222;spacing=3;" parent="1" vertex="1"><mxGeometry x="31" y="113" width="262.0" height="25" as="geometry" /></mxCell><mxCell id="alerts" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="140" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-5" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="alerts" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-6" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="alerts" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-7" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="alerts" vertex="1"><mxGeometry x="237.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-8" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="alerts" vertex="1"><mxGeometry x="240.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-9" value="alerts" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="alerts" vertex="1"><mxGeometry x="268.5" y="7" width="85.0" height="31" as="geometry" /></mxCell><mxCell id="text-10" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="alerts" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-11" value="11 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="alerts" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-12" value="FK: sensor_readings, shipments" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="alerts" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="auth_sessions" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="655" y="140" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-13" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="auth_sessions" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-14" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="auth_sessions" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-15" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="auth_sessions" vertex="1"><mxGeometry x="198.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-16" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="auth_sessions" vertex="1"><mxGeometry x="201.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-17" value="auth_sessions" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="auth_sessions" vertex="1"><mxGeometry x="229.0" y="7" width="164.0" height="31" as="geometry" /></mxCell><mxCell id="text-18" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="auth_sessions" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-19" value="3 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="auth_sessions" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-20" value="FK: users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="auth_sessions" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="corrective_actions" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="1265" y="140" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-21" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="corrective_actions" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-22" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="corrective_actions" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-23" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="corrective_actions" vertex="1"><mxGeometry x="182.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-24" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="corrective_actions" vertex="1"><mxGeometry x="185.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-25" value="corrective_actions" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="corrective_actions" vertex="1"><mxGeometry x="213.5" y="7" width="195.0" height="31" as="geometry" /></mxCell><mxCell id="text-26" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="corrective_actions" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-27" value="6 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="corrective_actions" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-28" value="FK: alerts, users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="corrective_actions" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="drivers" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="360" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-29" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="drivers" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-30" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="drivers" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-31" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="drivers" vertex="1"><mxGeometry x="232.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-32" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="drivers" vertex="1"><mxGeometry x="235.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-33" value="drivers" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="drivers" vertex="1"><mxGeometry x="263.0" y="7" width="96.0" height="31" as="geometry" /></mxCell><mxCell id="text-34" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="drivers" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-35" value="5 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="drivers" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-36" value="FK: organizations" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="drivers" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="fleet_allocations" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="655" y="360" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-37" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="fleet_allocations" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-38" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="fleet_allocations" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-39" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="fleet_allocations" vertex="1"><mxGeometry x="191.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-40" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="fleet_allocations" vertex="1"><mxGeometry x="194.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-41" value="fleet_allocations" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="fleet_allocations" vertex="1"><mxGeometry x="222.5" y="7" width="177.0" height="31" as="geometry" /></mxCell><mxCell id="text-42" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="fleet_allocations" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-43" value="8 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="fleet_allocations" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-44" value="FK: drivers, shipments, vehicles" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="fleet_allocations" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="incidents" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="1265" y="360" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-45" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="incidents" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-46" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="incidents" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-47" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="incidents" vertex="1"><mxGeometry x="222.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-48" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="incidents" vertex="1"><mxGeometry x="225.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-49" value="incidents" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="incidents" vertex="1"><mxGeometry x="253.5" y="7" width="115.0" height="31" as="geometry" /></mxCell><mxCell id="text-50" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="incidents" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-51" value="5 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="incidents" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-52" value="FK: shipments, users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="incidents" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="notifications" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="580" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-53" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="notifications" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-54" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="notifications" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-55" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="notifications" vertex="1"><mxGeometry x="210.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-56" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="notifications" vertex="1"><mxGeometry x="213.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-57" value="notifications" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="notifications" vertex="1"><mxGeometry x="241.0" y="7" width="140.0" height="31" as="geometry" /></mxCell><mxCell id="text-58" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="notifications" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-59" value="6 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="notifications" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-60" value="FK: shipments, users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="notifications" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="organizations" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="655" y="580" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-61" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="organizations" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-62" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="organizations" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-63" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="organizations" vertex="1"><mxGeometry x="203.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-64" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="organizations" vertex="1"><mxGeometry x="206.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-65" value="organizations" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="organizations" vertex="1"><mxGeometry x="234.0" y="7" width="154.0" height="31" as="geometry" /></mxCell><mxCell id="text-66" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="organizations" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-67" value="2 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="organizations" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-68" value="Sin dependencias de clave foránea" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="organizations" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="password_reset_tokens" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="1265" y="580" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-69" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="password_reset_tokens" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-70" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="password_reset_tokens" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-71" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="password_reset_tokens" vertex="1"><mxGeometry x="157.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-72" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="password_reset_tokens" vertex="1"><mxGeometry x="160.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-73" value="password_reset_tokens" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="password_reset_tokens" vertex="1"><mxGeometry x="188.5" y="7" width="245.0" height="31" as="geometry" /></mxCell><mxCell id="text-74" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="password_reset_tokens" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-75" value="5 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="password_reset_tokens" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-76" value="FK: users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="password_reset_tokens" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="position_reports" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="800" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-77" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="position_reports" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-78" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="position_reports" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-79" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="position_reports" vertex="1"><mxGeometry x="192.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-80" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="position_reports" vertex="1"><mxGeometry x="195.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-81" value="position_reports" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="position_reports" vertex="1"><mxGeometry x="223.0" y="7" width="176.0" height="31" as="geometry" /></mxCell><mxCell id="text-82" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="position_reports" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-83" value="6 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="position_reports" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-84" value="FK: sensor_readings, shipment_monitorings" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="position_reports" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="sensor_readings" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="655" y="800" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-85" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="sensor_readings" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-86" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="sensor_readings" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-87" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="sensor_readings" vertex="1"><mxGeometry x="188.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-88" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="sensor_readings" vertex="1"><mxGeometry x="191.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-89" value="sensor_readings" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="sensor_readings" vertex="1"><mxGeometry x="219.5" y="7" width="183.0" height="31" as="geometry" /></mxCell><mxCell id="text-90" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="sensor_readings" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-91" value="7 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="sensor_readings" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-92" value="FK: shipment_monitorings" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="sensor_readings" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="sensors" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="1265" y="800" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-93" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="sensors" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-94" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="sensors" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-95" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="sensors" vertex="1"><mxGeometry x="226.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-96" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="sensors" vertex="1"><mxGeometry x="229.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-97" value="sensors" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="sensors" vertex="1"><mxGeometry x="257.5" y="7" width="107.0" height="31" as="geometry" /></mxCell><mxCell id="text-98" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="sensors" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-99" value="5 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="sensors" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-100" value="FK: organizations, vehicles" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="sensors" vertex="1"><mxGeometry x="10" y="90.13999999999999" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="shipment_history" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="1020" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-101" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="shipment_history" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-102" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="shipment_history" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-103" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="shipment_history" vertex="1"><mxGeometry x="187.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-104" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="shipment_history" vertex="1"><mxGeometry x="190.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-105" value="shipment_history" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_history" vertex="1"><mxGeometry x="218.5" y="7" width="185.0" height="31" as="geometry" /></mxCell><mxCell id="text-106" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_history" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-107" value="6 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_history" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-108" value="FK: shipments, users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_history" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="shipment_monitorings" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="655" y="1020" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-109" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="shipment_monitorings" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-110" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="shipment_monitorings" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-111" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="shipment_monitorings" vertex="1"><mxGeometry x="166.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-112" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="shipment_monitorings" vertex="1"><mxGeometry x="169.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-113" value="shipment_monitorings" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_monitorings" vertex="1"><mxGeometry x="197.0" y="7" width="228.0" height="31" as="geometry" /></mxCell><mxCell id="text-114" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_monitorings" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-115" value="12 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_monitorings" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-116" value="FK: shipments" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="shipment_monitorings" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="shipments" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="1265" y="1020" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-117" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="shipments" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-118" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="shipments" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-119" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="shipments" vertex="1"><mxGeometry x="216.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-120" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="shipments" vertex="1"><mxGeometry x="219.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-121" value="shipments" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="shipments" vertex="1"><mxGeometry x="247.5" y="7" width="127.0" height="31" as="geometry" /></mxCell><mxCell id="text-122" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="shipments" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-123" value="19 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="shipments" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-124" value="FK: drivers, organizations, users, vehicles" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="shipments" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="subscription_orders" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="1240" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-125" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="subscription_orders" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-126" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="subscription_orders" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-127" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="subscription_orders" vertex="1"><mxGeometry x="176.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-128" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="subscription_orders" vertex="1"><mxGeometry x="179.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-129" value="subscription_orders" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="subscription_orders" vertex="1"><mxGeometry x="207.0" y="7" width="208.0" height="31" as="geometry" /></mxCell><mxCell id="text-130" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="subscription_orders" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-131" value="13 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="subscription_orders" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-132" value="FK: organizations, users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="subscription_orders" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="thermal_reports" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="655" y="1240" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-133" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="thermal_reports" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-134" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="thermal_reports" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-135" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="thermal_reports" vertex="1"><mxGeometry x="193.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-136" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="thermal_reports" vertex="1"><mxGeometry x="196.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-137" value="thermal_reports" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="thermal_reports" vertex="1"><mxGeometry x="224.5" y="7" width="173.0" height="31" as="geometry" /></mxCell><mxCell id="text-138" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="thermal_reports" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-139" value="5 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="thermal_reports" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-140" value="FK: shipments, users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="thermal_reports" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="users" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="1265" y="1240" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-141" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="users" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-142" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="users" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-143" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="users" vertex="1"><mxGeometry x="237.0" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-144" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="users" vertex="1"><mxGeometry x="240.0" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-145" value="users" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="users" vertex="1"><mxGeometry x="268.0" y="7" width="86.0" height="31" as="geometry" /></mxCell><mxCell id="text-146" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="users" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-147" value="10 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="users" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-148" value="FK: organizations" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="users" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="vehicles" value="" style="group;connectable=1;" parent="1" vertex="1"><mxGeometry x="45" y="1460" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-149" value=" " style="rounded=1;arcSize=2;fillColor=#f1f1f1;strokeColor=#555;strokeWidth=0.9;dashed=0;shadow=0;" parent="vehicles" vertex="1"><mxGeometry x="0" y="0" width="560" height="180" as="geometry" /></mxCell><mxCell id="v-150" value=" " style="endArrow=none;strokeColor=#555;strokeWidth=1;" parent="vehicles" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="0" y="64" as="sourcePoint" /><mxPoint x="560" y="64" as="targetPoint" /></mxGeometry></mxCell><mxCell id="v-151" value=" " style="ellipse;fillColor=#b8dabf;strokeColor=#555;" parent="vehicles" vertex="1"><mxGeometry x="225.5" y="9" width="24" height="24" as="geometry" /></mxCell><mxCell id="text-152" value="C" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#222;spacing=3;" parent="vehicles" vertex="1"><mxGeometry x="228.5" y="11" width="18" height="20" as="geometry" /></mxCell><mxCell id="text-153" value="vehicles" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#222;spacing=3;" parent="vehicles" vertex="1"><mxGeometry x="256.5" y="7" width="109.0" height="31" as="geometry" /></mxCell><mxCell id="text-154" value="«»" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#222;spacing=3;" parent="vehicles" vertex="1"><mxGeometry x="8" y="38" width="544" height="23" as="geometry" /></mxCell><mxCell id="text-155" value="5 columnas" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="vehicles" vertex="1"><mxGeometry x="10" y="68" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-156" value="FK: organizations" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#222;spacing=3;" parent="vehicles" vertex="1"><mxGeometry x="10" y="90.1400000000001" width="540" height="26.14" as="geometry" /></mxCell><mxCell id="text-157" value="El catálogo de columnas y relaciones conserva tipos, nulabilidad y claves foráneas." style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#555;spacing=3;" parent="1" vertex="1"><mxGeometry x="32" y="1740" width="1836" height="31" as="geometry" /></mxCell></root></mxGraphModel></diagram></mxfile>
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="database-overview" name="Relational overview · Keys and foreign key relationships">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="2320" pageHeight="1443">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fk0" value="1 : 0..N" edge="1" parent="1" source="alerts" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.66406;entryX=0;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="205.0" />
+              <mxPoint x="540" y="200" />
+              <mxPoint x="540" y="850" />
+              <mxPoint x="1180" y="850" />
+              <mxPoint x="1180" y="930" />
+              <mxPoint x="1185" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk1" value="0..1 : 0..N" edge="1" parent="1" source="alerts" target="sensor_readings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.83594;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="227.0" />
+              <mxPoint x="540" y="230" />
+              <mxPoint x="540" y="240" />
+              <mxPoint x="1180" y="240" />
+              <mxPoint x="1180" y="690" />
+              <mxPoint x="1185" y="691.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk2" value="1 : 0..N" edge="1" parent="1" source="auth_sessions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.80189;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="205.0" />
+              <mxPoint x="620" y="200" />
+              <mxPoint x="620" y="1160" />
+              <mxPoint x="1100" y="1160" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk3" value="1 : 0..N" edge="1" parent="1" source="corrective_actions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.83594;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="227.0" />
+              <mxPoint x="1180" y="230" />
+              <mxPoint x="1110" y="230" />
+              <mxPoint x="1110" y="1240" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk4" value="1 : 0..N" edge="1" parent="1" source="corrective_actions" target="alerts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=0;exitY=0.66406;entryX=1;entryY=0.49219;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="205.0" />
+              <mxPoint x="1180" y="200" />
+              <mxPoint x="1180" y="250" />
+              <mxPoint x="550" y="250" />
+              <mxPoint x="550" y="180" />
+              <mxPoint x="540" y="180" />
+              <mxPoint x="535" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk5" value="1 : 0..N" edge="1" parent="1" source="drivers" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=0;exitY=0.80189;entryX=1;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1755" y="205.0" />
+              <mxPoint x="1760" y="200" />
+              <mxPoint x="1760" y="340" />
+              <mxPoint x="2240" y="340" />
+              <mxPoint x="2240" y="430" />
+              <mxPoint x="2245" y="426.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk6" value="1 : 0..N" edge="1" parent="1" source="fleet_allocations" target="drivers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=1;exitY=0.86000;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="492.0" />
+              <mxPoint x="540" y="490" />
+              <mxPoint x="610" y="490" />
+              <mxPoint x="610" y="260" />
+              <mxPoint x="1750" y="260" />
+              <mxPoint x="1750" y="180" />
+              <mxPoint x="1760" y="180" />
+              <mxPoint x="1755" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk7" value="1 : 0..1" edge="1" parent="1" source="fleet_allocations" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=1;exitY=0.56667;entryX=0;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="448.0" />
+              <mxPoint x="540" y="450" />
+              <mxPoint x="600" y="450" />
+              <mxPoint x="600" y="840" />
+              <mxPoint x="1170" y="840" />
+              <mxPoint x="1170" y="930" />
+              <mxPoint x="1180" y="930" />
+              <mxPoint x="1185" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk8" value="1 : 0..N" edge="1" parent="1" source="fleet_allocations" target="vehicles" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.71333;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="470.0" />
+              <mxPoint x="540" y="470" />
+              <mxPoint x="590" y="470" />
+              <mxPoint x="590" y="1150" />
+              <mxPoint x="1180" y="1150" />
+              <mxPoint x="1180" y="1240" />
+              <mxPoint x="1185" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk9" value="1 : 0..N" edge="1" parent="1" source="incidents" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=0;exitY=0.83594;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="470.0" />
+              <mxPoint x="620" y="470" />
+              <mxPoint x="620" y="500" />
+              <mxPoint x="1090" y="500" />
+              <mxPoint x="1090" y="1240" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk10" value="1 : 0..N" edge="1" parent="1" source="incidents" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=1;exitY=0.66406;entryX=0;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1105" y="448.0" />
+              <mxPoint x="1100" y="450" />
+              <mxPoint x="1100" y="930" />
+              <mxPoint x="1180" y="930" />
+              <mxPoint x="1185" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk11" value="1 : 0..N" edge="1" parent="1" source="notifications" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.83594;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="470.0" />
+              <mxPoint x="1180" y="470" />
+              <mxPoint x="1120" y="470" />
+              <mxPoint x="1120" y="1240" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk12" value="1 : 0..N" edge="1" parent="1" source="notifications" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=0;exitY=0.66406;entryX=1;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="448.0" />
+              <mxPoint x="1180" y="450" />
+              <mxPoint x="1190" y="450" />
+              <mxPoint x="1190" y="850" />
+              <mxPoint x="1680" y="850" />
+              <mxPoint x="1680" y="930" />
+              <mxPoint x="1675" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk13" value="1 : 0..N" edge="1" parent="1" source="password_reset_tokens" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.80189;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="713.0" />
+              <mxPoint x="540" y="710" />
+              <mxPoint x="580" y="710" />
+              <mxPoint x="580" y="1240" />
+              <mxPoint x="620" y="1240" />
+              <mxPoint x="615" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk14" value="1 : 0..N" edge="1" parent="1" source="position_reports" target="shipment_monitorings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.66406;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="713.0" />
+              <mxPoint x="620" y="710" />
+              <mxPoint x="610" y="710" />
+              <mxPoint x="610" y="830" />
+              <mxPoint x="1100" y="830" />
+              <mxPoint x="1100" y="930" />
+              <mxPoint x="1105" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk15" value="1 : 0..1" edge="1" parent="1" source="position_reports" target="sensor_readings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=1;exitY=0.83594;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1105" y="735.0" />
+              <mxPoint x="1100" y="740" />
+              <mxPoint x="1180" y="740" />
+              <mxPoint x="1180" y="690" />
+              <mxPoint x="1185" y="691.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk16" value="1 : 0..N" edge="1" parent="1" source="sensor_readings" target="shipment_monitorings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=0;exitY=0.80189;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="713.0" />
+              <mxPoint x="1180" y="710" />
+              <mxPoint x="1130" y="710" />
+              <mxPoint x="1130" y="930" />
+              <mxPoint x="1100" y="930" />
+              <mxPoint x="1105" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk17" value="1 : 0..N" edge="1" parent="1" source="sensors" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.66406;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2245" y="713.0" />
+              <mxPoint x="2240" y="710" />
+              <mxPoint x="2240" y="460" />
+              <mxPoint x="1760" y="460" />
+              <mxPoint x="1760" y="430" />
+              <mxPoint x="1755" y="426.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk18" value="0..1 : 0..1" edge="1" parent="1" source="sensors" target="vehicles" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.83594;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1755" y="735.0" />
+              <mxPoint x="1760" y="740" />
+              <mxPoint x="1760" y="1240" />
+              <mxPoint x="1680" y="1240" />
+              <mxPoint x="1675" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk19" value="1 : 0..N" edge="1" parent="1" source="shipment_history" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=1;exitY=0.83594;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="978.0" />
+              <mxPoint x="540" y="980" />
+              <mxPoint x="540" y="1240" />
+              <mxPoint x="620" y="1240" />
+              <mxPoint x="615" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk20" value="1 : 0..N" edge="1" parent="1" source="shipment_history" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.66406;entryX=0;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="956.0" />
+              <mxPoint x="540" y="960" />
+              <mxPoint x="540" y="990" />
+              <mxPoint x="1180" y="990" />
+              <mxPoint x="1180" y="930" />
+              <mxPoint x="1185" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk21" value="1 : 0..1" edge="1" parent="1" source="shipment_monitorings" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.80189;entryX=0;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1105" y="956.0" />
+              <mxPoint x="1100" y="960" />
+              <mxPoint x="1180" y="960" />
+              <mxPoint x="1180" y="930" />
+              <mxPoint x="1185" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk22" value="1 : 0..N" edge="1" parent="1" source="shipments" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.55155;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="978.0" />
+              <mxPoint x="1180" y="980" />
+              <mxPoint x="1130" y="980" />
+              <mxPoint x="1130" y="1240" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk23" value="1 : 0..N" edge="1" parent="1" source="shipments" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.66495;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="1000.0" />
+              <mxPoint x="1180" y="1000" />
+              <mxPoint x="1140" y="1000" />
+              <mxPoint x="1140" y="1240" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk24" value="1 : 0..N" edge="1" parent="1" source="shipments" target="drivers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.89175;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1675" y="1044.0" />
+              <mxPoint x="1680" y="1040" />
+              <mxPoint x="1740" y="1040" />
+              <mxPoint x="1740" y="180" />
+              <mxPoint x="1760" y="180" />
+              <mxPoint x="1755" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk25" value="1 : 0..N" edge="1" parent="1" source="shipments" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.43814;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1675" y="956.0" />
+              <mxPoint x="1680" y="960" />
+              <mxPoint x="1750" y="960" />
+              <mxPoint x="1750" y="430" />
+              <mxPoint x="1760" y="430" />
+              <mxPoint x="1755" y="426.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk26" value="1 : 0..N" edge="1" parent="1" source="shipments" target="vehicles" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.77835;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="1022.0" />
+              <mxPoint x="1180" y="1020" />
+              <mxPoint x="1180" y="1140" />
+              <mxPoint x="1680" y="1140" />
+              <mxPoint x="1680" y="1240" />
+              <mxPoint x="1675" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk27" value="1 : 0..N" edge="1" parent="1" source="subscription_orders" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=1;exitY=0.66406;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2245" y="956.0" />
+              <mxPoint x="2240" y="960" />
+              <mxPoint x="2230" y="960" />
+              <mxPoint x="2230" y="470" />
+              <mxPoint x="1760" y="470" />
+              <mxPoint x="1760" y="430" />
+              <mxPoint x="1755" y="426.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk28" value="1 : 0..N" edge="1" parent="1" source="subscription_orders" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=0;exitY=0.83594;entryX=1;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1755" y="978.0" />
+              <mxPoint x="1760" y="980" />
+              <mxPoint x="1750" y="980" />
+              <mxPoint x="1750" y="1160" />
+              <mxPoint x="1190" y="1160" />
+              <mxPoint x="1190" y="1250" />
+              <mxPoint x="1100" y="1250" />
+              <mxPoint x="1100" y="1240" />
+              <mxPoint x="1105" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk29" value="1 : 0..N" edge="1" parent="1" source="thermal_reports" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.83594;entryX=0;entryY=0.59434;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="1287.0" />
+              <mxPoint x="540" y="1290" />
+              <mxPoint x="620" y="1290" />
+              <mxPoint x="620" y="1240" />
+              <mxPoint x="615" y="1243.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk30" value="1 : 0..N" edge="1" parent="1" source="thermal_reports" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=1;exitY=0.66406;entryX=0;entryY=0.32474;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="1265.0" />
+              <mxPoint x="540" y="1260" />
+              <mxPoint x="610" y="1260" />
+              <mxPoint x="610" y="1010" />
+              <mxPoint x="1190" y="1010" />
+              <mxPoint x="1190" y="930" />
+              <mxPoint x="1180" y="930" />
+              <mxPoint x="1185" y="934.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk31" value="1 : 0..N" edge="1" parent="1" source="users" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=1;exitY=0.80189;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1105" y="1265.0" />
+              <mxPoint x="1100" y="1260" />
+              <mxPoint x="1170" y="1260" />
+              <mxPoint x="1170" y="1080" />
+              <mxPoint x="1670" y="1080" />
+              <mxPoint x="1670" y="430" />
+              <mxPoint x="1760" y="430" />
+              <mxPoint x="1755" y="426.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk32" value="1 : 0..N" edge="1" parent="1" source="vehicles" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.80189;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1675" y="1265.0" />
+              <mxPoint x="1680" y="1260" />
+              <mxPoint x="1730" y="1260" />
+              <mxPoint x="1730" y="430" />
+              <mxPoint x="1760" y="430" />
+              <mxPoint x="1755" y="426.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alerts" value="alerts&#10;PK id : varchar(100)&#10;FK shipment_id : varchar(100)&#10;FK trigger_reading_id ? : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="120" width="440" height="128" />
+        </mxCell>
+        <mxCell id="auth_sessions" value="auth_sessions&#10;PK token_hash : varchar(100)&#10;FK user_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="120" width="440" height="106" />
+        </mxCell>
+        <mxCell id="corrective_actions" value="corrective_actions&#10;PK id : varchar(100)&#10;FK alert_id : varchar(100)&#10;FK actor_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="120" width="440" height="128" />
+        </mxCell>
+        <mxCell id="drivers" value="drivers&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1780" y="120" width="440" height="106" />
+        </mxCell>
+        <mxCell id="fleet_allocations" value="fleet_allocations&#10;PK id : varchar(100)&#10;FK UQ shipment_id : varchar(100)&#10;FK vehicle_id : varchar(100)&#10;FK driver_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="363" width="440" height="150" />
+        </mxCell>
+        <mxCell id="incidents" value="incidents&#10;PK id : varchar(100)&#10;FK shipment_id : varchar(100)&#10;FK actor_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="363" width="440" height="128" />
+        </mxCell>
+        <mxCell id="notifications" value="notifications&#10;PK id : varchar(100)&#10;FK shipment_id : varchar(100)&#10;FK recipient_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="363" width="440" height="128" />
+        </mxCell>
+        <mxCell id="organizations" value="organizations&#10;PK id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1780" y="363" width="440" height="84" />
+        </mxCell>
+        <mxCell id="password_reset_tokens" value="password_reset_tokens&#10;PK id : varchar(100)&#10;FK user_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="628" width="440" height="106" />
+        </mxCell>
+        <mxCell id="position_reports" value="position_reports&#10;PK id : varchar(100)&#10;FK monitoring_id : varchar(100)&#10;FK UQ reading_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="628" width="440" height="128" />
+        </mxCell>
+        <mxCell id="sensor_readings" value="sensor_readings&#10;PK id : varchar(100)&#10;FK monitoring_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="628" width="440" height="106" />
+        </mxCell>
+        <mxCell id="sensors" value="sensors&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)&#10;FK UQ vehicle_id ? : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1780" y="628" width="440" height="128" />
+        </mxCell>
+        <mxCell id="shipment_history" value="shipment_history&#10;PK id : varchar(100)&#10;FK shipment_id : varchar(100)&#10;FK actor_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="871" width="440" height="128" />
+        </mxCell>
+        <mxCell id="shipment_monitorings" value="shipment_monitorings&#10;PK id : varchar(100)&#10;FK UQ shipment_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="871" width="440" height="106" />
+        </mxCell>
+        <mxCell id="shipments" value="shipments&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)&#10;FK coordinator_id : varchar(100)&#10;FK customer_id : varchar(100)&#10;FK vehicle_id : varchar(100)&#10;FK driver_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="871" width="440" height="194" />
+        </mxCell>
+        <mxCell id="subscription_orders" value="subscription_orders&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)&#10;FK user_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1780" y="871" width="440" height="128" />
+        </mxCell>
+        <mxCell id="thermal_reports" value="thermal_reports&#10;PK id : varchar(100)&#10;FK shipment_id : varchar(100)&#10;FK generated_by : varchar(2000)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="1180" width="440" height="128" />
+        </mxCell>
+        <mxCell id="users" value="users&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="1180" width="440" height="106" />
+        </mxCell>
+        <mxCell id="vehicles" value="vehicles&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="1180" width="440" height="106" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

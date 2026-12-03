@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="database-shipments" name="Shipment Management">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1750" pageHeight="934">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fk19" value="1 : 0..N" edge="1" parent="1" source="shipment_history" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.55155;entryX=1;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="227.0" />
+              <mxPoint x="620" y="230" />
+              <mxPoint x="620" y="780" />
+              <mxPoint x="540" y="780" />
+              <mxPoint x="535" y="778.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk20" value="1 : 0..N" edge="1" parent="1" source="shipment_history" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=0;exitY=0.43814;entryX=1;entryY=0.13125;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="205.0" />
+              <mxPoint x="620" y="200" />
+              <mxPoint x="620" y="180" />
+              <mxPoint x="540" y="180" />
+              <mxPoint x="535" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk22" value="1 : 0..N" edge="1" parent="1" source="shipments" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.22292;entryX=1;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="45" y="227.0" />
+              <mxPoint x="40" y="230" />
+              <mxPoint x="40" y="690" />
+              <mxPoint x="540" y="690" />
+              <mxPoint x="540" y="780" />
+              <mxPoint x="535" y="778.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk23" value="1 : 0..N" edge="1" parent="1" source="shipments" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.26875;entryX=1;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="45" y="249.0" />
+              <mxPoint x="40" y="250" />
+              <mxPoint x="50" y="250" />
+              <mxPoint x="50" y="680" />
+              <mxPoint x="530" y="680" />
+              <mxPoint x="530" y="780" />
+              <mxPoint x="540" y="780" />
+              <mxPoint x="535" y="778.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk24" value="1 : 0..N" edge="1" parent="1" source="shipments" target="drivers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.36042;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="293.0" />
+              <mxPoint x="540" y="290" />
+              <mxPoint x="540" y="680" />
+              <mxPoint x="1180" y="680" />
+              <mxPoint x="1180" y="780" />
+              <mxPoint x="1185" y="778.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk25" value="1 : 0..N" edge="1" parent="1" source="shipments" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.17708;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="205.0" />
+              <mxPoint x="540" y="200" />
+              <mxPoint x="540" y="100" />
+              <mxPoint x="1180" y="100" />
+              <mxPoint x="1180" y="180" />
+              <mxPoint x="1185" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk26" value="1 : 0..N" edge="1" parent="1" source="shipments" target="vehicles" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=1;exitY=0.31458;entryX=0;entryY=0.75000;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="271.0" />
+              <mxPoint x="540" y="270" />
+              <mxPoint x="610" y="270" />
+              <mxPoint x="610" y="780" />
+              <mxPoint x="620" y="780" />
+              <mxPoint x="615" y="778.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="shipments" value="shipments&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)&#10;FK coordinator_id : varchar(100)&#10;FK customer_id : varchar(100)&#10;FK vehicle_id : varchar(100)&#10;FK driver_id : varchar(100)&#10;cargo : varchar(2000)&#10;weight : numeric&#10;origin : varchar(2000)&#10;destination : varchar(2000)&#10;departure : timestamptz&#10;arrival : timestamptz&#10;status : varchar(2000)&#10;version : bigint&#10;min_temp : numeric&#10;max_temp : numeric&#10;min_humidity : numeric&#10;max_humidity : numeric&#10;tolerance_minutes : int" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="120" width="440" height="480" />
+        </mxCell>
+        <mxCell id="shipment_history" value="shipment_history&#10;PK id : varchar(100)&#10;FK shipment_id : varchar(100)&#10;FK actor_id : varchar(100)&#10;action : varchar(2000)&#10;note : varchar(2000)&#10;at : timestamptz" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="120" width="440" height="194" />
+        </mxCell>
+        <mxCell id="organizations" value="organizations [reference]&#10;PK id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="120" width="440" height="84" />
+        </mxCell>
+        <mxCell id="users" value="users [reference]&#10;PK id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="715" width="440" height="84" />
+        </mxCell>
+        <mxCell id="vehicles" value="vehicles [reference]&#10;PK id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="715" width="440" height="84" />
+        </mxCell>
+        <mxCell id="drivers" value="drivers [reference]&#10;PK id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="1210" y="715" width="440" height="84" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

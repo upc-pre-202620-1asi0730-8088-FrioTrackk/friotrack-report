@@ -104,12 +104,20 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
   for(const link of document.querySelectorAll('a[href]')){
    const target=link.getAttribute('href');
    if(!target||target.startsWith('#')||/^[a-z][a-z0-9+.-]*:/i.test(target))continue;
-   link.href=publicRepo+'blob/v4.0.1/'+target.replace(/^\.\//,'');
+   link.href=publicRepo+'blob/main/'+target.replace(/^\.\//,'');
   }
   return {broken,images:document.images.length,tables:document.querySelectorAll('table').length};
  });
  if(stats.broken.length) throw new Error('Broken images: '+JSON.stringify(stats.broken));
- await page.pdf({path:path.join(repo,'tmp/report-body.pdf'),printBackground:true,preferCSSPageSize:true,tagged:true,outline:true});
+ if(process.argv.includes('--preview-only')) {
+  stats.contentsBreakBefore=await page.locator('#contenido').evaluate(h=>getComputedStyle(h).breakBefore);
+  if(stats.contentsBreakBefore!=='page') throw new Error('The contents must begin on a new page');
+  await page.evaluate(baseHref=>{const base=document.createElement('base');base.href=baseHref;document.head.prepend(base);},pathToFileURL(repo+path.sep).href);
+  fs.writeFileSync(path.join(repo,'tmp/report-preview.html'),await page.content());
+  stats.pdfCreated=false;
+ } else {
+  await page.pdf({path:path.join(repo,'tmp/report-body.pdf'),printBackground:true,preferCSSPageSize:true,tagged:true,outline:true});
+ }
  fs.writeFileSync(path.join(repo,'tmp/report-render.json'),JSON.stringify(stats,null,2));
  console.log(JSON.stringify(stats)); await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});
