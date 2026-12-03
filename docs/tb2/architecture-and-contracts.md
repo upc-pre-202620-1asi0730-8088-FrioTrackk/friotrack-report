@@ -14,7 +14,7 @@ El incremento mantiene los contenedores independientes de Landing Page, SPA, API
 | Repository y unidad de trabajo | Los repositorios de agregados existentes y el `DbContext` coordinan persistencia; las operaciones de reserva y lotes confirman una transacción o la revierten. |
 | Inyección de dependencias | Los controllers consumen contratos de aplicación; el composition root registra las implementaciones. |
 | Integración externa mediante puertos | `IRecoveryMail` e `ICommercialContactMail` permiten configurar SMTP; `IReportDocumentRenderer` separa la representación del informe de su consulta autorizada. |
-| EF Core y base relacional | Se conservan las 18 tablas y la migración del incremento anterior. Las nuevas funciones reutilizan `password_reset_tokens`, sesiones e historial. |
+| EF Core y base relacional | El esquema publicado conserva 19 tablas y 33 claves foráneas. Las funciones de acceso reutilizan `password_reset_tokens` y sesiones; `subscription_orders` conserva las órdenes de suscripción con su periodo mensual o anual. |
 | Pruebas y control de versiones | Casos de dominio, integración con PostgreSQL, navegador, GitFlow, Conventional Commits y versiones semánticas. |
 
 Las guías Learning Center Platform y Study Guide proporcionadas en clase se utilizan como referencia de estructura. Los servicios, roles, recursos y reglas corresponden al transporte refrigerado de FríoTrack.
@@ -86,9 +86,14 @@ classDiagram
 | POST | `/api/auth/forgot-password` | Solicitud genérica, sin revelar la existencia de la cuenta. |
 | POST | `/api/auth/reset-password` | Token de un solo uso, 15 minutos y revocación de sesiones. |
 | GET | `/api/capabilities` | Disponibilidad de funciones; no contiene secretos de configuración. |
+| POST | `/api/auth/companies` | Registra una empresa independiente y su primer coordinador con una sesión; conserva la selección de plan y periodo. |
+| GET | `/api/billing/plans` | Catálogo de planes, precios y medios disponibles. |
+| POST | `/api/billing/orders` | Crea una orden para el coordinador de la empresa; calcula el importe del periodo desde el catálogo. |
+| POST | `/api/billing/orders/{id}/confirmation` | Confirmación idempotente de la contratación; conserva importe y vigencia sin duplicar una orden aprobada. |
+| GET | `/api/billing/orders` | Historial de órdenes de la empresa del coordinador. |
 
 La especificación completa se consulta en [Scalar](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1). El equipo registró la configuración del proveedor y el restablecimiento por correo; la prueba de entrega comercial se documenta por separado. La bitácora contiene eventos de los envíos autorizados. El intervalo explícito se expresa con `from` y `to`, por ejemplo desde `2026-10-01T00:00:00Z` hasta `2027-01-01T00:00:00Z`, y se usa cuando están presentes ambos parámetros. El trimestre agrega todas las lecturas registradas y evita promediar promedios mensuales redondeados. El reporte PDF ejecutivo corresponde al mes elegido. Las métricas conservan la procedencia de demostración.
 
 ## Cierre del modelo
 
-La migración SubscriptionOrders incorpora la tabla `subscription_orders`, con referencias a la empresa y la cuenta creadora. El esquema actual conserva 19 tablas y 33 claves foráneas. Los importes de las órdenes proceden del catálogo del servidor; los resultados de pago son simulados y los comprobantes PDF lo identifican. Las [vistas vigentes](../../assets/architecture/current/README.md) describen la arquitectura y sus adaptadores.
+La migración SubscriptionOrders incorpora la tabla `subscription_orders`, con referencias a la empresa y la cuenta creadora. El esquema actual conserva 19 tablas y 33 claves foráneas. La migración SubscriptionBillingPeriod incorpora la periodicidad de cada orden. Los importes proceden del catálogo del servidor y la confirmación conserva la vigencia de forma idempotente. La versión académica no realiza cargos; la constancia de suscripción es informativa y no tiene valor fiscal. Las [vistas vigentes](../../assets/architecture/current/README.md) describen la arquitectura y sus adaptadores.

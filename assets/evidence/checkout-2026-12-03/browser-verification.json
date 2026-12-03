@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "scenarios": [
+    {
+      "plan": "pro",
+      "period": "year",
+      "width": 1440,
+      "amount": 1990,
+      "signup": true,
+      "confirmed": true,
+      "persisted": true,
+      "pdf": true,
+      "overflow": false,
+      "consoleErrors": []
+    },
+    {
+      "plan": "basic",
+      "period": "month",
+      "width": 390,
+      "amount": 79,
+      "signup": true,
+      "confirmed": true,
+      "persisted": true,
+      "pdf": true,
+      "overflow": false,
+      "consoleErrors": []
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "environment": "Published Azure application",
+  "applicationVersion": "0.5.1"
+}

@@ -75,6 +75,7 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
 | Evidencia TB2 · SMTP y Trello | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
 | Cierre del proyecto · 0.5.0 | 01/12/2026 | Atauje Barreto, Alexander Sebastián | Publicación de planes y pagos simulados, comprobantes y términos PDF; actualización de C4, esquema relacional, videos, Student Outcome, evaluación y anexos. |
+| Revisión de requisitos y contratación · 0.5.1 | 03/12/2026 | Atauje Barreto, Alexander Sebastián | Corrección del índice, integrantes, EventStorming, glosario, criterios, modelo relacional, objetivos y tareas; evidencia del recorrido de planes desde la landing y confirmación de contratación. |
 
 <div style="page-break-after: always;"></div>
 
@@ -129,8 +130,6 @@ Los aportes históricos de Benjamin Bardales y Joaquín Daga permanecen en el co
 ![GitHub Contributors de friotrack-platform](assets/evidence/final/friotrack-platform-contributors.png)
 
 Las cuatro capturas corresponden al corte acumulado compartido por el equipo para el cierre. Cada gráfico pertenece al repositorio indicado; sus conteos no representan aportes exclusivos de un sprint. Los [commits](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/commits/main/) y los [Pull Requests](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/pulls?q=is%3Apr+is%3Amerged) permiten consultar los cambios y sus autores. Las capturas de ramas y commits de los cuatro productos se reúnen en el Anexo B.
-
-<div style="break-before: page; page-break-before: always;"></div>
 
 ## Contenido
 
@@ -3757,15 +3756,15 @@ El [backlog en CSV](assets/annexes/sprint4-backlog.csv) relaciona tareas, estima
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-La API 0.4.2 mantiene controllers REST dentro de IAM, Monitoring, Shipment Management, Commercial Contact y Alert and Reporting. Los contratos de comandos y consultas separan modificaciones y lecturas. Se mantienen EF Core/PostgreSQL, los agregados y las 18 tablas existentes. El generador de documentos y el adaptador SMTP implementan puertos de aplicación.
+La API 0.5.1 mantiene los controllers REST de identidad, envíos, monitoreo, recursos, contacto, alertas, informes y suscripciones. Los comandos y consultas separan modificaciones y lecturas; EF Core conserva 19 tablas en PostgreSQL. El registro de empresa crea su organización y primer coordinador en una transacción. La contratación calcula precio, moneda, periodo y vigencia en el servidor.
 
-| Producto | Funciones incorporadas | Fuente |
+| Producto | Funciones incorporadas | Fuente publicada |
 | --- | --- | --- |
-| Web Services 0.4.2 | Analítica mensual y trimestral, filtros, baja lógica, bitácora, informes, lotes, cuentas y correo configurable. | [Código de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform). |
-| SPA 0.4.2 | Analítica y auditoría, alta y acceso de cuentas, recuperación y descargas autorizadas. | [Código de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp). |
-| Landing Page | Mantiene los CTA por perfil, los videos publicados y los enlaces de comunidad. | [Landing](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/). |
+| Web Services 0.5.1 | Analítica, bitácora, informes, lotes, cuentas, recuperación, empresa independiente y contratación mensual o anual. | [Versión de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v0.5.1). |
+| SPA 0.5.1 | Operación y consulta por perfil, analítica, administración, recuperación, registro de empresa y confirmación e historial de suscripción. | [Versión de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v0.5.1). |
+| Landing Page 0.3.1 | Propuesta, segmentos, videos y planes con acceso al registro o inicio de sesión conservando plan, periodo e idioma. | [Versión de landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v0.3.1). |
 
-La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contracts.md) relacionan los conceptos de clase con las implementaciones y detallan los endpoints. La [matriz de cobertura](docs/tb2/requirements-coverage.csv) distingue implementación, dependencia de configuración y alcance posterior.
+La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contracts.md) relacionan las implementaciones y sus endpoints. La [matriz de cobertura](docs/tb2/requirements-coverage.csv) distingue implementación, dependencia de configuración y alcance posterior. El [registro de versiones publicadas](assets/evidence/checkout-2026-12-03/published-versions.json) conserva los commits y PR de la integración comercial del 03/12/2026.
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
@@ -3785,11 +3784,17 @@ La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contrac
 
 Las capturas corresponden a pruebas técnicas con datos de demostración. La evaluación con participantes se documenta mediante sus sesiones y fichas de validación.
 
-La publicación de cierre incorpora planes mensuales y pagos de demostración. El coordinador selecciona un plan y un medio, registra la orden y simula su resultado; el historial y el comprobante PDF conservan la operación por empresa. El cliente no puede administrar suscripciones. Los términos públicos se descargan en PDF.
+#### Contratación desde la landing
 
-![Planes y pago simulado en la aplicación publicada](assets/evidence/final/billing-public.png)
+El visitante elige un plan y un periodo en la [landing publicada](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/?lang=es#pricing). Puede [registrar su empresa con el plan seleccionado](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/register?account=company&role=coordinator&plan=pro&period=year&lang=es) o iniciar sesión conservando esa elección. Después revisa el resumen, confirma la contratación y consulta el plan vigente y el historial de su empresa. El cliente de carga conserva sus permisos de consulta y no administra suscripciones.
 
-La [verificación pública](assets/evidence/final/public-verification.json) comprueba acceso por perfil, aprobación simulada, descarga de comprobante, términos en ambos idiomas y reproductores vigentes. El [recibo de publicación](assets/evidence/final/deployment.json) identifica las fuentes y los hashes de los archivos publicados.
+![Plan profesional anual activo e historial en la aplicación publicada](assets/evidence/checkout-2026-12-03/subscription-desktop.png)
+
+![Plan básico mensual activo en pantalla móvil](assets/evidence/checkout-2026-12-03/subscription-mobile.png)
+
+La [verificación del recorrido publicado](assets/evidence/checkout-2026-12-03/browser-verification.json) registra dos casos: Profesional anual por S/ 1 990 en escritorio de 1440 px y Básico mensual por S/ 79 en móvil de 390 px. En ambos se comprobó registro, confirmación, recuperación de la suscripción después de recargar y disponibilidad de su constancia, sin desbordamiento horizontal ni errores de consola. Las capturas corresponden al recorrido con datos de prueba del 03/12/2026.
+
+La [verificación anterior](assets/evidence/final/public-verification.json) y el [recibo de publicación del 01/12/2026](assets/evidence/final/deployment.json) se conservan como antecedentes de acceso por perfil, términos y contenidos audiovisuales de ese corte.
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -4338,7 +4343,7 @@ Alexander Sebastián Atauje Barreto es el Team Leader. La evaluación del cierre
 | API REST | Azure App Service | [Estado del servicio](https://friotrack-api-bce6db1b.azurewebsites.net/api/health) |
 | Documentación REST | Scalar | [Referencia de servicios](https://friotrack-api-bce6db1b.azurewebsites.net/scalar/v1) |
 | Contrato REST | OpenAPI | [Especificación JSON](https://friotrack-api-bce6db1b.azurewebsites.net/swagger/v1/swagger.json) |
-| Planes y pagos | Aplicación web | [Suscripciones de demostración](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/billing) |
+| Planes y contratación | Landing y aplicación web | [Elegir plan](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/?lang=es#pricing) · [Consultar suscripción](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/billing) |
 | Términos y privacidad | Aplicación web | [Consulta y descarga PDF](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/terms) |
 | Términos y privacidad | GitHub Pages | [Español, PDF](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/assets/legal/friotrack-terms-and-conditions-es.pdf) · [English, PDF](https://upc-pre-202620-1asi0730-8088-friotrackk.github.io/friotrack-website/assets/legal/friotrack-terms-and-conditions-en.pdf) |
 
@@ -4425,7 +4430,7 @@ Los archivos de la entrega anterior se conservan con su identificación históri
 | 1 | Coordinador Logístico | `coordinador@friotrack.app` | `FtC!FGU_rstFbdoj9A` | [Entrar como coordinador](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=coordinator&lang=es) |
 | 2 | Cliente de Carga | `cliente@friotrack.app` | `FtL!UWWXKP6LBfsMQA` | [Entrar como cliente](https://friotracktb1bce6db1b.z22.web.core.windows.net/#/login?role=cargo-client&lang=es) |
 
-Las cuentas se utilizan exclusivamente con datos de demostración. El servidor determina el perfil y sus permisos. El flujo de planes permite simular tarjeta, Yape o transferencia; no realiza cargos y los comprobantes no tienen valor fiscal.
+Las cuentas se utilizan exclusivamente con datos de demostración. El servidor determina el perfil y sus permisos. El flujo de planes ofrece tarjeta, Yape o transferencia como opciones del proyecto académico. La confirmación registra una suscripción de prueba, no realiza cargos y su constancia no tiene valor fiscal.
 
 
 ## Anexo J. Archivos de entrega

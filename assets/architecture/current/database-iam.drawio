@@ -1,11 +1,11 @@
-<?xml version='1.0' encoding='utf8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" version="24.7.17">
   <diagram id="database-iam" name="Identity and Access Management">
     <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1180" pageHeight="824">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="fk2" value="1 : 0..N" edge="1" parent="1" source="auth_sessions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;">
+        <mxCell id="fk2" value="1 : 0..N" edge="1" parent="1" source="auth_sessions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=1;exitY=0.66406;entryX=0;entryY=0.22340;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="535" y="602.0" />
@@ -16,7 +16,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk13" value="1 : 0..N" edge="1" parent="1" source="password_reset_tokens" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;">
+        <mxCell id="fk13" value="1 : 0..N" edge="1" parent="1" source="password_reset_tokens" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.49419;entryX=0;entryY=0.22340;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1105" y="602.0" />
@@ -29,7 +29,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk31" value="1 : 0..N" edge="1" parent="1" source="users" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;">
+        <mxCell id="fk31" value="1 : 0..N" edge="1" parent="1" source="users" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.30142;entryX=1;entryY=0.59434;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="615" y="205.0" />

@@ -1,11 +1,11 @@
-<?xml version='1.0' encoding='utf8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" version="24.7.17">
   <diagram id="database-alerts" name="Alert and Reporting">
     <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1750" pageHeight="1067">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="fk0" value="1 : 0..N" edge="1" parent="1" source="alerts" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;">
+        <mxCell id="fk0" value="1 : 0..N" edge="1" parent="1" source="alerts" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.27961;entryX=0;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="535" y="205.0" />
@@ -17,7 +17,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk1" value="0..1 : 0..N" edge="1" parent="1" source="alerts" target="sensor_readings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;">
+        <mxCell id="fk1" value="0..1 : 0..N" edge="1" parent="1" source="alerts" target="sensor_readings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=1;exitY=0.49671;entryX=0;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="535" y="271.0" />
@@ -28,7 +28,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk3" value="1 : 0..N" edge="1" parent="1" source="corrective_actions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;">
+        <mxCell id="fk3" value="1 : 0..N" edge="1" parent="1" source="corrective_actions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.55155;entryX=1;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="615" y="227.0" />
@@ -40,7 +40,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk4" value="1 : 0..N" edge="1" parent="1" source="corrective_actions" target="alerts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;">
+        <mxCell id="fk4" value="1 : 0..N" edge="1" parent="1" source="corrective_actions" target="alerts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=0;exitY=0.43814;entryX=1;entryY=0.20724;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="615" y="205.0" />
@@ -51,7 +51,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk9" value="1 : 0..N" edge="1" parent="1" source="incidents" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;">
+        <mxCell id="fk9" value="1 : 0..N" edge="1" parent="1" source="incidents" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=0;exitY=0.62209;entryX=1;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1185" y="227.0" />
@@ -63,7 +63,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk10" value="1 : 0..N" edge="1" parent="1" source="incidents" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;">
+        <mxCell id="fk10" value="1 : 0..N" edge="1" parent="1" source="incidents" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=0;exitY=0.49419;entryX=1;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1185" y="205.0" />
@@ -76,7 +76,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk11" value="1 : 0..N" edge="1" parent="1" source="notifications" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;">
+        <mxCell id="fk11" value="1 : 0..N" edge="1" parent="1" source="notifications" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;exitX=0;exitY=0.55155;entryX=1;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="45" y="646.0" />
@@ -89,7 +89,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk12" value="1 : 0..N" edge="1" parent="1" source="notifications" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;">
+        <mxCell id="fk12" value="1 : 0..N" edge="1" parent="1" source="notifications" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;exitX=1;exitY=0.43814;entryX=0;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="535" y="624.0" />
@@ -102,7 +102,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk29" value="1 : 0..N" edge="1" parent="1" source="thermal_reports" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;">
+        <mxCell id="fk29" value="1 : 0..N" edge="1" parent="1" source="thermal_reports" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;exitX=0;exitY=0.62209;entryX=1;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="615" y="646.0" />
@@ -114,7 +114,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fk30" value="1 : 0..N" edge="1" parent="1" source="thermal_reports" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;">
+        <mxCell id="fk30" value="1 : 0..N" edge="1" parent="1" source="thermal_reports" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;exitX=1;exitY=0.49419;entryX=0;entryY=0.75000;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1105" y="624.0" />
