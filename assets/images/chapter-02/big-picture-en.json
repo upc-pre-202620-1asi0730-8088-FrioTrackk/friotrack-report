@@ -1,0 +1,69 @@
+{
+  "title": "FríoTrack · Big Picture EventStorming",
+  "language": "en",
+  "stage": "Initial domain exploration",
+  "columns": 8,
+  "rows": [
+    [
+      "Supplier dispatches goods",
+      "Sensor linked",
+      "Emergency notification sent",
+      "Prioritized picking list",
+      "Audit",
+      "View operation details",
+      "Incident recorded",
+      "Active operation details"
+    ],
+    [
+      "Register batch intake",
+      "IoT sensor emits telemetry",
+      "Daily driver check",
+      "Confirm batch dispatch",
+      "Batch register",
+      "Alert location recorded",
+      "Platform notification service",
+      "Logistics supervisor"
+    ],
+    [
+      "FEFO inventory view",
+      "Live telemetry dashboard",
+      "Expiration risk detected",
+      "Batch dispatched",
+      "Risk level displayed",
+      "Supplier list",
+      "Incident notification sent",
+      "Mark operation as delivered"
+    ],
+    [
+      "Perishable batch received",
+      "Thermal deviation detected",
+      "Preventive alerts board",
+      "Record disposal after cold chain breach",
+      "Landing page visited",
+      "User registration",
+      "Notification center and incident details",
+      "Delivery notification generated"
+    ],
+    [
+      "Link IoT sensor to storage",
+      "Trigger immediate alert",
+      "Request dispatch / FEFO offer",
+      "Product loss recorded",
+      "Active operations map",
+      "New user",
+      "Retail buyer",
+      "Vehicle and driver released"
+    ],
+    [
+      null,
+      "Thermal alert sent",
+      "FEFO dispatch order generated",
+      "Monthly product loss report",
+      "Record incident in transit",
+      "Mark notification as read",
+      null,
+      null
+    ]
+  ],
+  "original": "big-picture.jpg"
+}

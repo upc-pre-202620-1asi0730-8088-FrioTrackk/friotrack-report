@@ -22,1178 +22,1907 @@
   ],
   "columns": [
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "type",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "alerts",
       "column_name": "reading",
-      "data_type": "numeric",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "trigger_reading_id",
-      "data_type": "character varying",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "alerts",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "alerts",
       "column_name": "last_deviation_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "severity",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 8,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "status",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 9,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "alerts",
       "column_name": "resolved_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 10,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "alerts",
       "column_name": "recovery_reading_id",
-      "data_type": "character varying",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "auth_sessions",
       "column_name": "token_hash",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "auth_sessions",
       "column_name": "user_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "auth_sessions",
       "column_name": "expires_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "corrective_actions",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "corrective_actions",
       "column_name": "alert_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "corrective_actions",
       "column_name": "actor_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "corrective_actions",
       "column_name": "note",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "corrective_actions",
       "column_name": "notify_client",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "corrective_actions",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "drivers",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "drivers",
       "column_name": "organization_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "drivers",
       "column_name": "name",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "drivers",
       "column_name": "license",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "drivers",
       "column_name": "enabled",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "fleet_allocations",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "fleet_allocations",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "fleet_allocations",
       "column_name": "vehicle_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "fleet_allocations",
       "column_name": "driver_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "fleet_allocations",
       "column_name": "from",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "fleet_allocations",
       "column_name": "until",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "fleet_allocations",
       "column_name": "status",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "fleet_allocations",
       "column_name": "released_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 8,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "incidents",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "incidents",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "incidents",
       "column_name": "actor_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "incidents",
       "column_name": "note",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "incidents",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "notifications",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "notifications",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "notifications",
       "column_name": "recipient_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "notifications",
       "column_name": "type",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "notifications",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "notifications",
       "column_name": "read_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "organizations",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "organizations",
       "column_name": "name",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "password_reset_tokens",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "password_reset_tokens",
       "column_name": "user_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "password_reset_tokens",
       "column_name": "token_hash",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "password_reset_tokens",
       "column_name": "expires_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "password_reset_tokens",
       "column_name": "used_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "position_reports",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "position_reports",
       "column_name": "monitoring_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "position_reports",
       "column_name": "reading_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "position_reports",
       "column_name": "latitude",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "position_reports",
       "column_name": "longitude",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "position_reports",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "sensor_readings",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "sensor_readings",
       "column_name": "monitoring_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "sensor_readings",
       "column_name": "temperature",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "sensor_readings",
       "column_name": "humidity",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "sensor_readings",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "sensor_readings",
       "column_name": "within_range",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "sensor_readings",
       "column_name": "is_demonstration",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "sensors",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "sensors",
       "column_name": "organization_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "sensors",
       "column_name": "serial_code",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "sensors",
       "column_name": "vehicle_id",
-      "data_type": "character varying",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "sensors",
       "column_name": "enabled",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_history",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_history",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_history",
       "column_name": "actor_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_history",
       "column_name": "action",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_history",
       "column_name": "note",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "shipment_history",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_monitorings",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_monitorings",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipment_monitorings",
       "column_name": "min_temp",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipment_monitorings",
       "column_name": "max_temp",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipment_monitorings",
       "column_name": "min_humidity",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipment_monitorings",
       "column_name": "max_humidity",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "int4",
+      "data_type": "integer",
       "table_name": "shipment_monitorings",
       "column_name": "tolerance_minutes",
-      "data_type": "integer",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": null
     },
     {
+      "udt_name": "int4",
+      "data_type": "integer",
       "table_name": "shipment_monitorings",
       "column_name": "max_silence_minutes",
-      "data_type": "integer",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 8,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipment_monitorings",
       "column_name": "signal_status",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 9,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "shipment_monitorings",
       "column_name": "started_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 10,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "shipment_monitorings",
       "column_name": "stopped_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "shipment_monitorings",
       "column_name": "last_reading_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 12,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "organization_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "coordinator_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "customer_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "vehicle_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "driver_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "cargo",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipments",
       "column_name": "weight",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 8,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "origin",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 9,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "destination",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 10,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "shipments",
       "column_name": "departure",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 11,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "shipments",
       "column_name": "arrival",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 12,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "shipments",
       "column_name": "status",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 13,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "int8",
+      "data_type": "bigint",
       "table_name": "shipments",
       "column_name": "version",
-      "data_type": "bigint",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 14,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipments",
       "column_name": "min_temp",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 15,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipments",
       "column_name": "max_temp",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 16,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipments",
       "column_name": "min_humidity",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 17,
       "character_maximum_length": null
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "shipments",
       "column_name": "max_humidity",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 18,
       "character_maximum_length": null
     },
     {
+      "udt_name": "int4",
+      "data_type": "integer",
       "table_name": "shipments",
       "column_name": "tolerance_minutes",
-      "data_type": "integer",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 19,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "organization_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "user_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "plan_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "method",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "subscription_orders",
       "column_name": "amount",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "currency",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "subscription_orders",
       "column_name": "status",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 8,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "subscription_orders",
       "column_name": "simulation",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 9,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "subscription_orders",
       "column_name": "created_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 10,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "subscription_orders",
       "column_name": "paid_at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11,
       "character_maximum_length": null
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "subscription_orders",
       "column_name": "valid_until",
-      "data_type": "timestamp with time zone",
       "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 12,
       "character_maximum_length": null
     },
     {
+      "udt_name": "int8",
+      "data_type": "bigint",
       "table_name": "subscription_orders",
       "column_name": "version",
-      "data_type": "bigint",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 13,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
+      "table_name": "subscription_orders",
+      "column_name": "period",
+      "is_nullable": "NO",
+      "column_default": "'month'::character varying",
+      "ordinal_position": 14,
+      "character_maximum_length": 2000
+    },
+    {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "thermal_reports",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "thermal_reports",
       "column_name": "shipment_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "thermal_reports",
       "column_name": "generated_by",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
       "table_name": "thermal_reports",
       "column_name": "at",
-      "data_type": "timestamp with time zone",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "jsonb",
+      "data_type": "jsonb",
       "table_name": "thermal_reports",
       "column_name": "snapshot",
-      "data_type": "jsonb",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "organization_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "name",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "email",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "company_name",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "role",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "language",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "password_hash",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 8,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "users",
       "column_name": "password_salt",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 9,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "users",
       "column_name": "enabled",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 10,
       "character_maximum_length": null
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "vehicles",
       "column_name": "id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "vehicles",
       "column_name": "organization_id",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2,
       "character_maximum_length": 100
     },
     {
+      "udt_name": "varchar",
+      "data_type": "character varying",
       "table_name": "vehicles",
       "column_name": "plate",
-      "data_type": "character varying",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3,
       "character_maximum_length": 2000
     },
     {
+      "udt_name": "numeric",
+      "data_type": "numeric",
       "table_name": "vehicles",
       "column_name": "capacity",
-      "data_type": "numeric",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4,
       "character_maximum_length": null
     },
     {
+      "udt_name": "bool",
+      "data_type": "boolean",
       "table_name": "vehicles",
       "column_name": "enabled",
-      "data_type": "boolean",
       "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5,
       "character_maximum_length": null
     }
   ],
   "foreignKeys": [
     {
-      "table_name": "drivers",
-      "column_name": "organization_id",
-      "foreign_table": "organizations",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "users",
-      "column_name": "organization_id",
-      "foreign_table": "organizations",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "vehicles",
-      "column_name": "organization_id",
-      "foreign_table": "organizations",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "auth_sessions",
-      "column_name": "user_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "password_reset_tokens",
-      "column_name": "user_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "sensors",
-      "column_name": "organization_id",
-      "foreign_table": "organizations",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "sensors",
-      "column_name": "vehicle_id",
-      "foreign_table": "vehicles",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipments",
-      "column_name": "driver_id",
-      "foreign_table": "drivers",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipments",
-      "column_name": "organization_id",
-      "foreign_table": "organizations",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipments",
-      "column_name": "coordinator_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipments",
-      "column_name": "customer_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipments",
-      "column_name": "vehicle_id",
-      "foreign_table": "vehicles",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "fleet_allocations",
-      "column_name": "driver_id",
-      "foreign_table": "drivers",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "fleet_allocations",
+      "table_name": "alerts",
       "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
       "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "fleet_allocations",
-      "column_name": "vehicle_id",
-      "foreign_table": "vehicles",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "incidents",
-      "column_name": "shipment_id",
-      "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "incidents",
-      "column_name": "actor_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "notifications",
-      "column_name": "shipment_id",
-      "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "notifications",
-      "column_name": "recipient_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipment_history",
-      "column_name": "shipment_id",
-      "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipment_history",
-      "column_name": "actor_id",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "shipment_monitorings",
-      "column_name": "shipment_id",
-      "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "thermal_reports",
-      "column_name": "shipment_id",
-      "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "thermal_reports",
-      "column_name": "generated_by",
-      "foreign_table": "users",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "sensor_readings",
-      "column_name": "monitoring_id",
-      "foreign_table": "shipment_monitorings",
-      "foreign_column": "id"
+      "foreign_column": "id",
+      "constraint_name": "FK_alerts_shipments_shipment_id"
     },
     {
       "table_name": "alerts",
       "column_name": "trigger_reading_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
       "foreign_table": "sensor_readings",
-      "foreign_column": "id"
+      "foreign_column": "id",
+      "constraint_name": "FK_alerts_sensor_readings_trigger_reading_id"
     },
     {
-      "table_name": "alerts",
-      "column_name": "shipment_id",
-      "foreign_table": "shipments",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "position_reports",
-      "column_name": "reading_id",
-      "foreign_table": "sensor_readings",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "position_reports",
-      "column_name": "monitoring_id",
-      "foreign_table": "shipment_monitorings",
-      "foreign_column": "id"
-    },
-    {
-      "table_name": "corrective_actions",
-      "column_name": "alert_id",
-      "foreign_table": "alerts",
-      "foreign_column": "id"
+      "table_name": "auth_sessions",
+      "column_name": "user_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_auth_sessions_users_user_id"
     },
     {
       "table_name": "corrective_actions",
       "column_name": "actor_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
       "foreign_table": "users",
-      "foreign_column": "id"
+      "foreign_column": "id",
+      "constraint_name": "FK_corrective_actions_users_actor_id"
+    },
+    {
+      "table_name": "corrective_actions",
+      "column_name": "alert_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "alerts",
+      "foreign_column": "id",
+      "constraint_name": "FK_corrective_actions_alerts_alert_id"
+    },
+    {
+      "table_name": "drivers",
+      "column_name": "organization_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "organizations",
+      "foreign_column": "id",
+      "constraint_name": "FK_drivers_organizations_organization_id"
+    },
+    {
+      "table_name": "fleet_allocations",
+      "column_name": "driver_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "drivers",
+      "foreign_column": "id",
+      "constraint_name": "FK_fleet_allocations_drivers_driver_id"
+    },
+    {
+      "table_name": "fleet_allocations",
+      "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipments",
+      "foreign_column": "id",
+      "constraint_name": "FK_fleet_allocations_shipments_shipment_id"
+    },
+    {
+      "table_name": "fleet_allocations",
+      "column_name": "vehicle_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "vehicles",
+      "foreign_column": "id",
+      "constraint_name": "FK_fleet_allocations_vehicles_vehicle_id"
+    },
+    {
+      "table_name": "incidents",
+      "column_name": "actor_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_incidents_users_actor_id"
+    },
+    {
+      "table_name": "incidents",
+      "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipments",
+      "foreign_column": "id",
+      "constraint_name": "FK_incidents_shipments_shipment_id"
+    },
+    {
+      "table_name": "notifications",
+      "column_name": "recipient_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_notifications_users_recipient_id"
+    },
+    {
+      "table_name": "notifications",
+      "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipments",
+      "foreign_column": "id",
+      "constraint_name": "FK_notifications_shipments_shipment_id"
+    },
+    {
+      "table_name": "password_reset_tokens",
+      "column_name": "user_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_password_reset_tokens_users_user_id"
+    },
+    {
+      "table_name": "position_reports",
+      "column_name": "monitoring_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipment_monitorings",
+      "foreign_column": "id",
+      "constraint_name": "FK_position_reports_shipment_monitorings_monitoring_id"
+    },
+    {
+      "table_name": "position_reports",
+      "column_name": "reading_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "sensor_readings",
+      "foreign_column": "id",
+      "constraint_name": "FK_position_reports_sensor_readings_reading_id"
+    },
+    {
+      "table_name": "sensor_readings",
+      "column_name": "monitoring_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipment_monitorings",
+      "foreign_column": "id",
+      "constraint_name": "FK_sensor_readings_shipment_monitorings_monitoring_id"
+    },
+    {
+      "table_name": "sensors",
+      "column_name": "organization_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "organizations",
+      "foreign_column": "id",
+      "constraint_name": "FK_sensors_organizations_organization_id"
+    },
+    {
+      "table_name": "sensors",
+      "column_name": "vehicle_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "vehicles",
+      "foreign_column": "id",
+      "constraint_name": "FK_sensors_vehicles_vehicle_id"
+    },
+    {
+      "table_name": "shipment_history",
+      "column_name": "actor_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipment_history_users_actor_id"
+    },
+    {
+      "table_name": "shipment_history",
+      "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipments",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipment_history_shipments_shipment_id"
+    },
+    {
+      "table_name": "shipment_monitorings",
+      "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipments",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipment_monitorings_shipments_shipment_id"
+    },
+    {
+      "table_name": "shipments",
+      "column_name": "coordinator_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipments_users_coordinator_id"
+    },
+    {
+      "table_name": "shipments",
+      "column_name": "customer_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipments_users_customer_id"
+    },
+    {
+      "table_name": "shipments",
+      "column_name": "driver_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "drivers",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipments_drivers_driver_id"
+    },
+    {
+      "table_name": "shipments",
+      "column_name": "organization_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "organizations",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipments_organizations_organization_id"
+    },
+    {
+      "table_name": "shipments",
+      "column_name": "vehicle_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "vehicles",
+      "foreign_column": "id",
+      "constraint_name": "FK_shipments_vehicles_vehicle_id"
     },
     {
       "table_name": "subscription_orders",
       "column_name": "organization_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
       "foreign_table": "organizations",
-      "foreign_column": "id"
+      "foreign_column": "id",
+      "constraint_name": "FK_subscription_orders_organizations_organization_id"
     },
     {
       "table_name": "subscription_orders",
       "column_name": "user_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
       "foreign_table": "users",
-      "foreign_column": "id"
+      "foreign_column": "id",
+      "constraint_name": "FK_subscription_orders_users_user_id"
+    },
+    {
+      "table_name": "thermal_reports",
+      "column_name": "generated_by",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "users",
+      "foreign_column": "id",
+      "constraint_name": "FK_thermal_reports_users_generated_by"
+    },
+    {
+      "table_name": "thermal_reports",
+      "column_name": "shipment_id",
+      "delete_rule": "CASCADE",
+      "update_rule": "NO ACTION",
+      "foreign_table": "shipments",
+      "foreign_column": "id",
+      "constraint_name": "FK_thermal_reports_shipments_shipment_id"
+    },
+    {
+      "table_name": "users",
+      "column_name": "organization_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "organizations",
+      "foreign_column": "id",
+      "constraint_name": "FK_users_organizations_organization_id"
+    },
+    {
+      "table_name": "vehicles",
+      "column_name": "organization_id",
+      "delete_rule": "RESTRICT",
+      "update_rule": "NO ACTION",
+      "foreign_table": "organizations",
+      "foreign_column": "id",
+      "constraint_name": "FK_vehicles_organizations_organization_id"
     }
   ],
-  "source": "PostgreSQL information_schema after EF Core migrations"
+  "primaryKeys": [
+    {
+      "table_name": "alerts",
+      "column_name": "id",
+      "constraint_name": "PK_alerts",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "auth_sessions",
+      "column_name": "token_hash",
+      "constraint_name": "PK_auth_sessions",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "corrective_actions",
+      "column_name": "id",
+      "constraint_name": "PK_corrective_actions",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "drivers",
+      "column_name": "id",
+      "constraint_name": "PK_drivers",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "fleet_allocations",
+      "column_name": "id",
+      "constraint_name": "PK_fleet_allocations",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "incidents",
+      "column_name": "id",
+      "constraint_name": "PK_incidents",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "notifications",
+      "column_name": "id",
+      "constraint_name": "PK_notifications",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "organizations",
+      "column_name": "id",
+      "constraint_name": "PK_organizations",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "password_reset_tokens",
+      "column_name": "id",
+      "constraint_name": "PK_password_reset_tokens",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "position_reports",
+      "column_name": "id",
+      "constraint_name": "PK_position_reports",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "sensor_readings",
+      "column_name": "id",
+      "constraint_name": "PK_sensor_readings",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "sensors",
+      "column_name": "id",
+      "constraint_name": "PK_sensors",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "shipment_history",
+      "column_name": "id",
+      "constraint_name": "PK_shipment_history",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "shipment_monitorings",
+      "column_name": "id",
+      "constraint_name": "PK_shipment_monitorings",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "shipments",
+      "column_name": "id",
+      "constraint_name": "PK_shipments",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "subscription_orders",
+      "column_name": "id",
+      "constraint_name": "PK_subscription_orders",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "thermal_reports",
+      "column_name": "id",
+      "constraint_name": "PK_thermal_reports",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "users",
+      "column_name": "id",
+      "constraint_name": "PK_users",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "vehicles",
+      "column_name": "id",
+      "constraint_name": "PK_vehicles",
+      "ordinal_position": 1
+    }
+  ],
+  "source": {
+    "engine": "PostgreSQL 17",
+    "collectedAt": "2026-12-03",
+    "method": "Read-only information_schema query of the published application database"
+  },
+  "uniqueIndexes": [
+    {
+      "table_name": "drivers",
+      "index_name": "IX_drivers_license",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "license"
+      ]
+    },
+    {
+      "table_name": "fleet_allocations",
+      "index_name": "IX_fleet_allocations_shipment_id",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "shipment_id"
+      ]
+    },
+    {
+      "table_name": "password_reset_tokens",
+      "index_name": "IX_password_reset_tokens_token_hash",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "token_hash"
+      ]
+    },
+    {
+      "table_name": "position_reports",
+      "index_name": "IX_position_reports_reading_id",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "reading_id"
+      ]
+    },
+    {
+      "table_name": "sensors",
+      "index_name": "IX_sensors_serial_code",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "serial_code"
+      ]
+    },
+    {
+      "table_name": "sensors",
+      "index_name": "IX_sensors_vehicle_id",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "vehicle_id"
+      ]
+    },
+    {
+      "table_name": "shipment_monitorings",
+      "index_name": "IX_shipment_monitorings_shipment_id",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "shipment_id"
+      ]
+    },
+    {
+      "table_name": "users",
+      "index_name": "IX_users_email",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "email"
+      ]
+    },
+    {
+      "table_name": "vehicles",
+      "index_name": "IX_vehicles_plate",
+      "is_primary": false,
+      "is_unique": true,
+      "columns": [
+        "plate"
+      ]
+    }
+  ]
 }

@@ -4,7 +4,7 @@
   "checks": [
     {
       "role": "coordinator",
-      "username": "coordinador.demo@friotrack.example",
+      "username": "coordinador@friotrack.app",
       "loginStatus": 200,
       "logoutStatus": 204,
       "demonstrationFixturesPresent": true,
@@ -13,7 +13,7 @@
     },
     {
       "role": "cargo-client",
-      "username": "cliente.demo@friotrack.example",
+      "username": "cliente@friotrack.app",
       "loginStatus": 200,
       "logoutStatus": 204,
       "demonstrationFixturesPresent": true,
