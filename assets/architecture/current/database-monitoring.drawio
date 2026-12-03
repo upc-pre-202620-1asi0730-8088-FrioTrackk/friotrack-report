@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="database-monitoring" name="Monitoring and Telemetry">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1180" pageHeight="890">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fk14" value="1 : 0..N" edge="1" parent="1" source="position_reports" target="shipment_monitorings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="646.0" />
+              <mxPoint x="540" y="650" />
+              <mxPoint x="540" y="460" />
+              <mxPoint x="40" y="460" />
+              <mxPoint x="40" y="180" />
+              <mxPoint x="45" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk15" value="1 : 0..1" edge="1" parent="1" source="position_reports" target="sensor_readings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="668.0" />
+              <mxPoint x="540" y="670" />
+              <mxPoint x="620" y="670" />
+              <mxPoint x="620" y="180" />
+              <mxPoint x="615" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk16" value="1 : 0..N" edge="1" parent="1" source="sensor_readings" target="shipment_monitorings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#325f8c;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="205.0" />
+              <mxPoint x="620" y="200" />
+              <mxPoint x="540" y="200" />
+              <mxPoint x="540" y="180" />
+              <mxPoint x="535" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk21" value="1 : 0..1" edge="1" parent="1" source="shipment_monitorings" target="shipments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="205.0" />
+              <mxPoint x="540" y="200" />
+              <mxPoint x="550" y="200" />
+              <mxPoint x="550" y="620" />
+              <mxPoint x="620" y="620" />
+              <mxPoint x="615" y="624.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="shipment_monitorings" value="shipment_monitorings&#10;PK id : varchar(100)&#10;FK UQ shipment_id : varchar(100)&#10;min_temp : numeric&#10;max_temp : numeric&#10;min_humidity : numeric&#10;max_humidity : numeric&#10;tolerance_minutes : int&#10;max_silence_minutes : int&#10;signal_status : varchar(2000)&#10;started_at : timestamptz&#10;stopped_at ? : timestamptz&#10;last_reading_at ? : timestamptz" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="120" width="440" height="326" />
+        </mxCell>
+        <mxCell id="sensor_readings" value="sensor_readings&#10;PK id : varchar(100)&#10;FK monitoring_id : varchar(100)&#10;temperature : numeric&#10;humidity : numeric&#10;at : timestamptz&#10;within_range : bool&#10;is_demonstration : bool" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="120" width="440" height="216" />
+        </mxCell>
+        <mxCell id="position_reports" value="position_reports&#10;PK id : varchar(100)&#10;FK monitoring_id : varchar(100)&#10;FK UQ reading_id : varchar(100)&#10;latitude : numeric&#10;longitude : numeric&#10;at : timestamptz" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="561" width="440" height="194" />
+        </mxCell>
+        <mxCell id="shipments" value="shipments [reference]&#10;PK id : varchar(100)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="561" width="440" height="84" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

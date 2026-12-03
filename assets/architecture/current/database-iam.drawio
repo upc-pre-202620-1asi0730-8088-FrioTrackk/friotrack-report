@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="database-iam" name="Identity and Access Management">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1180" pageHeight="824">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fk2" value="1 : 0..N" edge="1" parent="1" source="auth_sessions" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#4c7461;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="535" y="602.0" />
+              <mxPoint x="540" y="600" />
+              <mxPoint x="620" y="600" />
+              <mxPoint x="620" y="180" />
+              <mxPoint x="615" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk13" value="1 : 0..N" edge="1" parent="1" source="password_reset_tokens" target="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#8b5844;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1105" y="602.0" />
+              <mxPoint x="1100" y="600" />
+              <mxPoint x="1100" y="420" />
+              <mxPoint x="610" y="420" />
+              <mxPoint x="610" y="180" />
+              <mxPoint x="620" y="180" />
+              <mxPoint x="615" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk31" value="1 : 0..N" edge="1" parent="1" source="users" target="organizations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;startArrow=none;strokeColor=#755b86;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="615" y="205.0" />
+              <mxPoint x="620" y="200" />
+              <mxPoint x="540" y="200" />
+              <mxPoint x="540" y="180" />
+              <mxPoint x="535" y="183.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="organizations" value="organizations&#10;PK id : varchar(100)&#10;name : varchar(2000)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="120" width="440" height="106" />
+        </mxCell>
+        <mxCell id="users" value="users&#10;PK id : varchar(100)&#10;FK organization_id : varchar(100)&#10;name : varchar(2000)&#10;UQ email : varchar(2000)&#10;company_name : varchar(2000)&#10;role : varchar(2000)&#10;language : varchar(2000)&#10;password_hash : varchar(2000)&#10;password_salt : varchar(2000)&#10;enabled : bool" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="120" width="440" height="282" />
+        </mxCell>
+        <mxCell id="auth_sessions" value="auth_sessions&#10;PK token_hash : varchar(100)&#10;FK user_id : varchar(100)&#10;expires_at : timestamptz" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="70" y="517" width="440" height="128" />
+        </mxCell>
+        <mxCell id="password_reset_tokens" value="password_reset_tokens&#10;PK id : varchar(100)&#10;FK user_id : varchar(100)&#10;UQ token_hash : varchar(100)&#10;expires_at : timestamptz&#10;used_at ? : timestamptz" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#185b93;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;spacing=10;">
+          <mxGeometry as="geometry" x="640" y="517" width="440" height="172" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

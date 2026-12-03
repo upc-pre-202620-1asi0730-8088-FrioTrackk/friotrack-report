@@ -2961,13 +2961,62 @@ Las [fuentes nativas de clases](assets/architecture/chapter-04/README.md), el [m
 
 ### 4.8.1. Database Diagrams
 
-PostgreSQL conserva 19 tablas y 33 claves foráneas. Las migraciones EF Core mantienen el esquema operativo e incorporan `subscription_orders` para las órdenes de demostración, relacionadas con la empresa y la cuenta que las crea.
+El modelo relacional de PostgreSQL contiene 19 tablas de negocio, 19 claves primarias y 33 claves foráneas. La consulta del esquema publicado del 03/12/2026 permite identificar columnas, tipos, nulabilidad, índices únicos y restricciones de referencia. Las tablas compartidas aparecen como referencias en las vistas de cada contexto; todas se almacenan en la misma base de datos.
 
-![Modelo relacional de FríoTrack](assets/architecture/current/database-overview.svg)
+La vista general presenta las claves y las relaciones entre las 19 tablas. Las vistas siguientes muestran todas las columnas del contexto correspondiente. PK identifica la clave primaria, FK una clave foránea, UQ un índice único y el signo ? una columna que admite valores nulos. Una clave foránea obligatoria referencia un padre; la combinación de nulabilidad e índice único determina si la relación es opcional o uno a uno.
 
-El [catálogo de columnas y relaciones](assets/architecture/current/database-schema.md) describe tipos, nulabilidad y claves. El [esquema JSON](assets/architecture/current/schema.json) se obtiene de `information_schema`; el [diagrama editable](assets/architecture/current/database-overview.drawio) permite consultar la vista de tablas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
+![Modelo relacional general de FríoTrack](assets/architecture/current/database-overview.svg)
 
-La API comprueba sesión, perfil y pertenencia a la empresa. Las reservas se confirman en una transacción y rechazan solapamientos. Las versiones protegen modificaciones concurrentes. Las credenciales y sesiones se almacenan como hashes; los reportes térmicos conservan su snapshot JSON. Las órdenes guardan su importe de catálogo, medio simulado, resultado y vigencia, sin datos bancarios ni cargos reales.
+#### Identity and Access Management
+
+La empresa agrupa sus usuarios. Las sesiones y los enlaces de recuperación pertenecen a una cuenta. Las claves de sesión y recuperación se almacenan como hashes; el correo y el hash del enlace de recuperación tienen unicidad.
+
+![Diagrama de base de datos — Identity and Access Management](assets/architecture/current/database-iam.svg)
+
+[Diagrama editable](assets/architecture/current/database-iam.drawio)
+
+#### Shipment Management
+
+El envío referencia a su empresa, coordinador, cliente, unidad y conductor. El historial registra las acciones y su autor. Las reservas se detallan en la vista de recursos; los límites térmicos forman parte de las condiciones del envío.
+
+![Diagrama de base de datos — Shipment Management](assets/architecture/current/database-shipments.svg)
+
+[Diagrama editable](assets/architecture/current/database-shipments.drawio)
+
+#### Monitoring and Telemetry
+
+Cada envío tiene como máximo un monitoreo. El monitoreo conserva lecturas y posiciones; cada posición referencia una lectura. El índice único sobre reading_id impide asociar más de una posición al mismo registro de lectura.
+
+![Diagrama de base de datos — Monitoring and Telemetry](assets/architecture/current/database-monitoring.svg)
+
+[Diagrama editable](assets/architecture/current/database-monitoring.drawio)
+
+#### Fleet and Resource Management
+
+La empresa conserva vehículos, conductores y sensores. fleet_allocations vincula el envío con el vehículo y conductor reservados. La placa, la licencia y el número de serie son únicos. La validación de solapamientos corresponde a las reglas de reserva y a su transacción; una FK por sí sola no impide esos conflictos.
+
+![Diagrama de base de datos — Fleet and Resource Management](assets/architecture/current/database-fleet.svg)
+
+[Diagrama editable](assets/architecture/current/database-fleet.drawio)
+
+#### Alert and Reporting
+
+Las alertas se vinculan al envío y a la lectura que las origina. Las acciones correctivas, incidencias y notificaciones conservan sus autores o destinatarios. El informe térmico guarda su snapshot. recovery_reading_id es una referencia conservada por la aplicación y no tiene una restricción FK en este esquema.
+
+![Diagrama de base de datos — Alert and Reporting](assets/architecture/current/database-alerts.svg)
+
+[Diagrama editable](assets/architecture/current/database-alerts.drawio)
+
+#### Subscriptions
+
+La orden conserva empresa, cuenta, plan, importe, moneda, periodo, estado y vigencia. La columna period fue incorporada por la migración SubscriptionBillingPeriod. El catálogo de precios está definido por el servicio; plan_id no se presenta como FK a una tabla inexistente.
+
+![Diagrama de base de datos — Subscriptions](assets/architecture/current/database-billing.svg)
+
+[Diagrama editable](assets/architecture/current/database-billing.drawio)
+
+El [catálogo de columnas y restricciones](assets/architecture/current/database-schema.md), el [esquema consultado](assets/architecture/current/schema.json) y el [diagrama general editable](assets/architecture/current/database-overview.drawio) complementan las vistas. La tabla interna `__EFMigrationsHistory` conserva las migraciones y no se cuenta como entidad de negocio.
+
 
 # Capítulo V: Product Implementation, Validation & Deployment
 

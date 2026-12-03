@@ -1,275 +1,324 @@
-# Esquema relacional de FríoTrack
+# Relational database catalog
 
-19 tablas y 33 claves foráneas. El catálogo identifica columnas y relaciones del esquema PostgreSQL.
+Source: read-only `information_schema` and PostgreSQL index catalog queries of the published application, 3 December 2026. The business schema contains 19 tables, 19 primary keys and 33 foreign keys. `__EFMigrationsHistory` is an infrastructure table.
+
+PK: primary key; FK: foreign key; UQ: unique index; nullable: YES permits SQL NULL. Cardinality is derived from the FK nullability and uniqueness.
 
 ## alerts
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| type | character varying(2000) | NO |
-| reading | numeric | YES |
-| trigger_reading_id | character varying(100) | YES |
-| at | timestamp with time zone | NO |
-| last_deviation_at | timestamp with time zone | NO |
-| severity | character varying(2000) | NO |
-| status | character varying(2000) | NO |
-| resolved_at | timestamp with time zone | YES |
-| recovery_reading_id | character varying(100) | YES |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK | — |
+| `type` | `varchar(2000)` | NO | — | — |
+| `reading` | `numeric` | YES | — | — |
+| `trigger_reading_id` | `varchar(100)` | YES | FK | — |
+| `at` | `timestamptz` | NO | — | — |
+| `last_deviation_at` | `timestamptz` | NO | — | — |
+| `severity` | `varchar(2000)` | NO | — | — |
+| `status` | `varchar(2000)` | NO | — | — |
+| `resolved_at` | `timestamptz` | YES | — | — |
+| `recovery_reading_id` | `varchar(100)` | YES | — | — |
+
+- `FK_alerts_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
+
+- `FK_alerts_sensor_readings_trigger_reading_id`: `trigger_reading_id` → `sensor_readings.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
 
 ## auth_sessions
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| token_hash | character varying(100) | NO |
-| user_id | character varying(100) | NO |
-| expires_at | timestamp with time zone | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `token_hash` | `varchar(100)` | NO | PK | — |
+| `user_id` | `varchar(100)` | NO | FK | — |
+| `expires_at` | `timestamptz` | NO | — | — |
+
+- `FK_auth_sessions_users_user_id`: `user_id` → `users.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## corrective_actions
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| alert_id | character varying(100) | NO |
-| actor_id | character varying(100) | NO |
-| note | character varying(2000) | NO |
-| notify_client | boolean | NO |
-| at | timestamp with time zone | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `alert_id` | `varchar(100)` | NO | FK | — |
+| `actor_id` | `varchar(100)` | NO | FK | — |
+| `note` | `varchar(2000)` | NO | — | — |
+| `notify_client` | `bool` | NO | — | — |
+| `at` | `timestamptz` | NO | — | — |
+
+- `FK_corrective_actions_users_actor_id`: `actor_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_corrective_actions_alerts_alert_id`: `alert_id` → `alerts.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## drivers
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| organization_id | character varying(100) | NO |
-| name | character varying(2000) | NO |
-| license | character varying(2000) | NO |
-| enabled | boolean | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `organization_id` | `varchar(100)` | NO | FK | — |
+| `name` | `varchar(2000)` | NO | — | — |
+| `license` | `varchar(2000)` | NO | UQ | — |
+| `enabled` | `bool` | NO | — | — |
+
+- `FK_drivers_organizations_organization_id`: `organization_id` → `organizations.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- Unique index `IX_drivers_license`: `license`.
 
 ## fleet_allocations
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| vehicle_id | character varying(100) | NO |
-| driver_id | character varying(100) | NO |
-| from | timestamp with time zone | NO |
-| until | timestamp with time zone | NO |
-| status | character varying(2000) | NO |
-| released_at | timestamp with time zone | YES |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK, UQ | — |
+| `vehicle_id` | `varchar(100)` | NO | FK | — |
+| `driver_id` | `varchar(100)` | NO | FK | — |
+| `from` | `timestamptz` | NO | — | — |
+| `until` | `timestamptz` | NO | — | — |
+| `status` | `varchar(2000)` | NO | — | — |
+| `released_at` | `timestamptz` | YES | — | — |
+
+- `FK_fleet_allocations_drivers_driver_id`: `driver_id` → `drivers.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_fleet_allocations_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
+
+- `FK_fleet_allocations_vehicles_vehicle_id`: `vehicle_id` → `vehicles.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- Unique index `IX_fleet_allocations_shipment_id`: `shipment_id`.
 
 ## incidents
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| actor_id | character varying(100) | NO |
-| note | character varying(2000) | NO |
-| at | timestamp with time zone | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK | — |
+| `actor_id` | `varchar(100)` | NO | FK | — |
+| `note` | `varchar(2000)` | NO | — | — |
+| `at` | `timestamptz` | NO | — | — |
+
+- `FK_incidents_users_actor_id`: `actor_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_incidents_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## notifications
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| recipient_id | character varying(100) | NO |
-| type | character varying(2000) | NO |
-| at | timestamp with time zone | NO |
-| read_at | timestamp with time zone | YES |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK | — |
+| `recipient_id` | `varchar(100)` | NO | FK | — |
+| `type` | `varchar(2000)` | NO | — | — |
+| `at` | `timestamptz` | NO | — | — |
+| `read_at` | `timestamptz` | YES | — | — |
+
+- `FK_notifications_users_recipient_id`: `recipient_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_notifications_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## organizations
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| name | character varying(2000) | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `name` | `varchar(2000)` | NO | — | — |
 
 ## password_reset_tokens
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| user_id | character varying(100) | NO |
-| token_hash | character varying(100) | NO |
-| expires_at | timestamp with time zone | NO |
-| used_at | timestamp with time zone | YES |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `user_id` | `varchar(100)` | NO | FK | — |
+| `token_hash` | `varchar(100)` | NO | UQ | — |
+| `expires_at` | `timestamptz` | NO | — | — |
+| `used_at` | `timestamptz` | YES | — | — |
+
+- `FK_password_reset_tokens_users_user_id`: `user_id` → `users.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
+
+- Unique index `IX_password_reset_tokens_token_hash`: `token_hash`.
 
 ## position_reports
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| monitoring_id | character varying(100) | NO |
-| reading_id | character varying(100) | NO |
-| latitude | numeric | NO |
-| longitude | numeric | NO |
-| at | timestamp with time zone | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `monitoring_id` | `varchar(100)` | NO | FK | — |
+| `reading_id` | `varchar(100)` | NO | FK, UQ | — |
+| `latitude` | `numeric` | NO | — | — |
+| `longitude` | `numeric` | NO | — | — |
+| `at` | `timestamptz` | NO | — | — |
+
+- `FK_position_reports_shipment_monitorings_monitoring_id`: `monitoring_id` → `shipment_monitorings.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
+
+- `FK_position_reports_sensor_readings_reading_id`: `reading_id` → `sensor_readings.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
+
+- Unique index `IX_position_reports_reading_id`: `reading_id`.
 
 ## sensor_readings
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| monitoring_id | character varying(100) | NO |
-| temperature | numeric | NO |
-| humidity | numeric | NO |
-| at | timestamp with time zone | NO |
-| within_range | boolean | NO |
-| is_demonstration | boolean | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `monitoring_id` | `varchar(100)` | NO | FK | — |
+| `temperature` | `numeric` | NO | — | — |
+| `humidity` | `numeric` | NO | — | — |
+| `at` | `timestamptz` | NO | — | — |
+| `within_range` | `bool` | NO | — | — |
+| `is_demonstration` | `bool` | NO | — | — |
+
+- `FK_sensor_readings_shipment_monitorings_monitoring_id`: `monitoring_id` → `shipment_monitorings.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## sensors
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| organization_id | character varying(100) | NO |
-| serial_code | character varying(2000) | NO |
-| vehicle_id | character varying(100) | YES |
-| enabled | boolean | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `organization_id` | `varchar(100)` | NO | FK | — |
+| `serial_code` | `varchar(2000)` | NO | UQ | — |
+| `vehicle_id` | `varchar(100)` | YES | FK, UQ | — |
+| `enabled` | `bool` | NO | — | — |
+
+- `FK_sensors_organizations_organization_id`: `organization_id` → `organizations.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_sensors_vehicles_vehicle_id`: `vehicle_id` → `vehicles.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- Unique index `IX_sensors_serial_code`: `serial_code`.
+
+- Unique index `IX_sensors_vehicle_id`: `vehicle_id`.
 
 ## shipment_history
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| actor_id | character varying(100) | NO |
-| action | character varying(2000) | NO |
-| note | character varying(2000) | NO |
-| at | timestamp with time zone | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK | — |
+| `actor_id` | `varchar(100)` | NO | FK | — |
+| `action` | `varchar(2000)` | NO | — | — |
+| `note` | `varchar(2000)` | NO | — | — |
+| `at` | `timestamptz` | NO | — | — |
+
+- `FK_shipment_history_users_actor_id`: `actor_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_shipment_history_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## shipment_monitorings
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| min_temp | numeric | NO |
-| max_temp | numeric | NO |
-| min_humidity | numeric | NO |
-| max_humidity | numeric | NO |
-| tolerance_minutes | integer | NO |
-| max_silence_minutes | integer | NO |
-| signal_status | character varying(2000) | NO |
-| started_at | timestamp with time zone | NO |
-| stopped_at | timestamp with time zone | YES |
-| last_reading_at | timestamp with time zone | YES |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK, UQ | — |
+| `min_temp` | `numeric` | NO | — | — |
+| `max_temp` | `numeric` | NO | — | — |
+| `min_humidity` | `numeric` | NO | — | — |
+| `max_humidity` | `numeric` | NO | — | — |
+| `tolerance_minutes` | `int` | NO | — | — |
+| `max_silence_minutes` | `int` | NO | — | — |
+| `signal_status` | `varchar(2000)` | NO | — | — |
+| `started_at` | `timestamptz` | NO | — | — |
+| `stopped_at` | `timestamptz` | YES | — | — |
+| `last_reading_at` | `timestamptz` | YES | — | — |
+
+- `FK_shipment_monitorings_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
+
+- Unique index `IX_shipment_monitorings_shipment_id`: `shipment_id`.
 
 ## shipments
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| organization_id | character varying(100) | NO |
-| coordinator_id | character varying(100) | NO |
-| customer_id | character varying(100) | NO |
-| vehicle_id | character varying(100) | NO |
-| driver_id | character varying(100) | NO |
-| cargo | character varying(2000) | NO |
-| weight | numeric | NO |
-| origin | character varying(2000) | NO |
-| destination | character varying(2000) | NO |
-| departure | timestamp with time zone | NO |
-| arrival | timestamp with time zone | NO |
-| status | character varying(2000) | NO |
-| version | bigint | NO |
-| min_temp | numeric | NO |
-| max_temp | numeric | NO |
-| min_humidity | numeric | NO |
-| max_humidity | numeric | NO |
-| tolerance_minutes | integer | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `organization_id` | `varchar(100)` | NO | FK | — |
+| `coordinator_id` | `varchar(100)` | NO | FK | — |
+| `customer_id` | `varchar(100)` | NO | FK | — |
+| `vehicle_id` | `varchar(100)` | NO | FK | — |
+| `driver_id` | `varchar(100)` | NO | FK | — |
+| `cargo` | `varchar(2000)` | NO | — | — |
+| `weight` | `numeric` | NO | — | — |
+| `origin` | `varchar(2000)` | NO | — | — |
+| `destination` | `varchar(2000)` | NO | — | — |
+| `departure` | `timestamptz` | NO | — | — |
+| `arrival` | `timestamptz` | NO | — | — |
+| `status` | `varchar(2000)` | NO | — | — |
+| `version` | `bigint` | NO | — | — |
+| `min_temp` | `numeric` | NO | — | — |
+| `max_temp` | `numeric` | NO | — | — |
+| `min_humidity` | `numeric` | NO | — | — |
+| `max_humidity` | `numeric` | NO | — | — |
+| `tolerance_minutes` | `int` | NO | — | — |
+
+- `FK_shipments_users_coordinator_id`: `coordinator_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_shipments_users_customer_id`: `customer_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_shipments_drivers_driver_id`: `driver_id` → `drivers.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_shipments_organizations_organization_id`: `organization_id` → `organizations.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_shipments_vehicles_vehicle_id`: `vehicle_id` → `vehicles.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
 
 ## subscription_orders
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| organization_id | character varying(100) | NO |
-| user_id | character varying(100) | NO |
-| plan_id | character varying(100) | NO |
-| method | character varying(2000) | NO |
-| amount | numeric | NO |
-| currency | character varying(2000) | NO |
-| status | character varying(2000) | NO |
-| simulation | boolean | NO |
-| created_at | timestamp with time zone | NO |
-| paid_at | timestamp with time zone | YES |
-| valid_until | timestamp with time zone | YES |
-| version | bigint | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `organization_id` | `varchar(100)` | NO | FK | — |
+| `user_id` | `varchar(100)` | NO | FK | — |
+| `plan_id` | `varchar(100)` | NO | — | — |
+| `method` | `varchar(2000)` | NO | — | — |
+| `amount` | `numeric` | NO | — | — |
+| `currency` | `varchar(2000)` | NO | — | — |
+| `status` | `varchar(2000)` | NO | — | — |
+| `simulation` | `bool` | NO | — | — |
+| `created_at` | `timestamptz` | NO | — | — |
+| `paid_at` | `timestamptz` | YES | — | — |
+| `valid_until` | `timestamptz` | YES | — | — |
+| `version` | `bigint` | NO | — | — |
+| `period` | `varchar(2000)` | NO | — | `'month'::character varying` |
+
+- `FK_subscription_orders_organizations_organization_id`: `organization_id` → `organizations.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_subscription_orders_users_user_id`: `user_id` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
 
 ## thermal_reports
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| shipment_id | character varying(100) | NO |
-| generated_by | character varying(2000) | NO |
-| at | timestamp with time zone | NO |
-| snapshot | jsonb | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `shipment_id` | `varchar(100)` | NO | FK | — |
+| `generated_by` | `varchar(2000)` | NO | FK | — |
+| `at` | `timestamptz` | NO | — | — |
+| `snapshot` | `jsonb` | NO | — | — |
+
+- `FK_thermal_reports_users_generated_by`: `generated_by` → `users.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- `FK_thermal_reports_shipments_shipment_id`: `shipment_id` → `shipments.id`; ON DELETE CASCADE; ON UPDATE NO ACTION.
 
 ## users
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| organization_id | character varying(100) | NO |
-| name | character varying(2000) | NO |
-| email | character varying(2000) | NO |
-| company_name | character varying(2000) | NO |
-| role | character varying(2000) | NO |
-| language | character varying(2000) | NO |
-| password_hash | character varying(2000) | NO |
-| password_salt | character varying(2000) | NO |
-| enabled | boolean | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `organization_id` | `varchar(100)` | NO | FK | — |
+| `name` | `varchar(2000)` | NO | — | — |
+| `email` | `varchar(2000)` | NO | UQ | — |
+| `company_name` | `varchar(2000)` | NO | — | — |
+| `role` | `varchar(2000)` | NO | — | — |
+| `language` | `varchar(2000)` | NO | — | — |
+| `password_hash` | `varchar(2000)` | NO | — | — |
+| `password_salt` | `varchar(2000)` | NO | — | — |
+| `enabled` | `bool` | NO | — | — |
+
+- `FK_users_organizations_organization_id`: `organization_id` → `organizations.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
+
+- Unique index `IX_users_email`: `email`.
 
 ## vehicles
 
-| Columna | Tipo | Nullable |
-| --- | --- | --- |
-| id | character varying(100) | NO |
-| organization_id | character varying(100) | NO |
-| plate | character varying(2000) | NO |
-| capacity | numeric | NO |
-| enabled | boolean | NO |
+| Column | PostgreSQL type | Nullable | Key | Default |
+| --- | --- | --- | --- | --- |
+| `id` | `varchar(100)` | NO | PK | — |
+| `organization_id` | `varchar(100)` | NO | FK | — |
+| `plate` | `varchar(2000)` | NO | UQ | — |
+| `capacity` | `numeric` | NO | — | — |
+| `enabled` | `bool` | NO | — | — |
 
-## Relaciones
+- `FK_vehicles_organizations_organization_id`: `organization_id` → `organizations.id`; ON DELETE RESTRICT; ON UPDATE NO ACTION.
 
-| Tabla hija | FK | Tabla padre | Referencia |
-| --- | --- | --- | --- |
-| drivers | organization_id | organizations | id |
-| users | organization_id | organizations | id |
-| vehicles | organization_id | organizations | id |
-| auth_sessions | user_id | users | id |
-| password_reset_tokens | user_id | users | id |
-| sensors | organization_id | organizations | id |
-| sensors | vehicle_id | vehicles | id |
-| shipments | driver_id | drivers | id |
-| shipments | organization_id | organizations | id |
-| shipments | coordinator_id | users | id |
-| shipments | customer_id | users | id |
-| shipments | vehicle_id | vehicles | id |
-| fleet_allocations | driver_id | drivers | id |
-| fleet_allocations | shipment_id | shipments | id |
-| fleet_allocations | vehicle_id | vehicles | id |
-| incidents | shipment_id | shipments | id |
-| incidents | actor_id | users | id |
-| notifications | shipment_id | shipments | id |
-| notifications | recipient_id | users | id |
-| shipment_history | shipment_id | shipments | id |
-| shipment_history | actor_id | users | id |
-| shipment_monitorings | shipment_id | shipments | id |
-| thermal_reports | shipment_id | shipments | id |
-| thermal_reports | generated_by | users | id |
-| sensor_readings | monitoring_id | shipment_monitorings | id |
-| alerts | trigger_reading_id | sensor_readings | id |
-| alerts | shipment_id | shipments | id |
-| position_reports | reading_id | sensor_readings | id |
-| position_reports | monitoring_id | shipment_monitorings | id |
-| corrective_actions | alert_id | alerts | id |
-| corrective_actions | actor_id | users | id |
-| subscription_orders | organization_id | organizations | id |
-| subscription_orders | user_id | users | id |
+- Unique index `IX_vehicles_plate`: `plate`.
