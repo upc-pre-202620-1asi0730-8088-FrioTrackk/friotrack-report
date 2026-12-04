@@ -85,6 +85,7 @@ a {color:black;}
 
 .architecture-figure.architecture-portrait img { max-height: 178mm; }
 .version-registry {table-layout:fixed;}
+.version-registry th,.version-registry td {padding:4px 6px;line-height:1.3;}
 .version-registry th:nth-child(1) {width:9%;}
 .version-registry th:nth-child(2) {width:13%;}
 .version-registry th:nth-child(3) {width:25%;}
