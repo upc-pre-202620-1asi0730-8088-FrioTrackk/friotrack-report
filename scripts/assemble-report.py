@@ -3,12 +3,18 @@ from pypdf import PdfReader,PdfWriter
 from reportlab.pdfgen import canvas
 import io,json,argparse
 parser=argparse.ArgumentParser()
-parser.add_argument('--stage',choices=['tb1','av2'],default='tb1')
+parser.add_argument('--stage',choices=['tb1','av2','tb2'],default='tb1')
 parser.add_argument('--output',type=Path)
+parser.add_argument('--cover',type=Path)
 args=parser.parse_args()
 repo=Path(__file__).resolve().parents[1]
-writer=PdfWriter();writer.append(str(repo/'tmp/report-body.pdf'))
-writer.add_metadata({'/Title':'Informe de Trabajo Final','/Author':'Equipo BlackStartup','/Subject':'FríoTrack - AV2 - v3.0.1 - 26 de noviembre de 2026' if args.stage=='av2' else 'FríoTrack - TB1'})
+writer=PdfWriter()
+if args.cover:
+ cover=PdfReader(args.cover)
+ if len(cover.pages)!=1:raise ValueError('The report cover must contain exactly one page')
+ writer.append(cover)
+writer.append(str(repo/'tmp/report-body.pdf'))
+writer.add_metadata({'/Title':'Informe del Trabajo Final - FríoTrack','/Author':'Equipo BlackStartup','/Subject':'FríoTrack - '+args.stage.upper()})
 for n,page in enumerate(writer.pages[1:],2):
  data=io.BytesIO(); w=float(page.mediabox.width); h=float(page.mediabox.height)
  c=canvas.Canvas(data,pagesize=(w,h));c.setFont('Helvetica',8);c.setFillColorRGB(.4,.4,.4);c.drawCentredString(w/2,20,str(n));c.save();data.seek(0);page.merge_page(PdfReader(data).pages[0])
