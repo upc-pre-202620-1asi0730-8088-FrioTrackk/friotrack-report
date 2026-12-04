@@ -61,7 +61,7 @@ div[align="center"]:has(img) {break-inside:avoid;}
  .backlog-eight th:nth-child(1){width:8%;}.backlog-eight th:nth-child(2){width:15%;}.backlog-eight th:nth-child(3){width:6%;}
  .backlog-eight th:nth-child(4){width:14%;}.backlog-eight th:nth-child(5){width:29%;}.backlog-eight th:nth-child(6){width:6%;}
  .backlog-eight th:nth-child(7){width:14%;}.backlog-eight th:nth-child(8){width:8%;}
- .backlog td:nth-child(3){white-space:nowrap;}
+ .backlog .task-id {white-space:nowrap;}
  .stories {table-layout:fixed;}
  .stories th:nth-child(1){width:8%;} .stories th:nth-child(2){width:15%;}
  .stories th:nth-child(3){width:23%;} .stories th:nth-child(4){width:47%;} .stories th:nth-child(5){width:7%;}
@@ -82,3 +82,13 @@ a {color:black;}
 @page architecture-portrait { size: A4 portrait; margin: 15mm; }
 .architecture-figure.architecture-portrait { page: architecture-portrait; }
 .architecture-figure.architecture-portrait img { max-height: 205mm; }
+
+.architecture-figure.architecture-portrait img { max-height: 178mm; }
+.version-registry {table-layout:fixed;}
+.version-registry th:nth-child(1) {width:9%;}
+.version-registry th:nth-child(2) {width:13%;}
+.version-registry th:nth-child(3) {width:25%;}
+.version-registry th:nth-child(4) {width:53%;}
+.contents-list {font-size:9pt;line-height:1.25;}
+.contents-list ul {margin:0;}
+.contents-list li {margin:0;}

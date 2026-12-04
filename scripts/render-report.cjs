@@ -22,6 +22,7 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
    else if(preceding?.matches('p')){
     const heading=preceding.previousElementSibling;
     if(heading?.matches('h3,h4'))intro.push(heading,preceding);
+    else if(heading?.matches('p')&&heading.children.length===1&&heading.firstElementChild?.matches('strong'))intro.push(heading,preceding);
     else if(preceding.children.length===1&&preceding.firstElementChild?.matches('strong'))intro.push(preceding);
     else if(preceding.querySelector('strong')&&preceding.textContent.startsWith('Detalle de'))intro.push(preceding);
    }
@@ -30,7 +31,10 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
    for(const node of intro)figure.append(node);
    figure.append(img);
    const caption=document.createElement('figcaption');caption.textContent=img.alt;figure.append(caption);
-   if(following?.matches('p')&&!following.querySelector('img')&&following.textContent.length<1100&&!(following.children.length===1&&following.firstElementChild?.matches('strong'))&&!following.textContent.startsWith('Detalle de'))figure.append(following);
+   let description=following;
+   for(let i=0;i<3&&description?.matches('p')&&!description.querySelector('img')&&description.textContent.length<1500&&!(description.children.length===1&&description.firstElementChild?.matches('strong'))&&!description.textContent.startsWith('Detalle de');i++){
+    const next=description.nextElementSibling;figure.append(description);description=next;
+   }
    if(!parent.textContent.trim()&&!parent.children.length)parent.remove();
   }
   const broken=[...document.images].filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src'));
@@ -48,6 +52,23 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
    if(title.includes('Task Id') && title.includes('Task Description')) {
     t.classList.add('backlog');
     t.classList.add(t.querySelectorAll('thead th').length===8?'backlog-eight':'backlog-nine');
+    const headers=[...t.querySelectorAll('thead th')];
+    const weights=headers.map(h=>{
+     const label=h.textContent.trim();
+     if(label==='Story Id')return 9;
+     if(label==='Story Title')return 12;
+     if(label==='Task Id')return 7;
+     if(label==='Task Title')return 14;
+     if(label==='Task Description')return 25;
+     if(label.startsWith('Estimation'))return 6;
+     if(label==='Assigned To')return 13;
+     if(label==='Status')return 6;
+     return 22;
+    });
+    const total=weights.reduce((a,b)=>a+b,0);
+    headers.forEach((h,i)=>h.style.width=(weights[i]/total*100)+'%');
+    const taskIndex=headers.findIndex(h=>h.textContent.trim()==='Task Id');
+    for(const row of t.rows)row.cells[taskIndex]?.classList.add('task-id');
    }
    if(title.includes('Criterios de Aceptación'))t.classList.add('stories');
   }
@@ -75,6 +96,7 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
    }
   }
   const registry=document.getElementById('registro-de-versiones-del-informe');
+  if(registry){let next=registry.nextElementSibling;while(next&&!next.matches('table'))next=next.nextElementSibling;next?.classList.add('version-registry');}
   if(registry){const cover=document.createElement('section');cover.className='markdown-cover';document.body.prepend(cover);let node=cover.nextElementSibling;while(node&&node!==registry){const next=node.nextElementSibling;cover.append(node);node=next;}}
   const memberTable=document.querySelector('.markdown-cover table');
   if(memberTable){
@@ -87,6 +109,8 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
    }
    memberTable.replaceWith(members);
   }
+  const contents=document.getElementById('contenido');
+  if(contents?.nextElementSibling?.matches('ul'))contents.nextElementSibling.classList.add('contents-list');
   for(const heading of [...document.querySelectorAll('h4')].filter(h=>/^H-0[123]\./.test(h.textContent))){
    const section=document.createElement('section');section.className='heuristic-finding';heading.before(section);
    let node=heading;
@@ -110,6 +134,9 @@ const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
   return {broken,images:document.images.length,tables:document.querySelectorAll('table').length};
  });
  if(stats.broken.length) throw new Error('Broken images: '+JSON.stringify(stats.broken));
+ if(process.argv.includes('--omit-cover')) {
+  await page.locator('.markdown-cover').evaluate(cover=>cover.remove());
+ }
  if(process.argv.includes('--preview-only')) {
   stats.contentsBreakBefore=await page.locator('#contenido').evaluate(h=>getComputedStyle(h).breakBefore);
   if(stats.contentsBreakBefore!=='page') throw new Error('The contents must begin on a new page');
