@@ -1,6 +1,6 @@
 # Validación y exportación del informe
 
-El informe editable y la carátula se mantienen en `README.md`. En el PDF, el renderizador convierte exclusivamente la tabla de integrantes de la portada en líneas de texto sin bordes; el Markdown conserva su tabla.
+El informe editable se mantiene en `README.md`. La carátula final está en `templates/report-cover.docx` y su exportación de una página en `templates/report-cover.pdf`, con las medidas del formato original: 595 × 841 puntos. Incluye a los tres integrantes activos en líneas de texto.
 
 ## Comprobación estructural
 
@@ -28,12 +28,13 @@ Desde la raíz del repositorio:
 
 ```shell
 pandoc README.md -f gfm -t html5 --standalone --metadata title="FríoTrack - Informe de Trabajo Final" --css scripts/report.css -o report.html
-node scripts/render-report.cjs
-python scripts/assemble-report.py
+node scripts/render-report.cjs --omit-cover
+python scripts/assemble-report.py --stage tb2 --cover templates/report-cover.pdf
+python scripts/verify-final-pdf.py --pdf deliverables/upc-pre-202620-1asi0730-8088-blackstartup-report-tb2.pdf
 ```
 
-Para la entrega final AV2, utilizar el mismo proceso y ejecutar `python scripts/assemble-report.py --stage av2`. La opción `--output` permite elegir una ruta de salida. El resultado usa el sufijo `report-av2.pdf` y conserva el PDF histórico TB1. La carátula procede del Markdown original; los recibos de publicación y los registros de validación conservan sus fechas y alcance.
+La opción `--output` permite elegir una ruta de salida. Las opciones `--stage tb1` y `--stage av2` conservan la exportación histórica con su sufijo. Cuando se utiliza una carátula externa, `--omit-cover` evita duplicar la portada del Markdown.
 
-El renderizador verifica que todas las imágenes carguen. Para las vistas de arquitectura utiliza sus originales SVG y hojas horizontales. Los enlaces a archivos locales se convierten en enlaces públicos al repositorio para que funcionen al descargar el PDF. La composición conserva la carátula Markdown y añade numeración desde la segunda página. El resultado se guarda en `deliverables/upc-pre-202620-1asi0730-8088-blackstartup-report-tb1.pdf`.
+El renderizador verifica que todas las imágenes carguen. Para las vistas de arquitectura utiliza sus originales SVG y orienta la hoja según la figura. Las tablas de tareas utilizan anchos por nombre de columna. Los enlaces a archivos locales se convierten en enlaces públicos al repositorio para que funcionen al descargar el PDF. La composición conserva la carátula sin reescalarla y añade numeración desde la segunda página.
 
-Antes de publicar, renderizar el PDF a imágenes con Poppler y revisar figuras, tablas, pies, saltos de página y la carátula. Registrar la nueva revisión por separado de los recibos históricos de octubre.
+Antes de publicar, renderizar el PDF a imágenes con Poppler y revisar figuras, tablas, pies, saltos de página y la carátula. Las releases corresponden a los cuatro hitos del proyecto descritos en `CHANGELOG.md`; los recibos históricos conservan sus identificadores de compilación originales.

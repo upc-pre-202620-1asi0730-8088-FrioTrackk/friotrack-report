@@ -60,24 +60,25 @@ El siguiente registro conserva las actividades documentadas para AV1 en el repos
 | TB1 | 08/10/2026 | Daga Chávez, Joaquín Leonardo | Incorporación del Capítulo II, fotografías y enlaces de entrevistas. |
 | TB1 | 08/10/2026 | Vera Solsol, Nayely Macarena | Integración de User Stories, Impact Mapping y Product Backlog del Capítulo III. |
 | TB1 | 08/10/2026 | Saavedra Flores, Rodrigo Andree | Incorporación del Capítulo IV; integración de autenticación, API y despliegue Azure en frontend. |
-| TB1 · v2.0.0 | 08/10/2026 | Saavedra Flores, Rodrigo Andree | Actualización del índice, Capítulo V, trazabilidad de commits, conclusiones, bibliografía y anexos del informe. |
+| TB1 | 08/10/2026 | Saavedra Flores, Rodrigo Andree | Actualización del índice, Capítulo V, trazabilidad de commits, conclusiones, bibliografía y anexos del informe. |
 | TB1 | 09/10/2026 | Saavedra Flores, Rodrigo Andree | Incorporación de Contributors, actualización de videos, matriz de responsables, performance y archivos de entrega. |
-| Revisión TB1 | 10/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de carátula, gráficos, escenarios, sprint goals, estados, C4, modelo DDD y configuración de repositorios a partir de las observaciones de evaluación. |
-| Revisión TB1 · v2.0.4 | 11/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de los 22 diagramas aprobados, fuentes editables, contratos I01–I13, alineación DDD y ERD, actualización de gráficos y consistencia de planificación y evidencias. Conservación de la carátula de esa revisión. |
-| Revisión TB1 · v2.0.5 | 11/11/2026 | Atauje Barreto, Alexander Sebastián | Registro de integración local de landing, SPA y API; preparación trazable del tablero y procedimiento de publicación verificada, con configuración de accesos y trazabilidad de publicación. |
-| Preparación AV2 · v3.0.0-av2.1 | 13/11/2026 | Atauje Barreto, Alexander Sebastián | Integración del esquema EF Core/PostgreSQL de 18 tablas, documentación de recursos REST, preparación de Sprint 3, validación, videos y entrega. El corte técnico identifica las fuentes, migraciones y pruebas de integración. |
+| TB1 | 10/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de carátula, gráficos, escenarios, sprint goals, estados, C4, modelo DDD y configuración de repositorios a partir de las observaciones de evaluación. |
+| TB1 | 11/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de los 22 diagramas aprobados, fuentes editables, contratos I01–I13, alineación DDD y ERD, actualización de gráficos y consistencia de planificación y evidencias. Conservación de la carátula de esa revisión. |
+| TB1 | 11/11/2026 | Atauje Barreto, Alexander Sebastián | Registro de integración local de landing, SPA y API; preparación trazable del tablero y procedimiento de publicación verificada, con configuración de accesos y trazabilidad de publicación. |
+| AV2 | 13/11/2026 | Atauje Barreto, Alexander Sebastián | Integración del esquema EF Core/PostgreSQL de 18 tablas, documentación de recursos REST, preparación de Sprint 3, validación, videos y entrega. El corte técnico identifica las fuentes, migraciones y pruebas de integración. |
 | AV2 | 14/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la entrevista AV2-C01 de Farit Santoyo: video, captura original, resumen de respuestas y alcance parcial de la validación. |
 | AV2 | 14/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de redacción y presentación del informe y sus anexos. |
 | AV2 | 14/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la entrevista AV2-L01 de Irma Barreto: video, ficha, captura y resumen de validación del perfil cliente. |
 | AV2 | 15/11/2026 | Saavedra Flores, Rodrigo Andree | Revisión del informe en 13 commits: portada final, objetivos en español, planificación, matrices de participación, backlogs, fichas audiovisuales, enlaces y colaboración. |
-| Corrección AV2 · v3.0.1 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Hipótesis en español, objetivo de negocio del Sprint 3, cierre documental del backlog, cuentas de demostración, referencia Scalar y verificación de la landing publicada. |
-| Preparación TB2 · Sprint 4 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
-| Revisión TB2 · 0.4.1 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
-| Evidencia TB2 · SMTP y Trello | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
-| Cierre del proyecto · 0.5.0 | 01/12/2026 | Atauje Barreto, Alexander Sebastián | Publicación de planes y pagos simulados, comprobantes y términos PDF; actualización de C4, esquema relacional, videos, Student Outcome, evaluación y anexos. |
-| Revisión de requisitos y contratación · 0.5.1 | 03/12/2026 | Atauje Barreto, Alexander Sebastián | Corrección del índice, integrantes, EventStorming, glosario, criterios, modelo relacional, objetivos y tareas; evidencia del recorrido de planes desde la landing y confirmación de contratación. |
+| AV2 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Hipótesis en español, objetivo de negocio del Sprint 3, cierre documental del backlog, cuentas de demostración, referencia Scalar y verificación de la landing publicada. |
+| TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de analítica, auditoría operativa, informes de la aplicación, lotes de lecturas, acceso de cuentas y recuperación configurable; pruebas integradas y trazabilidad del incremento. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Alineación de investigación y recorridos, programación simulada completa, instrucciones por perfil, informes bilingües, privacidad, consentimiento y evidencias de calidad. |
+| TB2 | 29/11/2026 | Saavedra Flores, Rodrigo Andree | Registro de la recuperación SMTP comprobada y de la trazabilidad observada para las tarjetas S4-T13–S4-T20; las actividades humanas pendientes permanecen abiertas. |
+| TB2 | 01/12/2026 | Atauje Barreto, Alexander Sebastián | Publicación de planes y pagos simulados, comprobantes y términos PDF; actualización de C4, esquema relacional, videos, Student Outcome, evaluación y anexos. |
+| TB2 | 03/12/2026 | Atauje Barreto, Alexander Sebastián | Corrección del índice, integrantes, EventStorming, glosario, criterios, modelo relacional, objetivos y tareas; evidencia del recorrido de planes desde la landing y confirmación de contratación. |
 
 <div style="page-break-after: always;"></div>
+
 
 ## Project Report Collaboration Insights
 
@@ -117,13 +118,13 @@ Los aportes históricos de Benjamin Bardales y Joaquín Daga permanecen en el co
 
 ![GitHub Contributors de friotrack-report](assets/evidence/final/friotrack-report-contributors.png)
 
-### Contribuciones de la aplicación web
-
-![GitHub Contributors de friotrack-webapp](assets/evidence/final/friotrack-webapp-contributors.png)
-
 ### Contribuciones de la landing
 
 ![GitHub Contributors de friotrack-website](assets/evidence/final/friotrack-website-contributors.png)
+
+### Contribuciones de la aplicación web
+
+![GitHub Contributors de friotrack-webapp](assets/evidence/final/friotrack-webapp-contributors.png)
 
 ### Contribuciones de los servicios
 
@@ -3138,10 +3139,10 @@ Las nuevas publicaciones utilizan etiquetas `vMAJOR.MINOR.PATCH` y títulos con 
 
 | Producto | Release vigente | Referencia de publicación |
 | --- | --- | --- |
-| Informe | [FríoTrack Report v3.0.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.1) | Hipótesis, planificación, anexos y evidencias de esta revisión. |
-| Landing Page | [FríoTrack Landing v0.2.2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v0.2.2) | Videos publicados y enlaces de comunidad; comprobación responsive. |
-| Frontend | [FríoTrack Frontend v0.2.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v0.2.1) | Identifica el código vigente de la SPA; no introduce un cambio funcional. |
-| Web Services | [FríoTrack Web Services v0.2.1](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v0.2.1) | Referencia Scalar publicada y contratos OpenAPI. |
+| Informe | [FríoTrack Report v3.0.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0) | Hipótesis, planificación, anexos y evidencias de esta revisión. |
+| Landing Page | [FríoTrack Landing v3.0.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v3.0.0) | Videos publicados y enlaces de comunidad; comprobación responsive. |
+| Frontend | [FríoTrack Frontend v2.0.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v2.0.0) | Identifica el código vigente de la SPA; no introduce un cambio funcional. |
+| Web Services | [FríoTrack Web Services v1.0.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v1.0.0) | Referencia Scalar publicada y contratos OpenAPI. |
 
 ### 5.1.3. Source Code Style Guide & Conventions
 
@@ -3533,7 +3534,7 @@ Benjamin no participó en TB1 por su retiro; el Participant Performance Report r
 
 ### 5.2.3. Sprint 3 — AV2
 
-[Informe AV2 en PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v3.0.1/upc-pre-202620-1asi0730-8088-blackstartup-report-av2.pdf). La versión reúne la documentación, las entrevistas individuales y las evidencias publicadas del avance.
+[Informe AV2 en PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v3.0.0/upc-pre-202620-1asi0730-8088-blackstartup-report-av2.pdf). La versión reúne la documentación, las entrevistas individuales y las evidencias publicadas del avance.
 
 Documentos complementarios: [presentación editable](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-av2.pptx), [presentación en PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-keynote-av2.pdf), [informe de participación en Word](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-av2.docx) e [informe de participación en PDF](deliverables/upc-pre-202620-1asi0730-8088-blackstartup-performance-av2.pdf). La evaluación de AV2 fue emitida por Alexander Sebastián Atauje Barreto, Team Leader de BlackStartup.
 
@@ -3635,8 +3636,8 @@ El Sprint 3 permitió programar y supervisar envíos refrigerados y consultar la
 | Soporte | Colaboración del equipo | S3-T26 | Publicar About-the-Team AV2 | Enlazar el video entregado en Stream y YouTube e integrarlo en la landing. | 6 | Nayely Macarena Vera Solsol | To Do | [About-the-Team publicado](#video-about-the-team) |
 | Soporte | Demostración del producto | S3-T27 | Grabar navegación del incremento | Grabar un recorrido del Sprint 3 desde la landing hasta las funciones centrales de ambos perfiles; enlazarlo en el informe. | 4 | Rodrigo Andree Saavedra Flores | To Do | [Recorrido publicado](#5235-execution-evidence-for-sprint-review) |
 | Soporte | Exposición académica | S3-T28 | Consolidar exposición AV2 | Enlazar la exposición AV2 entregada por el equipo. | 8 | Alexander Sebastián Atauje Barreto | To Do | [Exposición AV2](#videos-de-av2) |
-| Soporte | Documentación de entrega | S3-T29 | Integrar reporte y presentación AV2 | Integrar el informe acumulativo y la presentación AV2 con las evidencias de la entrega. | 8 | Alexander Sebastián Atauje Barreto | To Do | [Entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0-av2.5) |
-| Soporte | Preparación de entrega | S3-T30 | Revisar y empaquetar la entrega | Publicar el PDF del informe y el archivo complementario de la entrega AV2 con nomenclatura uniforme. | 6 | Alexander Sebastián Atauje Barreto | To Do | [Archivos de la entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0-av2.5) |
+| Soporte | Documentación de entrega | S3-T29 | Integrar reporte y presentación AV2 | Integrar el informe acumulativo y la presentación AV2 con las evidencias de la entrega. | 8 | Alexander Sebastián Atauje Barreto | To Do | [Entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0) |
+| Soporte | Preparación de entrega | S3-T30 | Revisar y empaquetar la entrega | Publicar el PDF del informe y el archivo complementario de la entrega AV2 con nomenclatura uniforme. | 6 | Alexander Sebastián Atauje Barreto | To Do | [Archivos de la entrega AV2](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/tag/v3.0.0) |
 
 El registro S3-T22 conserva las dos sesiones de Coordinador Logístico en [5.3.2](#532-registro-de-entrevistas); la ampliación a un tercer participante se incorpora al siguiente ciclo de validación. La captura y las evidencias conservan el seguimiento de esas sesiones y de las actualizaciones del tablero en sus fechas originales. La publicación de un video y la ejecución de una entrevista se distinguen de su evaluación de contenido en las secciones 5.3, 5.4 y 5.5.
 
@@ -3659,7 +3660,7 @@ Los commits siguientes están publicados en la organización, con la identidad G
 | friotrack-frontend | `main` / `develop` | [c844513](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/commit/c844513977e1acb47948c2cb76f14035b3bdc26b) | feat(web): integrate REST workflows and isolate session transitions | — | 2026-11-13T15:00:09-05:00 |
 | friotrack-landing | `main` / `develop` | [36f2067](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/commit/36f206712d0952b41ad6b3e6893645d9a0fcc682) | feat(landing): prepare bilingual product videos for AV2 | — | 2026-11-13T15:01:41-05:00 |
 
-Las [verificaciones de GitHub de los productos](assets/evidence/av2/product-github-checks.json) registran resultados satisfactorios para los tres commits del corte. Las releases de código fuente se consultan en [API 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/0.2.0), [SPA 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/0.2.0) y [landing 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/0.2.0).
+Las [verificaciones de GitHub de los productos](assets/evidence/av2/product-github-checks.json) registran resultados satisfactorios para los tres commits del corte. Las releases de código fuente se consultan en [API 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v1.0.0), [SPA 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v2.0.0) y [landing 0.2.0](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v3.0.0).
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
@@ -3822,9 +3823,9 @@ La API 0.5.1 mantiene los controllers REST de identidad, envíos, monitoreo, rec
 
 | Producto | Funciones incorporadas | Fuente publicada |
 | --- | --- | --- |
-| Web Services 0.5.1 | Analítica, bitácora, informes, lotes, cuentas, recuperación, empresa independiente y contratación mensual o anual. | [Versión de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v0.5.1). |
-| SPA 0.5.1 | Operación y consulta por perfil, analítica, administración, recuperación, registro de empresa y confirmación e historial de suscripción. | [Versión de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v0.5.1). |
-| Landing Page 0.3.1 | Propuesta, segmentos, videos y planes con acceso al registro o inicio de sesión conservando plan, periodo e idioma. | [Versión de landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v0.3.1). |
+| Web Services 0.5.1 | Analítica, bitácora, informes, lotes, cuentas, recuperación, empresa independiente y contratación mensual o anual. | [Versión de API](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-platform/releases/tag/v2.0.0). |
+| SPA 0.5.1 | Operación y consulta por perfil, analítica, administración, recuperación, registro de empresa y confirmación e historial de suscripción. | [Versión de frontend](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-webapp/releases/tag/v3.0.0). |
+| Landing Page 0.3.1 | Propuesta, segmentos, videos y planes con acceso al registro o inicio de sesión conservando plan, periodo e idioma. | [Versión de landing](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-website/releases/tag/v4.0.0). |
 
 La [arquitectura y los contratos del Sprint 4](docs/tb2/architecture-and-contracts.md) relacionan las implementaciones y sus endpoints. La [matriz de cobertura](docs/tb2/requirements-coverage.csv) distingue implementación, dependencia de configuración y alcance posterior. El [registro de versiones publicadas](assets/evidence/checkout-2026-12-03/published-versions.json) conserva los commits y PR de la integración comercial del 03/12/2026.
 
@@ -4501,10 +4502,10 @@ Los documentos corresponden al cierre TB2, Sprint 4.
 
 | Material | Formato y enlace |
 | --- | --- |
-| Informe del proyecto | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-report-tb2.pdf) |
-| Presentación | [PPTX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pptx) |
-| Presentación para consulta | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pdf) |
-| Evaluación de participación editable | [DOCX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) |
-| Evaluación de participación | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
+| Informe del proyecto | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.0/upc-pre-202620-1asi0730-8088-blackstartup-report-tb2.pdf) |
+| Presentación | [PPTX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.0/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pptx) |
+| Presentación para consulta | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.0/upc-pre-202620-1asi0730-8088-blackstartup-keynote-tb2.pdf) |
+| Evaluación de participación editable | [DOCX](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.0/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.docx) |
+| Evaluación de participación | [PDF](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.0/upc-pre-202620-1asi0730-8088-blackstartup-performance-tb2.pdf) |
 | Exposición grupal | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCQUzInrkySTYOUexZT21yTAX5eSvBjSvcwTCkmiOS-VYg?e=TWgQmn). El MP4 se adjunta por separado en el aula virtual. |
-| Archivos complementarios y proyectos | [ZIP](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.1/upc-pre-202620-1asi0730-8088-blackstartup-artifacts-tb2.zip) |
+| Archivos complementarios y proyectos | [ZIP](https://github.com/upc-pre-202620-1asi0730-8088-FrioTrackk/friotrack-report/releases/download/v4.0.0/upc-pre-202620-1asi0730-8088-blackstartup-artifacts-tb2.zip) |
